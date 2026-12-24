@@ -1,0 +1,53 @@
+{
+  "label": "qwen4-rocm-ncpumoe19",
+  "n_ctx": 131072,
+  "model": "/models/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+  "needle": [
+    {
+      "target": 2000,
+      "prompt_tokens": 2094,
+      "pp_tok_s": 866.094509357874,
+      "tg_tok_s": 41.992223602764014,
+      "wall_s": 7.4,
+      "found": true,
+      "answer": "7Q-4419-KESA"
+    },
+    {
+      "target": 16000,
+      "prompt_tokens": 16118,
+      "pp_tok_s": 1002.1990802127985,
+      "tg_tok_s": 38.645623148962486,
+      "wall_s": 20.4,
+      "found": true,
+      "answer": "7Q-4419-KESA"
+    },
+    {
+      "target": 32000,
+      "prompt_tokens": 32044,
+      "pp_tok_s": 1008.3671120896463,
+      "tg_tok_s": 38.869369206256174,
+      "wall_s": 48.8,
+      "found": true,
+      "answer": "7Q-4419-KESA"
+    },
+    {
+      "target": 64000,
+      "prompt_tokens": 64446,
+      "pp_tok_s": 998.7101659601341,
+      "tg_tok_s": 38.05185719574656,
+      "wall_s": 67.9,
+      "found": true,
+      "answer": "7Q-4419-KESA"
+    }
+  ],
+  "probes": [],
+  "decode": {
+    "tg_tok_s": 42.48514909785076,
+    "predicted_n": 400
+  },
+  "memory_peak": {
+    "vram_used_mib": 19098,
+    "gtt_used_mib": 317,
+    "mem_available_min_mib": 49489
+  }
+}

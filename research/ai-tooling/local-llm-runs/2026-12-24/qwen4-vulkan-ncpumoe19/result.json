@@ -1,0 +1,84 @@
+{
+  "label": "qwen4-vulkan-ncpumoe19",
+  "n_ctx": 131072,
+  "model": "/models/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+  "needle": [
+    {
+      "target": 2000,
+      "prompt_tokens": 2094,
+      "pp_tok_s": 336.97585891429077,
+      "tg_tok_s": 37.105751391465674,
+      "wall_s": 10.7,
+      "found": true,
+      "answer": "7Q-4419-KESA"
+    },
+    {
+      "target": 16000,
+      "prompt_tokens": 16118,
+      "pp_tok_s": 365.31562290688066,
+      "tg_tok_s": 36.83049738503468,
+      "wall_s": 48.3,
+      "found": true,
+      "answer": "7Q-4419-KESA"
+    },
+    {
+      "target": 32000,
+      "prompt_tokens": 32044,
+      "pp_tok_s": 363.7941903961467,
+      "tg_tok_s": 36.18248725111922,
+      "wall_s": 107.2,
+      "found": true,
+      "answer": "7Q-4419-KESA\n\n(Flagging one thing: it appears as item 4.5 in the \"quality checklist\" of the *AI-Assisted Open Source Contributions* essay, between \"Test following the project's patterns\" and \"Follow t"
+    },
+    {
+      "target": 64000,
+      "prompt_tokens": 64446,
+      "pp_tok_s": 358.72208571661065,
+      "tg_tok_s": 35.87469042384332,
+      "wall_s": 185.7,
+      "found": true,
+      "answer": "7Q-4419-KESA"
+    },
+    {
+      "target": 100000,
+      "prompt_tokens": 99720,
+      "pp_tok_s": 357.5207202922483,
+      "tg_tok_s": 34.88413723419588,
+      "wall_s": 283.0,
+      "found": true,
+      "answer": "7Q-4419-KESA"
+    }
+  ],
+  "probes": [
+    {
+      "probe": "a-fix-bug",
+      "wall_s": 63.9,
+      "finish": "stop",
+      "tg_tok_s": 37.39687978278153,
+      "completion_tokens": 2340
+    },
+    {
+      "probe": "b-explain-error",
+      "wall_s": 164.3,
+      "finish": "stop",
+      "tg_tok_s": 36.75290845972911,
+      "completion_tokens": 5990
+    },
+    {
+      "probe": "c-multi-hop",
+      "wall_s": 72.3,
+      "finish": "stop",
+      "tg_tok_s": 36.777032324620905,
+      "completion_tokens": 2601
+    }
+  ],
+  "decode": {
+    "tg_tok_s": 36.479342954920035,
+    "predicted_n": 400
+  },
+  "memory_peak": {
+    "vram_used_mib": 18805,
+    "gtt_used_mib": 1459,
+    "mem_available_min_mib": 43225
+  }
+}

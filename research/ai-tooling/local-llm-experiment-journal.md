@@ -37,7 +37,7 @@ Hands-on log: what was tried, what worked, and what failed. Complements the gene
 | **P8** | **Larger MoE tags** (`qwen3.5-*`, vision) | May **not fit** 20 GB full-GPU; risk **hybrid slowness**. | Try only after **P2** shows you need **capability** over **fit**; accept **CPU spill** only if measured **tok/s** is still usable. |
 | **Watchlist** | **`Qwen3-Coder-Next`** family (HF **`Qwen/Qwen3-Coder-Next`**, **`…-FP8`**) | **Same “want”** as cloud docs / AMD Instinct guides — **not** in P0–P8 until a **runnable artifact** exists on **gfx1100 + 20 GB**. | **Requeue when:** (1) **`ollama://` / RamaLama** (or GGUF) ships a **quantized Coder-Next** that **fits** and serves — **pull + `n_ctx` log** like any other candidate; (2) **vLLM ROCm** release notes claim **FP8 MoE on RDNA3** — rerun minimal **`Qwen3-Coder-Next-FP8`** container; (3) **hardware** changes (e.g. **24 GB+**, **gfx12**, Instinct). **Current state:** **FP8** on vLLM **blocked** (**2026-05-03**); **BF16** full weights **oversized** for one 20 GB card (**2026-05-04** table). |
 
-**Likely outcome (hypothesis)** — **Primary:** `qwen3:30b-a3b` (thinking) **or** non-thinking variant if P3 wins. **Secondary:** `gpt-oss:20b` or `qwen2.5-coder:7b`. **Skip unless needed:** dense 32B, vLLM on this GPU for MoE. **Coder-Next:** **watchlist**, not daily-driver queue, until a **local** path works.
+**Update 2026-12-24:** superseded by the **Qwen4-35B-A3B + `--n-cpu-moe`** entry below — 128k real context on ROCm, probes ahead of `qwen3:30b-a3b`. **Original hypothesis (May)** — **Primary:** `qwen3:30b-a3b` (thinking) **or** non-thinking variant if P3 wins. **Secondary:** `gpt-oss:20b` or `qwen2.5-coder:7b`. **Skip unless needed:** dense 32B, vLLM on this GPU for MoE. **Coder-Next:** **watchlist**, not daily-driver queue, until a **local** path works.
 
 ---
 
@@ -78,15 +78,37 @@ Keep **Environment (baseline)** updated when the machine or driver stack changes
 
 | Field | Value |
 |--------|--------|
-| Host OS | **Fedora 44** + **glibc 2.43**; **RamaLama** upstream **venv** (~**0.20**); ROCm serve image **`localhost/ramalama-rocm:f44`** (local build, glibc **2.43** in image) — see **2026-05-08** |
+| Host OS | **Fedora 45** + **glibc 2.44** (Dec 2026). Serving via upstream **`ghcr.io/ggml-org/llama.cpp:server-rocm` / `:server-vulkan`** — see **2026-12-24**. RamaLama upstream venv is broken since the F45 Python bump; the May `localhost/ramalama-rocm:f44` setup is historical. |
 | CPU | 13th Gen Intel Core i5-13600K |
 | GPU | AMD Radeon RX 7900 XT, 20 GB VRAM (**gfx1100**) |
-| ROCm (host) | **6.4.2** (most packages) / **6.4.4** (`rocm-core`), from Fedora repos |
+| ROCm (host) | **7.2.2** (`rocm-core`, Fedora 45). Was 6.4.x through May 2026. |
 | Goal | Local coding/DevOps LLM; prefer vLLM + Qwen3 where possible |
 
 ---
 
 ## Entries (newest first)
+
+### 2026-12-24 — **Qwen4-35B-A3B + MoE expert offload:** 128k real context, ~40 tok/s, probes beat the April baseline
+
+- **Why this run:** April's limits were context (**14.5k** on `qwen3:30b-a3b`) and the conclusion "don't split across GPU and RAM" — drawn from a **dense** 72B **layer** split (718 graph splits). Two things changed: (1) newer Qwen models put full attention in only 1 of 4 layers, so KV cache costs **20 KiB/token** for Qwen4-35B-A3B vs **96 KiB/token** for `qwen3:30b-a3b` (same formula reproduces April's logged 1,368 MiB at 14,592 tokens); (2) llama.cpp **`--n-cpu-moe N`** moves only the expert weights of N layers to RAM, keeping attention and shared weights on the GPU.
+- **Stack:** upstream **`ghcr.io/ggml-org/llama.cpp:server-vulkan`** and **`:server-rocm`** (build 13681, pulled 2026-12-24) under Podman — no RamaLama (GPU-only `n_gpu_layers=999`, and its upstream venv broke with the Fedora 45 Python bump). Host **Fedora 45**, glibc **2.44**, ROCm **7.2.2**. Flags: `-ngl 999 --n-cpu-moe 19 -fa on -np 1 -c 131072 --jinja`; Vulkan needs `--device /dev/dri`, ROCm also `--device /dev/kfd`; both `--group-add keep-groups --security-opt label=disable` (April SELinux finding).
+- **Model:** [`unsloth/Qwen4-35B-A3B-GGUF`](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) **UD-Q4_K_XL** (2 shards, 33.8 GiB; released 2026-12-03). 40 layers, 256 experts / 8 active.
+- **Tuning:** each layer's experts ≈ **0.5 GiB** VRAM. `--n-cpu-moe 24` → 16.0 GiB VRAM; **19** → 18.5 GiB (chosen). Always pass **`-c`** — without it, fit trims context before it moves experts.
+- **Harness:** [`scripts/llm-bench.py`](../../scripts/llm-bench.py) — needle at mid-prompt in real `docs/` + `library/` prose at 2k→100k tokens, decode/prefill from llama-server `timings`, VRAM / **GTT** / MemAvailable sampled every 2 s. Fixed probes: [`local-llm-probes/`](local-llm-probes/). Raw output: [`local-llm-runs/2026-12-24/`](local-llm-runs/2026-12-24/).
+
+| Run | n_ctx | Prefill tok/s (16k–64k) | Decode tok/s (2k → longest) | Needle | Peak VRAM / GTT |
+|---|---|---|---|---|---|
+| `qwen3:30b-a3b`, Vulkan, all GPU (April GGUF) | 32,768 | 1,440–2,060 | 91.5 → **12.0 at 30k** | 3/3 to 30k | 19.7 GiB / **3.4 GiB spilled** |
+| **Qwen4-35B-A3B**, Vulkan, `--n-cpu-moe 19` | 131,072 | ~360 | 37.1 → 34.9 at 100k | 5/5 to 100k | 18.8 GiB / 1.1 GiB spilled |
+| **Qwen4-35B-A3B**, **ROCm**, `--n-cpu-moe 19` | 131,072 | **~1,000** | **42.0 → 38.1 at 64k** | 4/4 to 64k | 19.1 GiB / **none** |
+
+- **GTT is the hidden failure mode.** With Vulkan, filling VRAM doesn't error — RADV maps system RAM (GTT) over PCIe and keeps going. The baseline "fit" 32k context that way and decode collapsed from 91 to 12 tok/s. Watch `mem_info_gtt_used`, not just "it loaded". (April's 14.5k on RamaLama was also `n_parallel=4` splitting the KV; `-np 1` gives one slot the whole context.)
+- **ROCm beats Vulkan on this card for MoE offload:** 2.8× prefill, ~10% faster decode, no spill. Log warns flash attention over K/V falls back to CPU for some layers ("missing support"), so there may be more to gain.
+- **Quality — blind-graded** ([`grades.md`](local-llm-runs/2026-12-24/grades.md); grader saw X/Y only and ran code to check): **Qwen4 pass / pass / pass**; `qwen3:30b-a3b` **pass / partial-near-fail / pass** — its probe B fix (bind-mount host `/lib64`) would break the container. Qwen4 also caught that probe A's premise was wrong (erratum added to the probe).
+- **Verdict:** Qwen4-35B-A3B on **ROCm with `--n-cpu-moe 19`** is the new daily-driver candidate: **128k real context** at ~40 tok/s, vs April's 14.5k. A 100k-token cold prompt still costs ~100 s on ROCm (~280 s Vulkan); llama-server's prefix cache should make follow-up turns cheap — **unmeasured**.
+- **Not yet tested:** tool calling and a real agent loop (pi → this server on a lite sysadmin task — time per turn, tool-call sanity); prefix-cache reuse across turns; MTP speculative decoding (`mtp-Qwen4-35B-A3B-*.gguf` shards exist); `--n-cpu-moe 18`; Qwen3.8-27B (dense, all GPU) as the quality comparison; Qwen3-Coder-Next (45 GiB Q4) as the stretch.
+
+---
 
 ### 2026-05-03 — **Home LLM topology (flat LAN)** + **paude → Pi → OpenAI-compatible**
 

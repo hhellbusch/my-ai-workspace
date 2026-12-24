@@ -1,0 +1,66 @@
+{
+  "label": "baseline-qwen3-vulkan",
+  "n_ctx": 32768,
+  "model": "/models/qwen3-30b-a3b.gguf",
+  "needle": [
+    {
+      "target": 2000,
+      "prompt_tokens": 2087,
+      "pp_tok_s": 1764.6854894148466,
+      "tg_tok_s": 91.53564887776585,
+      "wall_s": 2.6,
+      "found": true,
+      "answer": "7Q-4419-KESA"
+    },
+    {
+      "target": 16000,
+      "prompt_tokens": 16074,
+      "pp_tok_s": 2061.70598538618,
+      "tg_tok_s": 21.149557163779548,
+      "wall_s": 14.4,
+      "found": true,
+      "answer": "7Q-4419-KESA"
+    },
+    {
+      "target": 30000,
+      "prompt_tokens": 30160,
+      "pp_tok_s": 1438.1089820539162,
+      "tg_tok_s": 11.96545563070609,
+      "wall_s": 31.7,
+      "found": true,
+      "answer": "7Q-4419-KESA"
+    }
+  ],
+  "probes": [
+    {
+      "probe": "a-fix-bug",
+      "wall_s": 39.9,
+      "finish": "stop",
+      "tg_tok_s": 94.06825382001837,
+      "completion_tokens": 3737
+    },
+    {
+      "probe": "b-explain-error",
+      "wall_s": 38.5,
+      "finish": "stop",
+      "tg_tok_s": 94.58513791533886,
+      "completion_tokens": 3624
+    },
+    {
+      "probe": "c-multi-hop",
+      "wall_s": 25.9,
+      "finish": "stop",
+      "tg_tok_s": 103.37027329561036,
+      "completion_tokens": 2647
+    }
+  ],
+  "decode": {
+    "tg_tok_s": 150.88306297911993,
+    "predicted_n": 400
+  },
+  "memory_peak": {
+    "vram_used_mib": 19723,
+    "gtt_used_mib": 3437,
+    "mem_available_min_mib": 41382
+  }
+}
