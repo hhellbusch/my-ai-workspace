@@ -148,6 +148,7 @@ For adding new references with enrichment, use `/reference add`. For bulk additi
 | Software Engineering Is Becoming Factory Engineering | Zach Lloyd (Warp) / AI Engineer | 2026 | https://www.youtube.com/watch?v=tUPPVhBBcoM | ai-engineering, software-factory, sdlc, skills, spec-driven, self-improvement, open-source | [enriched](zach-lloyd-factory-engineering.md) |
 | iDRAC Credential Management and HashiCorp Vault | Research collection | 2026 | — | idrac, bmc, vault, bare-metal, secrets | [stub](idrac-vault-credentials.md) |
 | All Code Is Slop (Except Mine) | Lauren Tan (poteto) / AI Engineer | 2026 | https://www.youtube.com/watch?v=O_zcc6Xl12g | ai-engineering, slop, trust, lint, verification, formal-methods, software-factory, grok-bot, pstack | [enriched](lauren-tan-all-code-is-slop.md) |
+| Theo (t3.gg) videos, 2026-10-26 to 2026-12-24 (34-video corpus) | Theo Browne (t3.gg) | 2026 | https://www.youtube.com/@t3dotgg | ai-engineering, model-selection, orchestration, skills, agents-md, evals, hill-climbing, code-review, swarms, t3-code, local-llm, pi | [enriched](theo-t3gg-2026-q4.md) |
 
 ## Other Training
 

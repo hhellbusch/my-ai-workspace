@@ -48,6 +48,7 @@ These references have deep AI-researched context (summaries, key themes, notable
 | [Zach Lloyd — Software Engineering Is Becoming Factory Engineering](zach-lloyd-factory-engineering.md) | YouTube | ai-engineering, software-factory, sdlc, skills, spec-driven, self-improvement | 2026-10-05 |
 | [iDRAC Credential Management and HashiCorp Vault](idrac-vault-credentials.md) | Research collection | idrac, bmc, vault, bare-metal, secrets | 2026-09-26 |
 | [Lauren Tan — All Code Is Slop (Except Mine)](lauren-tan-all-code-is-slop.md) | YouTube | ai-engineering, slop, trust, lint, verification, formal-methods, software-factory | 2026-11-16 |
+| [Theo (t3.gg) — videos, Oct–Dec 2026](theo-t3gg-2026-q4.md) | YouTube corpus (34 videos) | ai-engineering, model-selection, orchestration, skills, evals, hill-climbing, local-llm, pi | 2026-12-25 |
 
 See [`catalog.md`](catalog.md) for the complete reference list (50+ books, courses, and training).
 
@@ -101,6 +102,7 @@ Agents, harness engineering, context management, memory systems, models, agentic
 | [Plural.sh](plural-sh.md) | workbench vs ACM/Argo; public OpenShift and Kubernetes agent pieces | 2026-10-13 |
 | [Zach Lloyd — Factory engineering](zach-lloyd-factory-engineering.md) | SDLC as factory / triage on-ramp / product+tech spec / skill loop / measure ship vs human and token time | 2026-10-05 |
 | [Lauren Tan — All Code Is Slop](lauren-tan-all-code-is-slop.md) | trust pyramid / deterministic checks before prose / comments as escape hatch / verify then factory | 2026-11-16 |
+| [Theo (t3.gg) — videos, Oct–Dec 2026](theo-t3gg-2026-q4.md) | model whiplash / same-family build, cross-family review / capped loops / skills as scripts / near-empty globals / history → evals → delete | 2026-12-25 |
 | [The Serious CTO — Senior devs shipping slow](serious-cto-senior-devs-shipping-slow.md) | architect's ego / over-engineering / 7 patterns / scale = result of simplicity | 2026-05-30 |
 | [Mo Bitar — I'm done (AGI rant)](mo-bitar-done-agi-rant.md) | AGI skepticism / specialization > generality / mechanism matters / anti-extrapolation | 2026-05-30 |
 | [IBM — Five AI risks that get you fired](ibm-five-ai-risks-get-fired.md) | shadow AI / hallucination laundering / prompt injection / zombie agents / governance | 2026-05-30 |

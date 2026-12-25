@@ -369,3 +369,9 @@ Parseable: `grep "^## " library/log.md | tail -10`
 - **Wing:** ai-engineering
 - **Source:** YouTube / research/lauren-tan-all-code-is-slop/sources/all-code-is-slop-except-mine.md
 - **Note:** Trust pyramid for agent volume: codebase and lint before prose, verification before a software factory. Grok Bot / Dune / pstack. Published 2026-11-14.
+
+## [2026-12-25] ingest | Theo (t3.gg) — videos, Oct–Dec 2026 (34-video corpus)
+- **Entry:** [theo-t3gg-2026-q4.md](theo-t3gg-2026-q4.md)
+- **Wing:** ai-engineering
+- **Source:** YouTube / research/theo-t3gg-2026-q4/sources/ (34 transcripts)
+- **Note:** One corpus-level entry by design, not one per video. Gemini 4 Neon map plus four Sonnet extractions, cross-checked in findings.md (15 claims). Model selection over time, orchestration, skills/AGENTS.md, hill-climb method, local/open-model and pi critiques.
