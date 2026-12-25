@@ -32,8 +32,8 @@ This workspace runs a fork of paude. Current session state:
 
 - `PAUDE_VERTEX_AUTH_MODE=direct` — real ADC in agent container (old path)
 - Real `authorized_user` ADC file at `~/.config/gcloud/application_default_credentials.json`
-- `GOOGLE_CLOUD_PROJECT=itpc-gcp-global-revenue-claude` (still needed — not a credential)
-- `ANTHROPIC_VERTEX_PROJECT_ID=itpc-gcp-global-revenue-claude` (still needed)
+- `GOOGLE_CLOUD_PROJECT=<vertex-project-id>` (still needed — not a credential)
+- `ANTHROPIC_VERTEX_PROJECT_ID=<vertex-project-id>` (still needed)
 - `GOOGLE_CLOUD_LOCATION=global` → resolves to `global-aiplatform.googleapis.com`
 
 The fork added a `PAUDE_VERTEX_AUTH_MODE` toggle (`direct` | `proxy`) specifically because the upstream proxy approach wasn't working at the time. The upstream has since shipped the fix (bbrowning confirmed 0.20.0a3 has it). The custom toggle is now obsolete.
