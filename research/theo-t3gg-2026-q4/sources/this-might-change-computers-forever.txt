@@ -1,0 +1,301 @@
+# Transcript: This Might Change Computers Forever
+
+- **Channel:** Theo - t3․gg
+- **URL:** https://www.youtube.com/watch?v=UJMrCTgJi0I
+- **Duration:** 25:10
+- **Fetched:** 2026-12-25 11:15:46
+- **Segments:** 612
+
+---
+
+**[0:00]** I think OpenAI might be back for real.
+
+**[0:00]** Not only did they drop the best model they've dropped in a very long time with GPT-63 Astra, they're actually shipping some new things on top of it that are even more mind-blowing. The one they drop today might actually change how we use computers forever. I know that sounds like a massive exaggeration, especially for something I haven't tried too much yet myself, but I'm not the one saying this. OpenAI Skyvern is the most impressive tech demo I've ever seen, and I have literally no idea what comes even remotely close. I think computers just change forever. Mark Gurman said, I'm playing with Skyvern, the new OpenAI feature for controlling your Mac with your voice. This is the biggest new feature in the AI space since the original ChatGPT. I don't know what else to say other than this is a complete and utter game changer. We even got Quinn throwing away his keyboard and mouse because everything has changed, because why would you click and wimp around your desktop when you could use a frontier interface, which is no interface?
+
+**[0:51]** So what the hell is this? It's new computer use. I know that sounds like not that big a deal, but this is different. This is controlling your computer with your voice in ways that honestly seem beyond reasonable. I had early access, but I didn't get to play with it very much, which is why we get to dive in together. I figured for a live product, why not show how it feels to actually use live in a video? So that's what we're going to do, but I have to do one more important thing first. Show you today's sponsor. Have you ever heard of Jev before? If you're around here, you probably have. It was all the rage just a few months ago, and it still is really cool. If you're building the type of app that benefits from decisions, the Jev APIs are phenomenal. But if those decisions involve getting real information, Jev's not going to be very helpful. Wouldn't it be great if it could verify the information and give you a decision on whether or not things were real or truthful based on the data on the internet? Today's sponsor is Parallel, and they've built us just that with their new decisions API. We put together a demo to show this off, but it's so
+
+**[1:51]** fast I have to close and reopen the page for you to even see the load time. Going now.
+
+**[1:56]** Yeah, it's actually that fast. Sure, Jev is slightly faster, but it didn't get any of this correct. We're checking if the news on the left is fake, and Parallel's able to check, find the sources, and determine all of these are actually real stories, where Jev says it's fake news because it doesn't actually have the right information.
+
+**[2:15]** There was a lot more in here than I thought. It's insane that Parallel can figure these things out so quickly and so absurdly cheaply, about a cent per request here. And if we change one of these to be fake, like I'm going to say Audible turns to AI to help users write audiobooks instead.
+
+**[2:33]** Instantaneously, Parallel knew it was fake news. Fight hallucinations, get your data right at soydev.link/parallel.
+
+**[2:39]** OpenAI describes Skydive as a new interface for your computer that turns words into actions. Tell it what you want by speaking or typing and watch it happen at real time at speeds over 10 times faster than the existing ChatGPT computer use. You can access Skydive through the ChatGPT desktop app for macOS. It's a big thing to know. It's only macOS and only on the ChatGPT app for now. Yes, Codex is open source, but only the CLI is open source, not the app, which includes all these cool computer use things. So if you think this is going to be part of the open source stuff, I'm sorry, it's not.
+
+**[3:10]** Skydive speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of the screen to tell you what it's doing, draw simple visuals, or annotate apps while you work together. Let's give it a shot. So I have my browser here, Ardia open, and I have my Skydive instance with ChatGPT all open. It gives you some default hotkeys. For me, it's control space.
+
+**[3:39]** Let's give it a go. Go to the Twitch tab and, wow, that's insanely fast. Scroll through chat and find some useful messages about T3 code.
+
+**[3:48]** That's so cool. It's drawing on the screen about this. That's dope. I I hadn't seen before. Sorry, I'm just talking to my stream. I am live as we film. Can you say hi to all of my viewers who are watching live?
+
+**[4:08]** That's cute. Any advice for them as AI continues to change the world?
+
+**[4:15]** That's cute, too. What are some cool things you can do that would demo well for this video?
+
+**[4:23]** Go to my Notion and look at the videos that we have at the top of the to film list. I have it open right now. The app's already open, so don't like go to the website. There we are. Cool.
+
+**[4:33]** The videos in the to stream list No, stop doing that. Go back to stream.
+
+**[4:37]** You're going to leak things. Go back to stream. The things on the left here are the stuff I plan to film videos about today. We're currently working on the skydive video. Can you drag that to the recorded column?
+
+**[4:47]** That's actually nuts. Okay. Open up things people miss about T3 code. Scroll down so we can see what I actually have included in this list.
+
+**[4:56]** Now take a look at the GitHub repo and the issues there and see if there's anything else that you think is worth including.
+
+**[5:01]** This is pretty crazy.
+
+**[5:05]** I changed my mind. Can you open Excalidraw and draw me a self portrait?
+
+**[5:09]** Cute. Draw a picture of the dog using the pen tool after.
+
+**[5:23]** Not bad. This is pretty nuts.
+
+**[5:33]** Is there a way for me to mute the microphone while using Skydive so that you can keep going and I can talk to my chat while you're working? So now that I finally figured out how to mute and unmute, I can talk to y'all about how insane that is. I I knew this would be cool from what I was seeing from people, but holy Holy Do you have any idea how useful this is for people who don't have like proper dexterity with their hands?
+
+**[5:59]** Like I I would have killed for this when had my hand in a cast. Like like this is what people imagined when we talked about AI initially. Let's try something a little harder.
+
+**[6:12]** Okay, I want you to flex your skills a bit more. Go to games.tslop.org and open up the game I have for QWOP, Slop QWOP. Mute it when it opens. We don't need the sound. Now I want you to win the race.
+
+**[6:26]** You can press R to retry.
+
+**[6:31]** Keep going until you beat it.
+
+**[6:32]** This will be fun.
+
+**[6:36]** It's getting there. This game is not easy, by the way. You control your thighs and calves with the keyboard with one button for each, for each leg. It's a recreation of an old Bennett Foddy Flash game that I think about far too often.
+
+**[6:55]** It's getting close.
+
+**[7:05]** Will it actually do it?
+
+**[7:07]** Holy it might.
+
+**[7:16]** God damn it. It's over. It's so Oh, it it it failed at 90.
+
+**[7:27]** Can you find a way to open up my Twitch chat next to this while you play so that people can see the chat and how much everyone's freaking out while you're playing? You can also toggle the sidebar in my browser to make it a little more spacious.
+
+**[7:44]** God, can you pop out the chat into its own view so we don't have the activity feed there as well, and also split the screen a bit more so the chat's smaller?
+
+**[7:53]** I can bump the speed up to fast. How do I do that? Can you bump the speed to fast for me in SkyDive as well? The URL bar's not clickable there, sadly. It's a bug in Ardia. That works. Perfect. Now make the chat small Yep, you know what you're doing. Continue. There we go. Can you hide the mod icons as well in the chat? They take up too much space.
+
+**[8:13]** Perfect.
+
+**[8:15]** Okay, now help me figure out how to turn you on to fast mode in my settings for ChatGPT. And Okay, it might not let me when you're going. Let's I'll stop you and try. Yeah, I'm unable to change the model speed for skydive, sadly.
+
+**[8:27]** They disabled it? Okay. Okay, continue where we were. I want you to beat the Slop Quop game now.
+
+**[8:35]** You were doing better before. Can you figure out what you were doing and try that?
+
+**[8:43]** There you go. Good work.
+
+**[8:47]** Going to turn off the mic and type instead. Keep going until you win.
+
+**[8:53]** Come on, get it. Getting there. 30 m. 40 50 Oof. So close.
+
+**[9:17]** I'm learning things from its strategy here by looking at how it's pressing the keys.
+
+**[9:36]** This game is insanely hard, if you didn't know.
+
+**[9:41]** My best time's 27 seconds. Will it beat me?
+
+**[9:44]** Yeah, it did. Let Let me do my own run now.
+
+**[9:48]** This is not easy.
+
+**[9:53]** I've only beat it three times, to be fair. The first build of this that Astra made was way too easy. I beat it three times in a row when I first tried it.
+
+**[10:09]** Then I told it like, honor the original more. And it did.
+
+**[10:15]** Okay, I give up. You get the idea. This is going to be silly, but the prompt on the screen right here, what should I prioritize now? Super underrated prompt.
+
+**[10:24]** Super underrated. I have gotten weirdly good like what I should be working on, especially with like my personal agent that manages all my like email and business stuff. Just asking it like, I have 20 minutes. What are the most effective things I could do right now?
+
+**[10:39]** Unbelievable what types of like outputs I've gotten there. Also notable that with a tool like this with Skydive, you now have the ability to access things you might not be able to otherwise.
+
+**[10:49]** For example, something that's been really frustrating me recently is that Discord does not have good integrations for things like agents. So while I can like I I tell people all the time, like if you really want to get my attention, don't DM me on Discord.
+
+**[11:03]** Like send me an email because my agent will help me prioritize that later. If you hit me up on Discord, my agents don't see that. The likelihood I get back to you is a lot lower. If this allows me to blast through all of my DMs on Discord much more effectively, oh, I'm going to get so much more done.
+
+**[11:20]** What else do we got in this? Drafted an email. Did you see there? Every time I snap my fingers, hit send.
+
+**[11:28]** Cuz it has memory.
+
+**[11:30]** That's pretty cool. When I snap my fingers in a moment, I want you to un-full screen this video.
+
+**[11:37]** Now when I do it, I want you to re-full screen the video. So use it as like a toggle for now.
+
+**[11:43]** God damn it. This is the future. This is it. They they did it. They cooked. This is one of those like like similar to like I I do see this as actually like ChatGPT 2.0 in a way. Like normies aren't going to be able to understand just how insane this is. Holy Also of note, I'm not using my fancy mic when I control this. I'm just using the built-in mic on the Mac right now. It hilarious that this is the first video where OpenAI has actually shown source code in a while, and it's a video that is about computer use, not about code or agents and their coding capabilities.
+
+**[12:22]** Okay, I want you to go to Twitter now, Skyvern, and find some cool posts about Skyvern. Oh, that one, the one that had the amount of usage is useful. Can you pull that back up? It was up a little.
+
+**[12:35]** Here we are. Cool. Pause for a sec. This is the biggest concern I have with it, is the amount of usage you get per week.
+
+**[12:41]** The $100 plan only gets 5 hours. The $200 plan gets 10 hours. The $500 plan gets 25, but on the fast mode, it only gets 2.7 hours. I don't think we're on fast mode right now. I checked and I couldn't change it. So, believe it or not, all of this is on the not fast.
+
+**[12:57]** This is just the normal tier. Probably.
+
+**[12:59]** But those numbers are a bit low, admittedly. It is a separate quota, thankfully, so that's nice. It's not going to drain from your normal usage as far as I know. Quick correction, cuz I was wrong earlier. Skyvern does not have its own separate usage cap. The usage actually counts towards your weekly.
+
+**[13:15]** So for all of the stuff I just did in the video, I used about 3% of my weekly.
+
+**[13:19]** I do think a reset hit during that. So, uh, yeah, take that as you will. You're definitely going to use your usage with this.
+
+**[13:29]** One heavy afternoon can brick your $500 sub for a week is a real problem. Yeah, like if you use this for 6 hours straight, that takes off a meaningful percentage of the $500 sub and over half the $200 sub. So use with caution.
+
+**[13:40]** Somebody in Twitch chat just said you could build this yourself way cheaper.
+
+**[13:45]** [laughter] I I I wish you luck, sir. Seriously. Go back to Twitter. Find more good posts.
+
+**[13:53]** That one looked good, the long one from Dan.
+
+**[13:59]** Yeah, I'm going to read this one quick.
+
+**[14:00]** OpenAI just on Skyvern and I may not ever use a computer the same way again.
+
+**[14:03]** It's a persistent agent controlled by voice that can use your computer for you faster than you can. It's insanely fast.
+
+**[14:08]** It's voice activated. It's really good at understanding context. It's expensive to run. Every 3 to 6 months, there is an underlying model advancement that changes the form factor you should use AI inside of. Yeah, you get the idea.
+
+**[14:18]** This is nuts. You know what? I have an example from something someone asked about recently that we can try. Somebody was asking earlier for a way to easily bulk archive projects in T3 code. Let's do this ourselves. Go back to T3 code.
+
+**[14:33]** Go to settings and find all my projects.
+
+**[14:35]** Scroll down and find the ones I haven't touched for a while. There should be a bunch of them. Most of these are useless. I don't know if there's an easy way to do this from within the T3 code UI. If not, feel free to do this by looking at the database on the machine or even sending a prompt to one of the machines. BB-1, for example, is a machine that has access to all of the others. So if you send a prompt there, it should work.
+
+**[15:00]** I saw you doing some safety checks there, which I think is notable. Guess we're not writing prompts by hand anymore. Everybody was asking for voice mode in T3 code. Here you go. We now have voice mode. While that's running, can you take a look at the SQLite DB group and check what's going on there in the top thread?
+
+**[15:18]** Uh can you send it a catch up? Just the word catch up. It's a skill I have.
+
+**[15:22]** Thank you. Go back to the other thread.
+
+**[15:24]** It's going to be at the bottom of the working section. Oh, that works too. Can you make another thread in the fleet repo asking why only 10 machines are currently live and what it would take to get the others up?
+
+**[15:35]** Cool. Go back to the other thread now.
+
+**[15:38]** This is insane. It like it's all over, guys.
+
+**[15:42]** Can you go back to the blog post about skydive so we can better understand it, too?
+
+**[15:48]** Command F for Terra on the page. I want to see if they actually mentioned t e r r a, Terra. It's the model that I think you're using.
+
+**[15:54]** Here we are. I'm going to stop it for a sec cuz I have other things I wanted to nerd out about.
+
+**[16:01]** I honestly thought skydive was going to be a code name for this because Sky is a thing that our friends at OpenAI actually have a history with. There's a company called Sky software. Well, Software Apps is the company. Sky was core product. This was a bunch of ex-Apple people. If I recall, they're the ones who brought Automations and Shortcuts to Apple. They left to do their own thing.
+
+**[16:27]** They did some really cool including building most of the computer use stuff into Codex because they got acquired by OpenAI, spoiler. A lot of the internals for computer use have had Sky-themed names for a bit because a lot of it is from this company that was acquired by OpenAI.
+
+**[16:44]** And SkyDive seems to be them going way further than ever. Cameron and Malone here are two of the people from Sky Software that have led a lot of this effort.
+
+**[16:54]** And they did it. It showed some pretty difficult captcha stuff there. Can you open up a captcha test site in my browser and show off your ability to do captchas? Come on, you can beat this.
+
+**[17:04]** Hey, find some other example tests.
+
+**[17:09]** It zoomed in for that one. Okay, yep, it's all over. It's all over. Oh, one more. Can you go to the Ark AGI site and do the like human example tests?
+
+**[17:21]** It It's so over, guys. It's so over.
+
+**[17:32]** Holy Okay, can you do Ark AGI 3 instead? I heard that one's harder.
+
+**[17:45]** Can you also mute the tab and zoom out a little? It's a little hard to see.
+
+**[17:49]** That's so nuts.
+
+**[17:53]** You can beat this one.
+
+**[17:57]** Oh no, that one back might be enough to break it. We'll see. Keep going. Ignore me.
+
+**[18:13]** It did it.
+
+**[18:20]** Do you access to things on my computer, too, like on my file system? Or do you just have computer use like controlling things on the screen? Okay, so you have to open a folder to see what's in it then. Is that correct? You can't like run a command? So if I asked you for like to to read the SQLite database for T3 code, it's my understanding you can't do that. Is that correct?
+
+**[18:41]** Oh, but you'd have to open the terminal?
+
+**[18:45]** Okay. Can you open Ghostty, full screen it, and show something really cool for my programmer audience?
+
+**[18:52]** Make sure whatever you do, it doesn't leak personal data. I'm currently live on Twitch, so be careful what you open when you do this. You'll have to open it. I don't have it open yet. That's my tail scale. Don't do that. That is not good. Remember what I just said, you  dumbass. This is not a good tool for streamers, I'm learning. Okay, no more dumb mistakes, please. Okay, I got Ghostty open for you. Do something fun.
+
+**[19:13]** And again, don't do anything stupid, please. If you wouldn't want 3 to 10,000 people to see it, then don't do it.
+
+**[19:21]** You're trying to show off your skills.
+
+**[19:23]** What is this? Huh. This is for people smarter than me. Go back to my Twitch.
+
+**[19:31]** Everybody's making fun of me. Somebody in chat recommended that you do the neal.fun robot games. Can you scroll up in chat and find that?
+
+**[19:41]** This might be where it dies. It's not a real word.
+
+**[19:53]** This is hilarious.
+
+**[20:03]** Keep going. You're close.
+
+**[20:07]** You can do better than this. Come on. I have faith in you.
+
+**[20:11]** No.
+
+**[20:17]** Try again. You're close. This makes me feel little better.
+
+**[20:21]** No, you Do you need help?
+
+**[20:27]** Left column.
+
+**[20:30]** You know, I will say I admire OpenAI's restraint in not making it talk back to you makes it feel a lot more like a professional tool and less like utter chaos.
+
+**[20:40]** A thing I would like is similar to like how I use Whisperer flow, Super Whisper, Typefully, all those types of tools with like a dedicated key on the keyboard. I would like that a lot where I have a key I press, tell it to do a thing, and then it goes and does the thing with like double tap to stop or something.
+
+**[20:54]** Or maybe even just like a keyword, like I say, hey, skydive, go do this, and then it can. Nope, you're close-ish.
+
+**[20:59]** Nope, nope. If I show you the right way, will it help?
+
+**[21:05]** Okay.
+
+**[21:08]** Does it make sense now?
+
+**[21:11]** Can you explain to the class why that was so hard for you?
+
+**[21:15]** Thank you.
+
+**[21:18]** Okay, now win Tic-Tac-Toe. It's not that hard. It's a kids game.
+
+**[21:23]** Why why would that space ever make sense? No, no, I I need you to we're going to take a second. Stop going. I need you to explain in detail why you placed the bottom right.
+
+**[21:37]** There is no winning play from that placement. Your second turn was the mistake. Why did you put the X bottom right?
+
+**[21:44]** Not only did bottom right not force a win, it was the only borderline useless move you could make there. I I cannot believe how bad you are at this. Oh, only had one reply there. That that's you're not taking the L properly. I do need you to do something for me though.
+
+**[21:58]** My assistant, Alyssa, Alleycat on Twitch, needs to have the editor role on Twitch. So go to my Twitch dashboard and figure that out for me. Yeah, give her the lead moderator and editor roles.
+
+**[22:09]** Cool. Awesome. Go back to the stream manager dash. PC Style just linked a difficult captcha. Can you have a try that? Ooh, that's a fun one. Good work, PC.
+
+**[22:21]** >> Oof. Looks like he didn't do well. Try again.
+
+**[22:33]** Let's see if it'll do it this time.
+
+**[22:48]** It passed. Look at that. Okay, one more I want you to try. Go to classic.minecraft.net and build me a nice house.
+
+**[23:04]** That's my messages. Don't go there.
+
+**[23:08]** Definitely don't go there. Thank you.
+
+**[23:10]** I think you can press one through nine to change the items in your inventory instead of having to click things, cuz you're not very good at clicking.
+
+**[23:20]** Thank you.
+
+**[23:21]** Okay, so does not have the greatest Minecraft skills. I think we have uh we've shown the things I want to here.
+
+**[23:42]** What a journey though. God, I I heard that this was cool. I did not know it would be this cool. There are definitely edges. It's far from perfect, but holy  it is It's one of those like you get a taste of the future moments. The the closest thing I can think of to this for my recent experiences is how it felt after you set up the Apple Vision Pro for the first time.
+
+**[24:06]** It was truly unbelievable to just like see a window open on like a table in front of you and then leave somewhere and come back and it's still where it was. This this is giving that feeling of like it's a it's a taste of the future.
+
+**[24:19]** And man, if you could combine the Vision Pro and this, oh, oh man. I I'm suddenly even more excited for the inevitable of OpenAI becoming a a hardware company because Apple is holding back the entire industry right now. Man, I am really excited about this.
+
+**[24:35]** Whether this is a bunch of like business bros getting through their email faster or somebody who doesn't have use of their hands being able to do real work on a computer again, this is the future.
+
+**[24:44]** That was cooler than I thought. I don't know how I will use this in my own day-to-day, but I will definitely give it a shot and report back as to what I end up doing with it. I'm curious how you all feel. I know we're mostly a developer audience here, but do things like this appeal to you or is this more like a thing you're going to show your family over the holiday break? Let me know how y'all feel and what you're going to be using Skydive for. And until next time, Peace, nerds.
+
+---
+
+## Plain Text
+
+I think OpenAI might be back for real. Not only did they drop the best model they've dropped in a very long time with GPT-63 Astra, they're actually shipping some new things on top of it that are even more mind-blowing. The one they drop today might actually change how we use computers forever. I know that sounds like a massive exaggeration, especially for something I haven't tried too much yet myself, but I'm not the one saying this. OpenAI Skyvern is the most impressive tech demo I've ever seen, and I have literally no idea what comes even remotely close. I think computers just change forever. Mark Gurman said, I'm playing with Skyvern, the new OpenAI feature for controlling your Mac with your voice. This is the biggest new feature in the AI space since the original ChatGPT. I don't know what else to say other than this is a complete and utter game changer. We even got Quinn throwing away his keyboard and mouse because everything has changed, because why would you click and wimp around your desktop when you could use a frontier interface, which is no interface? So what the hell is this? It's new computer use. I know that sounds like not that big a deal, but this is different. This is controlling your computer with your voice in ways that honestly seem beyond reasonable. I had early access, but I didn't get to play with it very much, which is why we get to dive in together. I figured for a live product, why not show how it feels to actually use live in a video? So that's what we're going to do, but I have to do one more important thing first. Show you today's sponsor. Have you ever heard of Jev before? If you're around here, you probably have. It was all the rage just a few months ago, and it still is really cool. If you're building the type of app that benefits from decisions, the Jev APIs are phenomenal. But if those decisions involve getting real information, Jev's not going to be very helpful. Wouldn't it be great if it could verify the information and give you a decision on whether or not things were real or truthful based on the data on the internet? Today's sponsor is Parallel, and they've built us just that with their new decisions API. We put together a demo to show this off, but it's so fast I have to close and reopen the page for you to even see the load time. Going now. Yeah, it's actually that fast. Sure, Jev is slightly faster, but it didn't get any of this correct. We're checking if the news on the left is fake, and Parallel's able to check, find the sources, and determine all of these are actually real stories, where Jev says it's fake news because it doesn't actually have the right information. There was a lot more in here than I thought. It's insane that Parallel can figure these things out so quickly and so absurdly cheaply, about a cent per request here. And if we change one of these to be fake, like I'm going to say Audible turns to AI to help users write audiobooks instead. Instantaneously, Parallel knew it was fake news. Fight hallucinations, get your data right at soydev.link/parallel. OpenAI describes Skydive as a new interface for your computer that turns words into actions. Tell it what you want by speaking or typing and watch it happen at real time at speeds over 10 times faster than the existing ChatGPT computer use. You can access Skydive through the ChatGPT desktop app for macOS. It's a big thing to know. It's only macOS and only on the ChatGPT app for now. Yes, Codex is open source, but only the CLI is open source, not the app, which includes all these cool computer use things. So if you think this is going to be part of the open source stuff, I'm sorry, it's not. Skydive speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of the screen to tell you what it's doing, draw simple visuals, or annotate apps while you work together. Let's give it a shot. So I have my browser here, Ardia open, and I have my Skydive instance with ChatGPT all open. It gives you some default hotkeys. For me, it's control space. Let's give it a go. Go to the Twitch tab and, wow, that's insanely fast. Scroll through chat and find some useful messages about T3 code. That's so cool. It's drawing on the screen about this. That's dope. I I hadn't seen before. Sorry, I'm just talking to my stream. I am live as we film. Can you say hi to all of my viewers who are watching live? That's cute. Any advice for them as AI continues to change the world? That's cute, too. What are some cool things you can do that would demo well for this video? Go to my Notion and look at the videos that we have at the top of the to film list. I have it open right now. The app's already open, so don't like go to the website. There we are. Cool. The videos in the to stream list No, stop doing that. Go back to stream. You're going to leak things. Go back to stream. The things on the left here are the stuff I plan to film videos about today. We're currently working on the skydive video. Can you drag that to the recorded column? That's actually nuts. Okay. Open up things people miss about T3 code. Scroll down so we can see what I actually have included in this list. Now take a look at the GitHub repo and the issues there and see if there's anything else that you think is worth including. This is pretty crazy. I changed my mind. Can you open Excalidraw and draw me a self portrait? Cute. Draw a picture of the dog using the pen tool after. Not bad. This is pretty nuts. Is there a way for me to mute the microphone while using Skydive so that you can keep going and I can talk to my chat while you're working? So now that I finally figured out how to mute and unmute, I can talk to y'all about how insane that is. I I knew this would be cool from what I was seeing from people, but holy Holy Do you have any idea how useful this is for people who don't have like proper dexterity with their hands? Like I I would have killed for this when had my hand in a cast. Like like this is what people imagined when we talked about AI initially. Let's try something a little harder. Okay, I want you to flex your skills a bit more. Go to games.tslop.org and open up the game I have for QWOP, Slop QWOP. Mute it when it opens. We don't need the sound. Now I want you to win the race. You can press R to retry. Keep going until you beat it. This will be fun. It's getting there. This game is not easy, by the way. You control your thighs and calves with the keyboard with one button for each, for each leg. It's a recreation of an old Bennett Foddy Flash game that I think about far too often. It's getting close. Will it actually do it? Holy it might. God damn it. It's over. It's so Oh, it it it failed at 90. Can you find a way to open up my Twitch chat next to this while you play so that people can see the chat and how much everyone's freaking out while you're playing? You can also toggle the sidebar in my browser to make it a little more spacious. God, can you pop out the chat into its own view so we don't have the activity feed there as well, and also split the screen a bit more so the chat's smaller? I can bump the speed up to fast. How do I do that? Can you bump the speed to fast for me in SkyDive as well? The URL bar's not clickable there, sadly. It's a bug in Ardia. That works. Perfect. Now make the chat small Yep, you know what you're doing. Continue. There we go. Can you hide the mod icons as well in the chat? They take up too much space. Perfect. Okay, now help me figure out how to turn you on to fast mode in my settings for ChatGPT. And Okay, it might not let me when you're going. Let's I'll stop you and try. Yeah, I'm unable to change the model speed for skydive, sadly. They disabled it? Okay. Okay, continue where we were. I want you to beat the Slop Quop game now. You were doing better before. Can you figure out what you were doing and try that? There you go. Good work. Going to turn off the mic and type instead. Keep going until you win. Come on, get it. Getting there. 30 m. 40 50 Oof. So close. I'm learning things from its strategy here by looking at how it's pressing the keys. This game is insanely hard, if you didn't know. My best time's 27 seconds. Will it beat me? Yeah, it did. Let Let me do my own run now. This is not easy. I've only beat it three times, to be fair. The first build of this that Astra made was way too easy. I beat it three times in a row when I first tried it. Then I told it like, honor the original more. And it did. Okay, I give up. You get the idea. This is going to be silly, but the prompt on the screen right here, what should I prioritize now? Super underrated prompt. Super underrated. I have gotten weirdly good like what I should be working on, especially with like my personal agent that manages all my like email and business stuff. Just asking it like, I have 20 minutes. What are the most effective things I could do right now? Unbelievable what types of like outputs I've gotten there. Also notable that with a tool like this with Skydive, you now have the ability to access things you might not be able to otherwise. For example, something that's been really frustrating me recently is that Discord does not have good integrations for things like agents. So while I can like I I tell people all the time, like if you really want to get my attention, don't DM me on Discord. Like send me an email because my agent will help me prioritize that later. If you hit me up on Discord, my agents don't see that. The likelihood I get back to you is a lot lower. If this allows me to blast through all of my DMs on Discord much more effectively, oh, I'm going to get so much more done. What else do we got in this? Drafted an email. Did you see there? Every time I snap my fingers, hit send. Cuz it has memory. That's pretty cool. When I snap my fingers in a moment, I want you to un-full screen this video. Now when I do it, I want you to re-full screen the video. So use it as like a toggle for now. God damn it. This is the future. This is it. They they did it. They cooked. This is one of those like like similar to like I I do see this as actually like ChatGPT 2.0 in a way. Like normies aren't going to be able to understand just how insane this is. Holy Also of note, I'm not using my fancy mic when I control this. I'm just using the built-in mic on the Mac right now. It hilarious that this is the first video where OpenAI has actually shown source code in a while, and it's a video that is about computer use, not about code or agents and their coding capabilities. Okay, I want you to go to Twitter now, Skyvern, and find some cool posts about Skyvern. Oh, that one, the one that had the amount of usage is useful. Can you pull that back up? It was up a little. Here we are. Cool. Pause for a sec. This is the biggest concern I have with it, is the amount of usage you get per week. The $100 plan only gets 5 hours. The $200 plan gets 10 hours. The $500 plan gets 25, but on the fast mode, it only gets 2.7 hours. I don't think we're on fast mode right now. I checked and I couldn't change it. So, believe it or not, all of this is on the not fast. This is just the normal tier. Probably. But those numbers are a bit low, admittedly. It is a separate quota, thankfully, so that's nice. It's not going to drain from your normal usage as far as I know. Quick correction, cuz I was wrong earlier. Skyvern does not have its own separate usage cap. The usage actually counts towards your weekly. So for all of the stuff I just did in the video, I used about 3% of my weekly. I do think a reset hit during that. So, uh, yeah, take that as you will. You're definitely going to use your usage with this. One heavy afternoon can brick your $500 sub for a week is a real problem. Yeah, like if you use this for 6 hours straight, that takes off a meaningful percentage of the $500 sub and over half the $200 sub. So use with caution. Somebody in Twitch chat just said you could build this yourself way cheaper. [laughter] I I I wish you luck, sir. Seriously. Go back to Twitter. Find more good posts. That one looked good, the long one from Dan. Yeah, I'm going to read this one quick. OpenAI just on Skyvern and I may not ever use a computer the same way again. It's a persistent agent controlled by voice that can use your computer for you faster than you can. It's insanely fast. It's voice activated. It's really good at understanding context. It's expensive to run. Every 3 to 6 months, there is an underlying model advancement that changes the form factor you should use AI inside of. Yeah, you get the idea. This is nuts. You know what? I have an example from something someone asked about recently that we can try. Somebody was asking earlier for a way to easily bulk archive projects in T3 code. Let's do this ourselves. Go back to T3 code. Go to settings and find all my projects. Scroll down and find the ones I haven't touched for a while. There should be a bunch of them. Most of these are useless. I don't know if there's an easy way to do this from within the T3 code UI. If not, feel free to do this by looking at the database on the machine or even sending a prompt to one of the machines. BB-1, for example, is a machine that has access to all of the others. So if you send a prompt there, it should work. I saw you doing some safety checks there, which I think is notable. Guess we're not writing prompts by hand anymore. Everybody was asking for voice mode in T3 code. Here you go. We now have voice mode. While that's running, can you take a look at the SQLite DB group and check what's going on there in the top thread? Uh can you send it a catch up? Just the word catch up. It's a skill I have. Thank you. Go back to the other thread. It's going to be at the bottom of the working section. Oh, that works too. Can you make another thread in the fleet repo asking why only 10 machines are currently live and what it would take to get the others up? Cool. Go back to the other thread now. This is insane. It like it's all over, guys. Can you go back to the blog post about skydive so we can better understand it, too? Command F for Terra on the page. I want to see if they actually mentioned t e r r a, Terra. It's the model that I think you're using. Here we are. I'm going to stop it for a sec cuz I have other things I wanted to nerd out about. I honestly thought skydive was going to be a code name for this because Sky is a thing that our friends at OpenAI actually have a history with. There's a company called Sky software. Well, Software Apps is the company. Sky was core product. This was a bunch of ex-Apple people. If I recall, they're the ones who brought Automations and Shortcuts to Apple. They left to do their own thing. They did some really cool including building most of the computer use stuff into Codex because they got acquired by OpenAI, spoiler. A lot of the internals for computer use have had Sky-themed names for a bit because a lot of it is from this company that was acquired by OpenAI. And SkyDive seems to be them going way further than ever. Cameron and Malone here are two of the people from Sky Software that have led a lot of this effort. And they did it. It showed some pretty difficult captcha stuff there. Can you open up a captcha test site in my browser and show off your ability to do captchas? Come on, you can beat this. Hey, find some other example tests. It zoomed in for that one. Okay, yep, it's all over. It's all over. Oh, one more. Can you go to the Ark AGI site and do the like human example tests? It It's so over, guys. It's so over. Holy Okay, can you do Ark AGI 3 instead? I heard that one's harder. Can you also mute the tab and zoom out a little? It's a little hard to see. That's so nuts. You can beat this one. Oh no, that one back might be enough to break it. We'll see. Keep going. Ignore me. It did it. Do you access to things on my computer, too, like on my file system? Or do you just have computer use like controlling things on the screen? Okay, so you have to open a folder to see what's in it then. Is that correct? You can't like run a command? So if I asked you for like to to read the SQLite database for T3 code, it's my understanding you can't do that. Is that correct? Oh, but you'd have to open the terminal? Okay. Can you open Ghostty, full screen it, and show something really cool for my programmer audience? Make sure whatever you do, it doesn't leak personal data. I'm currently live on Twitch, so be careful what you open when you do this. You'll have to open it. I don't have it open yet. That's my tail scale. Don't do that. That is not good. Remember what I just said, you  dumbass. This is not a good tool for streamers, I'm learning. Okay, no more dumb mistakes, please. Okay, I got Ghostty open for you. Do something fun. And again, don't do anything stupid, please. If you wouldn't want 3 to 10,000 people to see it, then don't do it. You're trying to show off your skills. What is this? Huh. This is for people smarter than me. Go back to my Twitch. Everybody's making fun of me. Somebody in chat recommended that you do the neal.fun robot games. Can you scroll up in chat and find that? This might be where it dies. It's not a real word. This is hilarious. Keep going. You're close. You can do better than this. Come on. I have faith in you. No. Try again. You're close. This makes me feel little better. No, you Do you need help? Left column. You know, I will say I admire OpenAI's restraint in not making it talk back to you makes it feel a lot more like a professional tool and less like utter chaos. A thing I would like is similar to like how I use Whisperer flow, Super Whisper, Typefully, all those types of tools with like a dedicated key on the keyboard. I would like that a lot where I have a key I press, tell it to do a thing, and then it goes and does the thing with like double tap to stop or something. Or maybe even just like a keyword, like I say, hey, skydive, go do this, and then it can. Nope, you're close-ish. Nope, nope. If I show you the right way, will it help? Okay. Does it make sense now? Can you explain to the class why that was so hard for you? Thank you. Okay, now win Tic-Tac-Toe. It's not that hard. It's a kids game. Why why would that space ever make sense? No, no, I I need you to we're going to take a second. Stop going. I need you to explain in detail why you placed the bottom right. There is no winning play from that placement. Your second turn was the mistake. Why did you put the X bottom right? Not only did bottom right not force a win, it was the only borderline useless move you could make there. I I cannot believe how bad you are at this. Oh, only had one reply there. That that's you're not taking the L properly. I do need you to do something for me though. My assistant, Alyssa, Alleycat on Twitch, needs to have the editor role on Twitch. So go to my Twitch dashboard and figure that out for me. Yeah, give her the lead moderator and editor roles. Cool. Awesome. Go back to the stream manager dash. PC Style just linked a difficult captcha. Can you have a try that? Ooh, that's a fun one. Good work, PC. >> Oof. Looks like he didn't do well. Try again. Let's see if it'll do it this time. It passed. Look at that. Okay, one more I want you to try. Go to classic.minecraft.net and build me a nice house. That's my messages. Don't go there. Definitely don't go there. Thank you. I think you can press one through nine to change the items in your inventory instead of having to click things, cuz you're not very good at clicking. Thank you. Okay, so does not have the greatest Minecraft skills. I think we have uh we've shown the things I want to here. What a journey though. God, I I heard that this was cool. I did not know it would be this cool. There are definitely edges. It's far from perfect, but holy  it is It's one of those like you get a taste of the future moments. The the closest thing I can think of to this for my recent experiences is how it felt after you set up the Apple Vision Pro for the first time. It was truly unbelievable to just like see a window open on like a table in front of you and then leave somewhere and come back and it's still where it was. This this is giving that feeling of like it's a it's a taste of the future. And man, if you could combine the Vision Pro and this, oh, oh man. I I'm suddenly even more excited for the inevitable of OpenAI becoming a a hardware company because Apple is holding back the entire industry right now. Man, I am really excited about this. Whether this is a bunch of like business bros getting through their email faster or somebody who doesn't have use of their hands being able to do real work on a computer again, this is the future. That was cooler than I thought. I don't know how I will use this in my own day-to-day, but I will definitely give it a shot and report back as to what I end up doing with it. I'm curious how you all feel. I know we're mostly a developer audience here, but do things like this appeal to you or is this more like a thing you're going to show your family over the holiday break? Let me know how y'all feel and what you're going to be using Skydive for. And until next time, Peace, nerds.
