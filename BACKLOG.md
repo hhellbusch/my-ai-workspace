@@ -44,6 +44,13 @@ From the chart directory: `helm lint .` and `helm template test-release . -f ci/
 
 ## Up Next
 
+### Review zanshin-pi-extension — simplify and drop what's unused
+- **Product:** submodules/zanshin-pi-extension (+ AGENTS.md, which treats its `kit/` as canonical L0)
+- **Context:** Built out long ago; revisiting pi now that a local model works (2026-12-24: Qwen4-35B-A3B on llama.cpp ROCm, pi via `local/qwen4-35b-a3b` — see the local-LLM journal on `experiment/local-llm-qwen4`). Goal: simplify and drop commands, kit docs, and prompt injections that aren't earning their keep.
+- **A concrete criterion:** on the local model every token pi's extensions add to the system prompt is paid on each cold first turn (~1,000 tok/s prefill on ROCm; prefix cache covers later turns). Measure what each zanshin piece injects (`pi` session token counts with and without the package), list which commands were actually used (session history), then cut or merge. Pairs with the "Workspace architecture for local LLM efficiency" item below.
+- **Watch:** AGENTS.md links many `kit/` files as canonical — removals need a matching AGENTS.md pass.
+- **Added:** 2026-12-24
+
 ### Peer deck: Field Notes presentation — iterative passes
 - **Product:** presentations / meta
 - **Context:** Slide deck for sharing workspace with peers (`presentations/field-notes-for-peers.md`). Pass 3 (2026-05-29): restructured for engineers new to coding agents — basics first, Field Notes as example, reading map levels 0–5. Capture doc: `.planning/field-notes-peer-deck/NOTES.md`. Remaining: optional live-demo appendix, voice-approved title, export check.
