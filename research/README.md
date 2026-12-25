@@ -31,6 +31,8 @@ Research workspaces containing fetched sources, analysis findings, and assessmen
 | `lauren-tan-all-code-is-slop/` | Lauren Tan (AI Engineer) — trust pyramid, lint over prose, verification before a factory | 1 transcript | [README.md](lauren-tan-all-code-is-slop/README.md) · [library](../library/lauren-tan-all-code-is-slop.md) |
 | `agent-memory-workstream-portfolio/` | Agent memory products (Hindsight et al.) vs git workstream/portfolio | 5 sources + landscape | [assessment](agent-memory-workstream-portfolio/assessment.md) · [handoff](agent-memory-workstream-portfolio/handoff-prompt.md) |
 | `software-systems-maturity/` | Resurrect 2016–2017 maturity deck — trailhead + axis deep dives | Done (pending PR merge) | [trailhead](../docs/ai-engineering/software-systems-maturity.md) · [deep dives](../docs/ai-engineering/maturity/README.md) · [artifact map](software-systems-maturity/findings/artifact-map.md) |
+| `zach-lloyd-factory-engineering/` | Zach Lloyd (Warp) — software engineering as factory engineering | 1 transcript | [README](zach-lloyd-factory-engineering/README.md) · [library](../library/zach-lloyd-factory-engineering.md) |
+| `idrac-vault-credentials/` | iDRAC / BMC credential lifecycle vs HashiCorp Vault | Gather complete | [README](idrac-vault-credentials/README.md) · [library stub](../library/idrac-vault-credentials.md) |
 
 ## Structure Convention
 
