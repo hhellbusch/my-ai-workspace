@@ -14,8 +14,7 @@ This command is read-only. It reports findings organized by severity and asks wh
 </objective>
 
 <context>
-- Repo structure conventions: `.cursor/rules/repo-structure.mdc`
-- Project description: `.cursorrules` (Project Contents section)
+- Repo structure conventions: `AGENTS.md` (Workspace Structure section)
 - Root README: `README.md` (Directory Structure section)
 - Docs index: `docs/README.md`
 - Research index: `research/README.md`
@@ -67,11 +66,11 @@ Resolve each extracted path relative to the containing file's directory before c
 
 Compare documented inventories against what actually exists on disk.
 
-### 2a. .cursorrules Project Contents
-- Parse the "Project Contents" section of `.cursorrules`
+### 2a. AGENTS.md Workspace Structure
+- Parse the "Workspace Structure" section of `AGENTS.md`
 - Compare against actual directories and their contents
-- Flag: directories or content on disk but missing from .cursorrules
-- Flag: entries in .cursorrules that don't match what's on disk
+- Flag: directories or content on disk but missing from AGENTS.md
+- Flag: entries in AGENTS.md that don't match what's on disk
 
 ### 2b. Root README.md Directory Structure
 - Parse the directory tree in `README.md`
@@ -80,8 +79,8 @@ Compare documented inventories against what actually exists on disk.
 - Flag: stale entries in the tree
 
 ### 2c. Meta-System Counts
-- Count actual files in `.agents/skills/`, `.cursor/skills/`, `.cursor/agents/`
-- Compare against any documented counts in README.md or .cursorrules
+- Count actual files in `.agents/skills/` and `rules/`
+- Compare against any documented counts in README.md
 - Flag mismatches
 
 ### 2d. docs/README.md — orphan and broken-reference check
@@ -124,8 +123,7 @@ Identify content that exists but isn't linked from its natural parent or peers.
 - **docs/ files**: covered by Layer 2d — any file not in docs/README.md is orphaned
 - **research/ directories**: directories in `research/` not linked from research/README.md
 - **Skills**: skills in `.agents/skills/` (auto-discovered; no registry needed)
-- **Skills**: skills in `.cursor/skills/` not documented in .cursorrules
-- **Rules**: list what rules exist in `.cursor/rules/` (informational only)
+- **Rules**: list what rules exist in `rules/` (informational only)
 
 ### 3b. Missing Cross-Links
 - Check each docs/ essay's "Related Reading" section (if it has one) for links to other docs/ essays
@@ -146,20 +144,19 @@ Identify content that exists but isn't linked from its natural parent or peers.
 ## Layer 4: Freshness Flags
 
 ### 4a. Stale Descriptions
-- Compare .cursorrules "Documentation (docs/)" description against actual docs/README.md contents
+- Compare the docs/ description in AGENTS.md (Workspace Structure) against actual docs/README.md contents
 - Check if backlog "Last updated" date is more than 2 weeks old with no recent commits
 - Check .planning/ ROADMAP progress tables against actual phase completion (SUMMARY.md files)
 
 ### 4b. Potential Regressions
-- If any `.cursor/skills/*/SKILL.md` references files that don't exist (broken skill references)
 - If any `.agents/skills/*/SKILL.md` references files via @ syntax that don't exist
-- If any `.cursor/rules/*.md` references files that don't exist
+- If any `rules/*.md` references files that don't exist
 
 ## Layer 5: Review Coverage
 
 Scan all committed markdown files for `review:` frontmatter blocks. Categorize files by content type and report validation status.
 
-Reference: `.cursor/rules/review-tracking.md` for the frontmatter convention and `AI-DISCLOSURE.md` for validation type definitions.
+Reference: `rules/review-tracking.md` for the frontmatter convention and `AI-DISCLOSURE.md` for validation type definitions.
 
 ### 5a. Coverage by Category
 
@@ -175,7 +172,7 @@ Surface `status: unreviewed` files prominently — these are the active review q
 Categories:
 - **Essays**: `docs/**/*.md` (excluding README.md files)
 - **DevOps**: `devops/ansible/**/*.md`, `devops/ocp/**/*.md`, `devops/argo/**/*.md`, `devops/coreos/**/*.md`, `devops/rhacm/**/*.md`, `devops/vault/**/*.md`
-- **Meta-system**: `.agents/skills/**/*.md`, `.cursor/skills/**/*.md`, `.cursor/rules/*.md`
+- **Meta-system**: `.agents/skills/**/*.md`, `rules/*.md`
 - **Research**: `research/**/*.md`, `library/**/*.md`
 
 ### 5b. Biographical Content Without `voice-approved`
@@ -235,7 +232,7 @@ Present findings organized by severity:
 - [ ] `file.md` line N: link to `path/that/does/not/exist`
 
 ### Registry Drift (update these)
-- [ ] `.cursorrules` missing: [description of what's missing]
+- [ ] `AGENTS.md` Workspace Structure missing: [description of what's missing]
 - [ ] `README.md` directory tree missing: `.planning/`
 - [ ] Meta-system count: says N commands, actually M
 
@@ -261,7 +258,7 @@ After reporting, ask: "Want me to fix any of these? Reply with numbers, categori
 
 <success_criteria>
 - Every committed markdown file scanned for internal link integrity
-- All registry documents (.cursorrules, README.md, docs/README.md, research/README.md) compared against disk
+- All registry documents (AGENTS.md, README.md, docs/README.md, research/README.md) compared against disk
 - Meta-system artifacts (skills, commands, rules, agents) checked for coherence
 - Cross-reference gaps identified with specific suggestions
 - Review coverage reported by content category with validation type breakdown

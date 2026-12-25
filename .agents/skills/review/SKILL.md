@@ -13,8 +13,8 @@ This command is read-only. It reports findings and asks for confirmation before 
 </objective>
 
 <context>
-- Repo conventions: `.cursor/rules/repo-structure.mdc`
-- Cross-linking and registry rules: `.cursor/rules/cross-linking.md`
+- Repo conventions: `AGENTS.md` (Workspace Structure section)
+- Cross-linking and registry rules: `AGENTS.md` (Cross-Linking section) and `.agents/skills/cross-link/SKILL.md`
 - Review frontmatter: `rules/review-tracking.md`
 - Automated frontmatter check: `scripts/check-review-frontmatter.py`
 - Current changes: `git status`
@@ -35,13 +35,12 @@ This command is read-only. It reports findings and asks for confirmation before 
 
 3. **README coverage** — For each new directory, check it has a README.md. For each new file in an existing directory, check the directory's README is updated to mention it (if the README maintains a contents list).
 
-4. **Cross-reference and registry check** — For new content, verify the registries from `.cursor/rules/cross-linking.md` are updated:
+4. **Cross-reference and registry check** — For new content, verify the registries from `AGENTS.md` (Cross-Linking section) and `.agents/skills/cross-link/SKILL.md` are updated:
    - If new doc in `docs/`: is it in the track `README.md` and `docs/README.md` cross-track list?
    - If new file in `library/`: is it in `library/README.md` enriched entries table AND `library/catalog.md`?
    - If new research directory: is it listed in `research/README.md`?
    - If new skill in `.agents/skills/`: auto-discovered by all clients, no registry update needed.
-   - If new project in `.planning/`: is it in `.cursorrules` planning section?
-   - If new prompt: is it numbered correctly in `.prompts/` and listed in `.cursorrules`?
+   - If new project in `.planning/`: does it have a `BRIEF.md` and a `BACKLOG.md` entry?
    - If new backlog items: are dates and product tags present?
    - **Quick link spot-check**: For each new or modified markdown file, verify any internal links (relative paths) resolve to files that exist. Flag broken links.
    - **External URL verification**: For each new or modified markdown file, identify any new external URLs (http/https). Fetch each URL to confirm it resolves (not 404, not redirect to unrelated page). AI models fabricate plausible-looking URLs — this is a known failure mode, not an edge case. Flag any unverified or broken external links.

@@ -12,7 +12,7 @@ This command is **read-only**. It reports findings but does not move or modify f
 
 ### Step 1: Load conventions
 
-Read `.cursor/rules/repo-structure.mdc` to load the directory map, placement rules, and naming conventions.
+Read `AGENTS.md` (Workspace Structure section) to load the directory map, placement rules, and naming conventions.
 
 ### Step 2: Scan the repo root
 
@@ -36,9 +36,9 @@ Read the root `README.md` and find the "Directory Structure" section. Compare th
 - Directories on disk but missing from README as **"README out of date — missing entry"**
 - Directories in README but not on disk as **"README out of date — stale entry"**
 
-### Step 5: Check .cursorrules project contents
+### Step 5: Check AGENTS.md workspace structure
 
-Read `.cursorrules` and find the "Project Contents" section. Compare against actual directories. Flag mismatches the same way as Step 4.
+Read `AGENTS.md` and find the "Workspace Structure" section. Compare against actual directories. Flag mismatches the same way as Step 4.
 
 ### Step 6: Spot-check placement rules
 
@@ -63,7 +63,7 @@ Present findings organized by severity:
 
 ### Stale References
 - [ ] `README.md` directory map missing: `{dir}/`
-- [ ] `.cursorrules` project contents missing: `{dir}/`
+- [ ] `AGENTS.md` workspace structure missing: `{dir}/`
 
 ### Convention Violations
 - [ ] `Directory_Name/` — should be lowercase-hyphenated
