@@ -77,6 +77,7 @@ For adding new references with enrichment, use `/reference add`. For bulk additi
 | Rethinking Open Source Mentorship in the AI Era | GitHub Blog | 2025 | https://github.blog/open-source/maintainers/rethinking-open-source-mentorship-in-the-ai-era/ | open-source, mentorship, ai, pr-review, maintainer-burnout | — |
 | OCP Container Density / Overcommit (landscape) | Field Notes research | 2026 | research/ocp-container-density-overcommit/ | openshift, bare-metal, density, overcommit, CRO, VPA, HPA | [enriched](ocp-container-density-overcommit.md) |
 | How LLMs Work (landscape) | Field Notes research | 2026 | research/how-llms-work/ | llm, transformer, attention, tokenization, gpt, rlhf | [enriched](how-llms-work.md) |
+| Plural.sh | Plural | 2026 | https://www.plural.sh/ | plural, infrastructure-agents, workbenches, mcp, skills | [enriched](plural-sh.md) |
 
 ## Online Courses
 
