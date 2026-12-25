@@ -16,6 +16,7 @@
 # hit prints file:line but never the matched term. Missing file: one-line notice.
 #
 # Bypass once: SKIP_PUBLISH_GATE=1 (or git commit --no-verify).
+# PUBLISH_GATE_GITLEAKS=0 ignores an installed gitleaks and uses the built-in regexes.
 set -euo pipefail
 
 MODE=staged
@@ -24,7 +25,9 @@ CI_MODE=0
 while (($#)); do
   case "$1" in
     --staged) MODE=staged ;;
-    --range) MODE=range; RANGE="${2:?--range needs A..B}"; shift ;;
+    --range)
+      [[ -n "${2:-}" ]] || { echo "publish-gate: --range needs A..B" >&2; exit 2; }
+      MODE=range; RANGE="$2"; shift ;;
     --ci) CI_MODE=1 ;;
     -h|--help) sed -n '2,20p' "$0"; exit 0 ;;
     *) echo "publish-gate: unknown argument: $1" >&2; exit 2 ;;
@@ -53,9 +56,10 @@ else
 fi
 
 # Split the diff into META/TEXT. 'inhdr' guards against an added line that
-# itself starts with "++ " being mistaken for a "+++ b/path" header.
+# itself starts with "++ " being mistaken for a "+++ b/path" header. The prefixes
+# are pinned because the awk below strips "b/", whatever diff.noprefix says.
 git -c core.quotepath=off diff "${DIFF_ARGS[@]}" -U0 --no-color --no-ext-diff \
-    --diff-filter=ACMR |
+    --src-prefix=a/ --dst-prefix=b/ --diff-filter=ACMR |
   awk -v meta="$META" -v text="$TEXT" '
     /^diff --git / { inhdr = 1; next }
     inhdr && /^\+\+\+ / {
@@ -116,9 +120,12 @@ if ((CI_MODE == 0)); then
 fi
 
 # --- 3. secrets ---
-if ((CI_MODE == 0)) && command -v gitleaks >/dev/null 2>&1 && [[ "$MODE" == staged ]]; then
-  if ! gitleaks git --staged --redact --no-banner -v >"$TMP/gl" 2>&1 &&
-     ! gitleaks protect --staged --redact --no-banner -v >"$TMP/gl" 2>&1; then
+if ((CI_MODE == 0)) && [[ "${PUBLISH_GATE_GITLEAKS:-1}" != 0 ]] && command -v gitleaks >/dev/null 2>&1 &&
+   [[ "$MODE" == staged ]]; then
+  # 'git' replaced 'protect' in gitleaks 8.19. Pick one by what exists, never by
+  # exit status: a real finding also exits non-zero and must not trigger a retry.
+  if gitleaks git --help >/dev/null 2>&1; then GL=(git); else GL=(protect); fi
+  if ! gitleaks "${GL[@]}" --staged --redact --no-banner -v >"$TMP/gl" 2>&1; then
     echo "publish-gate: FAIL gitleaks found secrets (redacted):"
     sed 's/^/  /' "$TMP/gl"
     FAIL=1

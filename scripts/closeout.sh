@@ -27,16 +27,14 @@ CHECKS_OK=1
 
 hdr() { printf '\n== %s ==\n' "$1"; }
 
-# Base to compare against: upstream, else origin's default branch.
-BASE=""
-if [[ -n "$UPSTREAM" ]]; then
-  BASE="$UPSTREAM"
-else
-  for cand in "$(git symbolic-ref --quiet --short "refs/remotes/$REMOTE/HEAD" 2>/dev/null || true)" \
-              "$REMOTE/main" "$REMOTE/master"; do
-    if [[ -n "$cand" ]] && git rev-parse --verify --quiet "$cand" >/dev/null; then BASE="$cand"; break; fi
-  done
-fi
+# DEFAULT is origin's default branch: what a PR compares against.
+DEFAULT=""
+for cand in "$(git symbolic-ref --quiet --short "refs/remotes/$REMOTE/HEAD" 2>/dev/null || true)" \
+            "$REMOTE/main" "$REMOTE/master"; do
+  if [[ -n "$cand" ]] && git rev-parse --verify --quiet "$cand" >/dev/null; then DEFAULT="$cand"; break; fi
+done
+# BASE is what the checks cover: commits not yet on upstream, else not yet on DEFAULT.
+BASE="${UPSTREAM:-$DEFAULT}"
 
 # ---------- 1. checks ----------
 hdr "Checks"
@@ -51,9 +49,15 @@ if [[ -n "$BASE" ]] && [[ -n "$(git rev-list "$BASE..HEAD" 2>/dev/null | head -1
   echo "-- publish gate on commits not yet on $BASE"
   MB="$(git merge-base "$BASE" HEAD)"
   bash scripts/publish-gate.sh --range "$MB..HEAD" || CHECKS_OK=0
-  if git diff --name-only "$MB..HEAD" | grep -qE '^(devops|docs)/.*\.md$|^scripts/check-(markdown-links|review-frontmatter)'; then
+  # quotepath off: otherwise non-ASCII names come back quoted and never match.
+  CHANGED_MD="$(git -c core.quotepath=off diff --name-only --diff-filter=ACMR "$MB..HEAD")"
+  if grep -qE '^(devops|docs)/.*\.md$|^scripts/check-(markdown-links|review-frontmatter)' <<<"$CHANGED_MD"; then
     echo "-- markdown checks (branch touches devops/docs markdown)"
-    python3 scripts/check-review-frontmatter.py --ci || CHECKS_OK=0
+    # --ci off GitHub only sees uncommitted files, so name the committed ones.
+    mapfile -t FM_FILES < <(grep -E '^(devops|docs)/.*\.md$' <<<"$CHANGED_MD" || true)
+    if ((${#FM_FILES[@]})); then
+      python3 scripts/check-review-frontmatter.py "${FM_FILES[@]}" || CHECKS_OK=0
+    fi
     bash scripts/check-markdown-links.sh || CHECKS_OK=0
   fi
 fi
@@ -107,10 +111,10 @@ if [[ -z "$WEB" || -z "$BRANCH" ]]; then
   echo "  no GitHub remote or detached HEAD; skipping"
 else
   echo "  branch:  $WEB/tree/$BRANCH"
-  if [[ -n "$BASE" ]]; then
-    echo "  compare: $WEB/compare/${BASE#"$REMOTE"/}...$BRANCH"
-    MB="$(git merge-base "$BASE" HEAD)"
-    CHANGED="$(git diff --name-only --diff-filter=ACMR "$MB..HEAD")"
+  if [[ -n "$DEFAULT" ]]; then
+    echo "  compare: $WEB/compare/${DEFAULT#"$REMOTE"/}...$BRANCH"
+    MB="$(git merge-base "$DEFAULT" HEAD)"
+    CHANGED="$(git -c core.quotepath=off diff --name-only --diff-filter=ACMR "$MB..HEAD")"
     if [[ -n "$CHANGED" ]]; then
       echo "  files changed on branch (links work once the branch is pushed):"
       while IFS= read -r f; do echo "    $WEB/blob/$BRANCH/$f"; done <<<"$CHANGED"
@@ -121,7 +125,7 @@ fi
 # ---------- 4. commit-group suggestions ----------
 if [[ -n "$STATUS" ]]; then
   hdr "Suggested commit groups (not run)"
-  git status --porcelain | cut -c4- | sed 's/^.* -> //' | tr -d '"' |
+  git -c core.quotepath=off status --porcelain | cut -c4- | sed 's/^.* -> //' | tr -d '"' |
     awk -F/ '{ print (NF > 1) ? ((NF > 2) ? $1 "/" $2 : $1) : "(root)" }' | sort -u |
     while IFS= read -r grp; do
       if [[ "$grp" == "(root)" ]]; then

@@ -3,6 +3,11 @@
 # Run: bash tests/publish-gate.test.sh
 set -euo pipefail
 
+# Isolate from the caller: no leaked bypass flags, and never an installed gitleaks
+# (it changes what the secret checks see). The gitleaks test opts back in with a stub.
+unset SKIP_PRE_COMMIT SKIP_PUBLISH_GATE SKIP_LINK_CHECK
+export PUBLISH_GATE_GITLEAKS=0
+
 SRC="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 T="$(mktemp -d)"
 trap 'rm -rf "$T"' EXIT
@@ -13,7 +18,8 @@ nope() { FAILN=$((FAILN + 1)); echo "FAIL - $1"; }
 
 # Fixture repo with the real scripts and hook.
 R="$T/repo"; mkdir -p "$R/scripts" "$R/.githooks"
-cp "$SRC/scripts/publish-gate.sh" "$SRC/scripts/closeout.sh" "$R/scripts/"
+cp "$SRC/scripts/publish-gate.sh" "$SRC/scripts/closeout.sh" "$SRC/scripts/check-review-frontmatter.py" "$R/scripts/"
+printf '#!/usr/bin/env bash\nexit 0\n' >"$R/scripts/check-markdown-links.sh"   # link check is not under test
 cp "$SRC/.githooks/pre-commit" "$R/.githooks/"
 git -C "$R" init -q -b main
 git -C "$R" config user.email t@example.invalid
@@ -92,6 +98,42 @@ reset
 echo fine >"$R/h.txt"; git -C "$R" add h.txt
 if git -C "$R" commit -q -m ok >/dev/null 2>&1; then ok "pre-commit hook allows clean commit"; else nope "hook allows clean commit"; fi
 
+# 8b. the hook works when git commit runs from a subdirectory
+mkdir -p "$R/sub"; echo ok >"$R/sub/k.txt"; git -C "$R" add sub/k.txt
+if (cd "$R/sub" && git commit -q -m sub >/dev/null 2>&1); then ok "pre-commit hook runs from a subdirectory"; else nope "hook from subdirectory"; fi
+printf '<<<<<<< HEAD\n' >"$R/sub/m.txt"; git -C "$R" add sub/m.txt
+if (cd "$R/sub" && git commit -q -m bad >/dev/null 2>&1); then nope "hook blocks bad commit from a subdirectory"; else ok "hook blocks bad commit from a subdirectory"; fi
+reset
+
+# 8c. diff.noprefix must not shift reported file names
+git -C "$R" config diff.noprefix true
+printf '<<<<<<< HEAD\n' >"$R/docs.txt"; git -C "$R" add docs.txt
+if out="$(gate)"; then nope "noprefix: markers blocked"; else
+  if grep -q ' docs.txt:1' <<<"$out"; then ok "diff.noprefix does not corrupt file names"; else nope "noprefix names: $out"; fi
+fi
+git -C "$R" config --unset diff.noprefix
+reset
+
+# 8d. usage errors exit 2
+(cd "$R" && bash scripts/publish-gate.sh --range >/dev/null 2>&1) && rc=0 || rc=$?
+if ((rc == 2)); then ok "--range without a value exits 2"; else nope "--range without value exit code $rc"; fi
+
+# 8e. a gitleaks finding is reported, not replaced by a fallback attempt
+mkdir -p "$T/bin"
+cat >"$T/bin/gitleaks" <<'STUB'
+#!/usr/bin/env bash
+case "$1" in
+  git) [[ "${2:-}" == --help ]] && exit 0; echo "Finding: stub-secret at s.txt:1"; exit 1 ;;
+  protect) echo "Error: unknown command protect"; exit 1 ;;
+esac
+STUB
+chmod +x "$T/bin/gitleaks"
+echo "k = v" >"$R/s.txt"; git -C "$R" add s.txt
+if out="$(cd "$R" && PATH="$T/bin:$PATH" PUBLISH_GATE_GITLEAKS=1 bash scripts/publish-gate.sh --staged 2>&1)"; then nope "gitleaks finding blocked"; else
+  if grep -q 'stub-secret' <<<"$out" && ! grep -q 'unknown command' <<<"$out"; then ok "gitleaks finding reported, not overwritten by fallback"; else nope "gitleaks report: $out"; fi
+fi
+reset
+
 # 9. --range mode (CI) and --ci skips the denylist
 git -C "$R" checkout -q -b feature/x
 printf 'zorblax\n<<<<<<< HEAD\n' >"$R/i.txt"; git -C "$R" add i.txt; git -C "$R" commit -q --no-verify -m bad
@@ -141,6 +183,23 @@ if out="$(cd "$R" && bash scripts/closeout.sh --push 2>&1)"; then
 else nope "closeout --push (tracks main): $out"; fi
 git -C "$R" checkout -q feature/x
 git -C "$R" stash pop -q 2>/dev/null || true
+
+# closeout checks committed markdown, including non-ASCII names, and compares to the default branch
+if python3 -c 'import yaml' 2>/dev/null; then
+  git -C "$R" checkout -q -b feature/md origin/main
+  mkdir -p "$R/docs"; echo "# no frontmatter" >"$R/docs/é.md"; git -C "$R" add docs; git -C "$R" commit -q --no-verify -m md
+  if out="$(cd "$R" && bash scripts/closeout.sh 2>&1)"; then nope "closeout catches committed doc without frontmatter: $out"; else
+    if grep -q 'markdown checks' <<<"$out"; then ok "closeout catches committed doc without frontmatter (non-ASCII name)"; else nope "closeout md checks not run: $out"; fi
+  fi
+  git -C "$R" push -q -u origin feature/md   # pushed branch now tracks itself
+  git -C "$R" remote set-url --push origin "$T/remote.git"; git -C "$R" remote set-url origin https://github.com/o/r.git
+  out="$(cd "$R" && bash scripts/closeout.sh 2>&1 || true)"
+  git -C "$R" remote set-url origin "$T/remote.git"
+  if grep -q 'compare: https://github.com/o/r/compare/main...feature/md' <<<"$out"; then ok "closeout compares a pushed branch to the default branch"; else nope "compare URL: $(grep compare <<<"$out")"; fi
+else
+  echo "skip - closeout markdown checks (python3 yaml not installed)"
+fi
+git -C "$R" checkout -q feature/x
 
 # closeout without --push never commits
 before="$(git -C "$R" rev-parse HEAD)"; echo z >"$R/z.txt"
