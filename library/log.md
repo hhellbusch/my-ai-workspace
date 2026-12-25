@@ -351,3 +351,9 @@ Parseable: `grep "^## " library/log.md | tail -10`
 - **Wing:** ai-engineering
 - **Source:** research/plural-sh/ and docs/ai-engineering/plural-and-the-red-hat-fleet.md
 - **Note:** Stub replaced with a pointer to the public note. Working assessment stays in research and is not the citeable reference.
+
+## [2026-11-16] ingest | Lauren Tan — All Code Is Slop (Except Mine)
+- **Entry:** [lauren-tan-all-code-is-slop.md](lauren-tan-all-code-is-slop.md)
+- **Wing:** ai-engineering
+- **Source:** YouTube / research/lauren-tan-all-code-is-slop/sources/all-code-is-slop-except-mine.md
+- **Note:** Trust pyramid for agent volume: codebase and lint before prose, verification before a software factory. Grok Bot / Dune / pstack. Published 2026-11-14.
