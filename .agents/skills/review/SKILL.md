@@ -17,6 +17,8 @@ This command is read-only. It reports findings and asks for confirmation before 
 - Cross-linking and registry rules: `AGENTS.md` (Cross-Linking section) and `.agents/skills/cross-link/SKILL.md`
 - Review frontmatter: `rules/review-tracking.md`
 - Automated frontmatter check: `scripts/check-review-frontmatter.py`
+- Publish gate (conflict markers, private denylist, secrets): `scripts/publish-gate.sh --staged`; the commit hook runs it too
+- Closeout (checks, uncommitted/unpushed across submodules, GitHub URLs, optional `--push`): `scripts/closeout.sh`
 - Current changes: `git status`
 - Staged diff: `git diff --cached --stat`
 - Unstaged diff: `git diff --stat`

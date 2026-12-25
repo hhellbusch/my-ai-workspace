@@ -1,0 +1,47 @@
+name: Publish gate
+
+# Conflict markers + secrets on the PR or push range. The name denylist is
+# private (~/.config/publish-denylist.txt) and only runs locally, by design.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  conflict-markers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check added lines for conflict markers and secret patterns
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_REF: ${{ github.base_ref }}
+          BEFORE: ${{ github.event.before }}
+          SHA: ${{ github.sha }}
+        run: |
+          if [[ "$EVENT" == "pull_request" ]]; then
+            RANGE="origin/${BASE_REF}...HEAD"
+          elif [[ "$BEFORE" =~ ^0+$ ]] || ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            RANGE="${SHA}~1..${SHA}"
+          else
+            RANGE="${BEFORE}..${SHA}"
+          fi
+          echo "range: $RANGE"
+          bash scripts/publish-gate.sh --ci --range "$RANGE"
+
+  gitleaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

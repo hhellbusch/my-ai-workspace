@@ -12,7 +12,13 @@ That sets `core.hooksPath` to `.githooks` for **this repo only** (local git conf
 
 ## Pre-commit
 
-When a commit stages `devops/` or `docs/` markdown (or the markdown check scripts), the hook runs:
+Every commit runs the **publish gate** first (`scripts/publish-gate.sh --staged`), on added lines only:
+
+1. Conflict markers (`<<<<<<< `, a lone `=======`, `>>>>>>> `).
+2. Private denylist: case-insensitive whole-word match against `~/.config/publish-denylist.txt` (override with `PUBLISH_DENYLIST=/path`). One term per line, `#` comments. The list stays outside the repo, so this check is local-only; CI cannot run it. A hit prints `file:line` and never the term. If the file is missing you get a one-line notice and the check is skipped.
+3. Secrets: `gitleaks` if installed, otherwise built-in patterns (private key blocks, `sk-ant-`, `sk-proj-`, `ghp_`/`github_pat_`, AWS access keys).
+
+Then, when a commit stages `devops/` or `docs/` markdown (or the markdown check scripts), the hook runs:
 
 1. `python3 scripts/check-review-frontmatter.py --staged`
 2. `bash scripts/check-markdown-links.sh` (full tree — same as CI)
@@ -25,9 +31,16 @@ If the commit has no scoped markdown, the hook exits immediately.
 |------|---------|
 | Skip all hooks once | `git commit --no-verify` |
 | Skip entire pre-commit | `SKIP_PRE_COMMIT=1 git commit` |
+| Skip publish gate only | `SKIP_PUBLISH_GATE=1 git commit` |
 | Skip link check only | `SKIP_LINK_CHECK=1 git commit` |
 
-CI still runs both checks on pull requests and pushes to `main`.
+CI still runs the markdown checks on pull requests and pushes to `main`, plus conflict markers and gitleaks (`.github/workflows/publish-gate.yml`).
+
+## closeout.sh
+
+`scripts/closeout.sh` runs the checks, lists uncommitted changes and unpushed commits for the repo and each submodule, and prints GitHub URLs for files changed on the branch. `--push` pushes the current branch (setting an upstream if needed) and refuses on `main`/`master` or a diverged branch. It never commits.
+
+Test: `bash tests/publish-gate.test.sh`.
 
 ## Uninstall
 

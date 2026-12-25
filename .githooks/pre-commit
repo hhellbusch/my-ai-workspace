@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Optional local pre-commit hook — install: bash scripts/install-githooks.sh
-# Skips when no devops/docs markdown (or check scripts) are staged.
-# Bypass: git commit --no-verify  |  SKIP_PRE_COMMIT=1 git commit
+# 1. Publish gate on every commit: conflict markers, private denylist, secrets.
+# 2. Markdown checks, skipped when no devops/docs markdown (or check scripts) are staged.
+# Bypass: git commit --no-verify  |  SKIP_PRE_COMMIT=1 git commit  |  SKIP_PUBLISH_GATE=1 git commit
 set -euo pipefail
 
 ROOT="$(git rev-parse --show-toplevel)"
@@ -15,6 +16,8 @@ mapfile -t STAGED < <(git diff --cached --name-only --diff-filter=ACMR)
 if ((${#STAGED[@]} == 0)); then
   exit 0
 fi
+
+bash scripts/publish-gate.sh --staged
 
 needs_markdown_checks=0
 for path in "${STAGED[@]}"; do
