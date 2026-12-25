@@ -140,7 +140,7 @@ object "openshift-etcd"/"openshift-service-ca.crt" not registered
 network   4.18.14   True   False   True   23h
 Error while synchronizing spec and status of infrastructures.config.openshift.io/cluster: 
 Error on validating API VIPs and Machine Networks: 
-VIP '10.46.124.13' cannot be found in any machine network
+VIP '192.0.2.13' cannot be found in any machine network
 ```
 
 **What This Means:**
@@ -157,8 +157,8 @@ VIP '10.46.124.13' cannot be found in any machine network
 ### Primary Issue: Installation Configuration Error
 
 **The Error:**
-- API VIP: `10.46.124.13`
-- Machine Network: Unknown, but doesn't include `10.46.124.13`
+- API VIP: `192.0.2.13`
+- Machine Network: Unknown, but doesn't include `192.0.2.13`
 - Network operator cannot validate the configuration
 - Has been degraded for 23 hours
 
@@ -210,12 +210,12 @@ VIP '10.46.124.13' cannot be found in any machine network
 # In install-config.yaml
 networking:
   machineNetwork:
-  - cidr: 10.46.124.0/24    # Example
+  - cidr: 192.0.2.0/24    # Example
 
 platform:
   baremetal:
-    apiVIP: 10.46.124.13      # Must be in machineNetwork CIDR ✓
-    ingressVIP: 10.46.124.14  # Must be in machineNetwork CIDR ✓
+    apiVIP: 192.0.2.13      # Must be in machineNetwork CIDR ✓
+    ingressVIP: 192.0.2.14  # Must be in machineNetwork CIDR ✓
 ```
 
 ### 2. etcd Recovery Techniques
@@ -363,12 +363,12 @@ oc get pods -n openshift-etcd
    # Verify these are consistent
    networking:
      machineNetwork:
-     - cidr: 10.46.124.0/24    # Your actual network
+     - cidr: 192.0.2.0/24    # Your actual network
    
    platform:
      baremetal:
-       apiVIP: 10.46.124.13      # Must be in machineNetwork range
-       ingressVIP: 10.46.124.14  # Must be in machineNetwork range
+       apiVIP: 192.0.2.13      # Must be in machineNetwork range
+       ingressVIP: 192.0.2.14  # Must be in machineNetwork range
    ```
 
 3. **Verify BMC access to all nodes**
