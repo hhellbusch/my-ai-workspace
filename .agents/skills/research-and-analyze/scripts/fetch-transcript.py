@@ -219,7 +219,9 @@ def main():
             print(f"Error: {batch_file} not found")
             sys.exit(1)
 
-        output_dir = Path(args.output) if args.output else Path(".")
+        # With --batch FILE DIR, argparse puts DIR in the first positional (url).
+        out = args.output or args.url
+        output_dir = Path(out) if out else Path(".")
         output_dir.mkdir(parents=True, exist_ok=True)
 
         urls = [line.strip() for line in batch_file.read_text().splitlines() if line.strip() and not line.startswith("#")]

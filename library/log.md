@@ -339,3 +339,39 @@ Parseable: `grep "^## " library/log.md | tail -10`
 - **Wing:** ai-engineering
 - **Source:** YouTube / research/matt-pocock-fixing-pr-bottleneck/sources/fixing-the-pr-bottleneck-matt-pocock-aihero.md
 - **Note:** Software-factory brakes, lying checks, deep modules, implement vs review context budgets, reviewer-commits, one-way doors, retro. Assessment written.
+
+## [2026-10-13] ingest | Plural.sh
+- **Entry:** [plural-sh.md](plural-sh.md)
+- **Wing:** ai-engineering
+- **Source:** product docs / research/plural-sh/sources/
+- **Note:** Landscape stub. What Plural does versus Claude Code, Codex, or Cursor plus skills and MCP. Full enrichment pending analysis.
+
+## [2026-10-14] enrich | Plural.sh
+- **Entry:** [plural-sh.md](plural-sh.md)
+- **Wing:** ai-engineering
+- **Source:** research/plural-sh/ and docs/ai-engineering/plural-and-the-red-hat-fleet.md
+- **Note:** Stub replaced with a pointer to the public note. Working assessment stays in research and is not the citeable reference.
+
+## [2026-10-05] ingest | Zach Lloyd — Software Engineering Is Becoming Factory Engineering (AI Engineer)
+- **Entry:** [zach-lloyd-factory-engineering.md](zach-lloyd-factory-engineering.md)
+- **Wing:** ai-engineering
+- **Source:** YouTube / research/zach-lloyd-factory-engineering/sources/software-engineering-is-becoming-factory-engineering-zach-lloyd.md
+- **Note:** SDLC-as-factory. Triage on-ramp, product and tech specs, human gates, skill loop via an observer, measure shipped work against human and token time. Captions from the AI Engineer talk page; YouTube caption API was blocked.
+
+## [2026-09-26] ingest | iDRAC Credential Management and HashiCorp Vault
+- **Entry:** [idrac-vault-credentials.md](idrac-vault-credentials.md)
+- **Wing:** devops
+- **Source:** research/idrac-vault-credentials/
+- **Note:** Landscape stub. Gather complete; analysis pending. Dell OME/SCG as contrast; Vault as preferred SoR for BMC lifecycle.
+
+## [2026-11-16] ingest | Lauren Tan — All Code Is Slop (Except Mine)
+- **Entry:** [lauren-tan-all-code-is-slop.md](lauren-tan-all-code-is-slop.md)
+- **Wing:** ai-engineering
+- **Source:** YouTube / research/lauren-tan-all-code-is-slop/sources/all-code-is-slop-except-mine.md
+- **Note:** Trust pyramid for agent volume: codebase and lint before prose, verification before a software factory. Grok Bot / Dune / pstack. Published 2026-11-14.
+
+## [2026-12-25] ingest | Theo (t3.gg) — videos, Oct–Dec 2026 (34-video corpus)
+- **Entry:** [theo-t3gg-2026-q4.md](theo-t3gg-2026-q4.md)
+- **Wing:** ai-engineering
+- **Source:** YouTube / research/theo-t3gg-2026-q4/sources/ (34 transcripts)
+- **Note:** One corpus-level entry by design, not one per video. Gemini 4 Neon map plus four Sonnet extractions, cross-checked in findings.md (15 claims). Model selection over time, orchestration, skills/AGENTS.md, hill-climb method, local/open-model and pi critiques.
