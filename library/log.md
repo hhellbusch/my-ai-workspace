@@ -352,6 +352,18 @@ Parseable: `grep "^## " library/log.md | tail -10`
 - **Source:** research/plural-sh/ and docs/ai-engineering/plural-and-the-red-hat-fleet.md
 - **Note:** Stub replaced with a pointer to the public note. Working assessment stays in research and is not the citeable reference.
 
+## [2026-10-05] ingest | Zach Lloyd — Software Engineering Is Becoming Factory Engineering (AI Engineer)
+- **Entry:** [zach-lloyd-factory-engineering.md](zach-lloyd-factory-engineering.md)
+- **Wing:** ai-engineering
+- **Source:** YouTube / research/zach-lloyd-factory-engineering/sources/software-engineering-is-becoming-factory-engineering-zach-lloyd.md
+- **Note:** SDLC-as-factory. Triage on-ramp, product and tech specs, human gates, skill loop via an observer, measure shipped work against human and token time. Captions from the AI Engineer talk page; YouTube caption API was blocked.
+
+## [2026-09-26] ingest | iDRAC Credential Management and HashiCorp Vault
+- **Entry:** [idrac-vault-credentials.md](idrac-vault-credentials.md)
+- **Wing:** devops
+- **Source:** research/idrac-vault-credentials/
+- **Note:** Landscape stub. Gather complete; analysis pending. Dell OME/SCG as contrast; Vault as preferred SoR for BMC lifecycle.
+
 ## [2026-11-16] ingest | Lauren Tan — All Code Is Slop (Except Mine)
 - **Entry:** [lauren-tan-all-code-is-slop.md](lauren-tan-all-code-is-slop.md)
 - **Wing:** ai-engineering

@@ -58,7 +58,7 @@ review:
    - No CNI configuration
    
 5. **Root Cause (22:00):** VIP misconfiguration from initial installation
-   - API VIP `10.46.124.13` not in any machine network
+   - API VIP `192.0.2.13` not in any machine network
    - Network operator degraded for 23 hours
    - **Verdict:** Cluster not recoverable without reinstallation
 

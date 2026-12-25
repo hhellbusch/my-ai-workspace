@@ -30,12 +30,11 @@ Research workspaces containing fetched sources, analysis findings, and assessmen
 | `matt-pocock-fixing-pr-bottleneck/` | Matt Pocock (AI Engineer) — PR bottleneck, brakes, review skills | 1 transcript | [assessment.md](matt-pocock-fixing-pr-bottleneck/assessment.md) · [library](../library/matt-pocock-fixing-pr-bottleneck.md) |
 | `lauren-tan-all-code-is-slop/` | Lauren Tan (AI Engineer) — trust pyramid, lint over prose, verification before a factory | 1 transcript | [README.md](lauren-tan-all-code-is-slop/README.md) · [library](../library/lauren-tan-all-code-is-slop.md) |
 | `agent-memory-workstream-portfolio/` | Agent memory products (Hindsight et al.) vs git workstream/portfolio | 5 sources + landscape | [assessment](agent-memory-workstream-portfolio/assessment.md) · [handoff](agent-memory-workstream-portfolio/handoff-prompt.md) |
-<<<<<<< HEAD
 | `software-systems-maturity/` | Resurrect 2016–2017 maturity deck — trailhead + axis deep dives | Done (pending PR merge) | [trailhead](../docs/ai-engineering/software-systems-maturity.md) · [deep dives](../docs/ai-engineering/maturity/README.md) · [artifact map](software-systems-maturity/findings/artifact-map.md) |
-=======
 | `plural-sh/` | What Plural does, and how it sits next to ACM, Argo CD, and OpenShift | 16 of 16 fetched | [public note](../docs/ai-engineering/plural-and-the-red-hat-fleet.md) · [assessment](plural-sh/assessment.md) |
 | `redhat-agentic-tooling/` | Public Red Hat and upstream agent, MCP, and sandbox projects | Landscape, no console trial | [landscape](redhat-agentic-tooling/landscape.md) |
->>>>>>> e47a1c5 (docs: add a citeable note on Plural beside the Red Hat fleet)
+| `zach-lloyd-factory-engineering/` | Zach Lloyd (Warp) — software engineering as factory engineering | 1 transcript | [README](zach-lloyd-factory-engineering/README.md) · [library](../library/zach-lloyd-factory-engineering.md) |
+| `idrac-vault-credentials/` | iDRAC / BMC credential lifecycle vs HashiCorp Vault | Gather complete | [README](idrac-vault-credentials/README.md) · [library stub](../library/idrac-vault-credentials.md) |
 
 ## Structure Convention
 
