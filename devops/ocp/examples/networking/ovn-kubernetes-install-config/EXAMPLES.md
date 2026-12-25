@@ -54,7 +54,7 @@ networking:
   serviceNetwork:
   - 172.30.0.0/16
   machineNetwork:
-  - cidr: 10.46.124.0/24
+  - cidr: 192.0.2.0/24
   ovnKubernetesConfig:
     mtu: 1400
     genevePort: 6081
@@ -70,14 +70,14 @@ networking:
 
 platform:
   baremetal:
-    apiVIP: 10.46.124.10
-    ingressVIP: 10.46.124.11
+    apiVIP: 192.0.2.10
+    ingressVIP: 192.0.2.11
     provisioningNetwork: Disabled
     hosts:
     - name: master-0
       role: master
       bmc:
-        address: redfish-virtualmedia://10.46.124.20/redfish/v1/Systems/1
+        address: redfish-virtualmedia://192.0.2.20/redfish/v1/Systems/1
         username: admin
         password: changeme
         disableCertificateVerification: true
@@ -87,7 +87,7 @@ platform:
     - name: master-1
       role: master
       bmc:
-        address: redfish-virtualmedia://10.46.124.21/redfish/v1/Systems/1
+        address: redfish-virtualmedia://192.0.2.21/redfish/v1/Systems/1
         username: admin
         password: changeme
         disableCertificateVerification: true
@@ -97,7 +97,7 @@ platform:
     - name: master-2
       role: master
       bmc:
-        address: redfish-virtualmedia://10.46.124.22/redfish/v1/Systems/1
+        address: redfish-virtualmedia://192.0.2.22/redfish/v1/Systems/1
         username: admin
         password: changeme
         disableCertificateVerification: true
@@ -107,7 +107,7 @@ platform:
     - name: worker-0
       role: worker
       bmc:
-        address: redfish-virtualmedia://10.46.124.30/redfish/v1/Systems/1
+        address: redfish-virtualmedia://192.0.2.30/redfish/v1/Systems/1
         username: admin
         password: changeme
         disableCertificateVerification: true
@@ -117,7 +117,7 @@ platform:
     - name: worker-1
       role: worker
       bmc:
-        address: redfish-virtualmedia://10.46.124.31/redfish/v1/Systems/1
+        address: redfish-virtualmedia://192.0.2.31/redfish/v1/Systems/1
         username: admin
         password: changeme
         disableCertificateVerification: true
@@ -127,7 +127,7 @@ platform:
     - name: worker-2
       role: worker
       bmc:
-        address: redfish-virtualmedia://10.46.124.32/redfish/v1/Systems/1
+        address: redfish-virtualmedia://192.0.2.32/redfish/v1/Systems/1
         username: admin
         password: changeme
         disableCertificateVerification: true
@@ -447,7 +447,7 @@ networking:
   - 172.30.0.0/16
   - fd02::/112
   machineNetwork:
-  - cidr: 10.46.124.0/24
+  - cidr: 192.0.2.0/24
   - cidr: 2001:db8:1234::/64
   ovnKubernetesConfig:
     mtu: 1400
@@ -466,17 +466,17 @@ networking:
 platform:
   baremetal:
     apiVIPs:
-    - 10.46.124.10
+    - 192.0.2.10
     - 2001:db8:1234::10
     ingressVIPs:
-    - 10.46.124.11
+    - 192.0.2.11
     - 2001:db8:1234::11
     provisioningNetwork: Disabled
     hosts:
     - name: master-0
       role: master
       bmc:
-        address: redfish-virtualmedia://10.46.124.20/redfish/v1/Systems/1
+        address: redfish-virtualmedia://192.0.2.20/redfish/v1/Systems/1
         username: admin
         password: changeme
         disableCertificateVerification: true
