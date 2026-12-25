@@ -45,7 +45,7 @@ If the article is a URL, fetch it first and save it as `research/{subject}/sourc
 **Fetch the transcript:**
 
 ```bash
-python3 .cursor/skills/research-and-analyze/scripts/fetch-transcript.py \
+python3 .agents/skills/research-and-analyze/scripts/fetch-transcript.py \
   "{youtube-url}" \
   research/{subject-slug}/sources/ref-01-transcript.md
 ```
@@ -115,13 +115,13 @@ python3 .agents/skills/research-and-analyze/scripts/fetch-sources.py research/{s
 
 ```bash
 # Standard run with stealth headers and 4 concurrent workers
-python3 .cursor/skills/research-and-analyze/scripts/fetch-sources.py research/{subject}/ --stealth
+python3 .agents/skills/research-and-analyze/scripts/fetch-sources.py research/{subject}/ --stealth
 
 # Retry failures through a VPN/proxy
-python3 .cursor/skills/research-and-analyze/scripts/fetch-sources.py research/{subject}/ --retry-failed --stealth --proxy socks5://127.0.0.1:1080
+python3 .agents/skills/research-and-analyze/scripts/fetch-sources.py research/{subject}/ --retry-failed --stealth --proxy socks5://127.0.0.1:1080
 
 # Conservative: single-threaded, longer delays
-python3 .cursor/skills/research-and-analyze/scripts/fetch-sources.py research/{subject}/ --stealth --workers 1 --delay 3.0
+python3 .agents/skills/research-and-analyze/scripts/fetch-sources.py research/{subject}/ --stealth --workers 1 --delay 3.0
 ```
 
 ## Step 5b: Rename Fetched Files to `.txt`
