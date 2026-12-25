@@ -141,7 +141,10 @@ if ((PUSH)); then
   fi
   if ((!CHECKS_OK)); then echo "refusing: checks failed" >&2; exit 1; fi
   git fetch "$REMOTE" --quiet
-  CMP="${UPSTREAM:-}"
+  # A branch cut from origin/main tracks origin/main; that is a base, not a push target.
+  PUSH_UP="$UPSTREAM"
+  if [[ -n "$PUSH_UP" && "${PUSH_UP#*/}" != "$BRANCH" ]]; then PUSH_UP=""; fi
+  CMP="$PUSH_UP"
   if [[ -z "$CMP" ]] && git rev-parse --verify --quiet "refs/remotes/$REMOTE/$BRANCH" >/dev/null; then
     CMP="$REMOTE/$BRANCH"   # same-named remote branch exists but is not tracked
   fi
@@ -155,8 +158,8 @@ if ((PUSH)); then
       echo "nothing to push: $BRANCH is up to date with $CMP"; exit 0
     fi
   fi
-  if [[ -n "$UPSTREAM" ]]; then
-    git push
+  if [[ -n "$PUSH_UP" ]]; then
+    git push "$REMOTE" "$BRANCH"
   else
     git push -u "$REMOTE" "$BRANCH"
   fi

@@ -128,6 +128,20 @@ if out="$(cd "$R" && bash scripts/closeout.sh --push 2>&1)"; then nope "closeout
   if grep -q 'diverged' <<<"$out"; then ok "closeout --push refuses diverged branch"; else nope "diverged: $out"; fi
 fi
 
+# branch cut from origin/main (tracks it): push goes to its own name, never to main
+git -C "$R" stash -u -q 2>/dev/null || true
+git -C "$R" checkout -q -b feature/y --track origin/main
+echo w >"$R/w.txt"; git -C "$R" add w.txt; git -C "$R" commit -q -m w
+main_before="$(git -C "$T/remote.git" rev-parse main)"
+if out="$(cd "$R" && bash scripts/closeout.sh --push 2>&1)"; then
+  if git -C "$T/remote.git" rev-parse --verify -q feature/y >/dev/null \
+     && [[ "$main_before" == "$(git -C "$T/remote.git" rev-parse main)" ]]; then
+    ok "branch tracking origin/main pushes to its own name, main untouched"
+  else nope "pushed to wrong ref"; fi
+else nope "closeout --push (tracks main): $out"; fi
+git -C "$R" checkout -q feature/x
+git -C "$R" stash pop -q 2>/dev/null || true
+
 # closeout without --push never commits
 before="$(git -C "$R" rev-parse HEAD)"; echo z >"$R/z.txt"
 (cd "$R" && bash scripts/closeout.sh >/dev/null 2>&1) || true
