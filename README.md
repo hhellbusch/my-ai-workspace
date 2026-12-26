@@ -58,6 +58,8 @@ This repo is also a project: building tools and practices that make AI-assisted 
 
 **Zanshin** — The working discipline. Named after the karate concept of "remaining mind" — what carries over after the technique. A `SKILL.md` file (one line in Cursor, one in Claude Code, one in Pi) that defines the behavioral posture: statelessness defense, context compaction discipline, and the friction-to-truth principle.
 
+The working-habit skills (`/shoshin`, `/craft`, `/spar` and the rest) live in the [zanshin kit](https://github.com/hhellbusch/zanshin-pi-extension), not in this repo. In Claude Code, install them with `/plugin install zanshin --marketplace hhellbusch/zanshin-pi-extension`.
+
 The skills system (`/spar`, `/shoshin`, `/checkpoint`, `/start`, `/stack`) and the directory structure (`docs/`, `devops/`, `library/`, `.planning/`, `rules/`) are all built to solve three problems:
 
 1. **Cross-session statelessness** — commit decisions to files, use the repo as truth

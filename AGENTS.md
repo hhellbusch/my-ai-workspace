@@ -1,6 +1,6 @@
 # Field Notes — Workspace Context
 
-> Loaded every session, so it stays under 1,000 words (`scripts/check-agents-size.sh`). It holds only what is specific to this repo. General working discipline is the zanshin kit's: [WORKING-STYLE.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/WORKING-STYLE.md), installed as a [plugin](.agents/skills/README.md#portable-core-reference--zanshin-kit). Commands are skills in `.agents/skills/<name>/SKILL.md`; reference detail is in `rules/`.
+> Loaded every session, so it stays under 1,000 words (`scripts/check-agents-size.sh`). It holds only what is specific to this repo. General working discipline is the zanshin kit's: [WORKING-STYLE.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/WORKING-STYLE.md), installed as a [plugin](.agents/skills/README.md#portable-core-reference--zanshin-kit). Commands are skills, from the kit or in `.agents/skills/<name>/SKILL.md`; reference detail is in `rules/`.
 
 ## Identity
 
@@ -24,6 +24,7 @@ Before asking what to work on, check:
 - `.planning/<project>/BRIEF.md`: the authoritative scope.
 - `.planning/<project>/whats-next.md`: the last handoff. Check it against the brief and later commits; if they conflict, say so. No handoff: use the git log. Several projects and none named: ask.
 - `STYLE.md` before writing in `docs/` or `devops/`.
+- Order of authority: `ABOUT.md`, the brief, `BACKLOG.md`, the handoff, `STYLE.md` for writing, then the git log.
 
 While working:
 

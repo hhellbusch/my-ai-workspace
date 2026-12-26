@@ -49,13 +49,6 @@ These are workspace-specific skills — unique to this project.
 | Skill | Purpose |
 |---|---|
 | `/start` | Session orientation — load context, check handoffs, suggest focus |
-| `/shoshin` | Invoked assumption-checking — collaborative questions, beginner's mind (extends zanshin kit) |
-| `/kaeshi` | Inversion / failure rails (extends zanshin kit) |
-| `/yomi` | Second-order / consequence chains (extends zanshin kit) |
-| `/craft` | Invoked engineering-principles review on code, diff, or design (extends zanshin kit) |
-| `/kihon` | Basics / fixed forms — shell strict mode, edit anchors (extends zanshin kit) |
-| `/whats-next` | Full session handoff — create comprehensive continuation doc |
-| `/checkpoint` | Mid-session state save — lightweight crash recovery snapshot |
 | `/review` | Pre-commit quality gate — verify against repo conventions |
 ### Quality & content governance
 
@@ -104,17 +97,20 @@ The [Zanshin working discipline kit](https://github.com/hhellbusch/zanshin-pi-ex
 
 | Skill | Job |
 |---|---|
-| `/shoshin` | Reset framing — surface load-bearing assumptions |
-| `/spar` | Steel-man adversarial review |
-| `/craft` | Engineering principles on code or design |
-| `/unslop` | Cut AI tells from a draft |
-| `/checkpoint` | Mid-session crash-recovery snapshot |
-| `/whats-next` | Full session handoff |
+| [`/shoshin`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/shoshin/SKILL.md) | Reset framing — surface load-bearing assumptions |
+| [`/kaeshi`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/kaeshi/SKILL.md) | Inversion — what guarantees failure |
+| [`/yomi`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/yomi/SKILL.md) | Second-order — and then what |
+| [`/spar`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/spar/SKILL.md) | Steel-man adversarial review |
+| [`/craft`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/craft/SKILL.md) | Engineering principles on code or design |
+| [`/kihon`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/kihon/SKILL.md) | Basics / fixed forms — shell, secrets, git and more |
+| [`/unslop`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/unslop/SKILL.md) | Cut AI tells from a draft |
+| [`/checkpoint`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/checkpoint/SKILL.md) | Mid-session crash-recovery snapshot |
+| [`/whats-next`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/whats-next/SKILL.md) | Full session handoff |
 | `/push` · `/pop` · `/stack` | Session topic stack (Pi commands) |
 
 Design interrogation (`/grill-me`) is **not** in the kit — install [Matt Pocock's skills](https://github.com/mattpocock/skills) separately (`claude plugins install mattpocock-skills` or `npx skills add mattpocock/skills`).
 
-The skills here that extend the kit need it installed, or they read it from GitHub:
+Install it to get them:
 
 ```bash
 # Claude Code
