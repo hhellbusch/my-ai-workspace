@@ -4,7 +4,7 @@ description: >-
   Narrow entry skill for YouTube transcript ingestion and library stub creation.
   Use when the user pastes a youtube.com or youtu.be URL and wants a transcript
   saved to disk and/or a library entry created. Fetches captions via
-  fetch-transcript.py and walks the 4-step library ingest checklist. For full
+  fetch-transcript.py and registers the entry with library-ingest.py. For full
   pipeline work (citation verification, multi-source analysis, batch gathering),
   hand off to the research-and-analyze skill after the transcript is on disk.
 ---
@@ -26,8 +26,7 @@ Do **not** use `yt-dlp` directly for captions — the script handles format norm
 ```bash
 # Single video
 python3 .agents/skills/research-and-analyze/scripts/fetch-transcript.py \
-  --url "https://www.youtube.com/watch?v=VIDEO_ID" \
-  --out "research/{slug}/sources/"
+  "https://www.youtube.com/watch?v=VIDEO_ID" "research/{slug}/sources/"
 
 # Output: research/{slug}/sources/{title-slug}.md  (timestamped transcript)
 ```
@@ -60,19 +59,23 @@ From the transcript file or the video, collect:
 | `devops` | git, openshift, rhacm, aap, ansible |
 | `leadership-org` | career, AI organisational impact, team dynamics |
 
-## Step 3 — Library ingest (all four steps required)
+## Step 3 — Library ingest
 
-**Every ingest must complete all four:**
-
-1. **Create entry file** — `library/{slug}.md`
-   - Frontmatter: title, speaker, date, url, wing, tags
+1. **Write the entry** — `library/{slug}.md`
+   - Frontmatter: `title`, `speaker`, `channel`, `date`, `url`, `wing`, `tags`, and `review: status: unreviewed`
    - Body: summary, key ideas, quotes worth keeping, link to transcript in `research/`
 
-2. **Add row to `library/catalog.md`** — slug, title, speaker, date, wing
+2. **Register it** — fills in `library/catalog.md`, `library/README.md` (both tables) and `library/log.md` from the frontmatter; safe to rerun:
 
-3. **Add entry block to `library/README.md`** — Enriched Entries table row
+   ```bash
+   python3 scripts/library-ingest.py {slug} --subtopic "short / topic" --note "one-line description"
+   ```
 
-4. **Append dated entry to `library/log.md`** — date, slug, one-line description
+   To start from a stub instead, add `--transcript research/{slug}/sources/<file>.md --speaker "Name" --wing {wing} --tags "a, b"`, then replace its TODO lines.
+
+3. **List the research directory** in `research/README.md`.
+
+`scripts/check-indexes.py` (commit hook and CI) fails if a step was missed.
 
 ## Step 4 — Confirm and hand off
 

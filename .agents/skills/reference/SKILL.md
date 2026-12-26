@@ -71,7 +71,7 @@ Parse `$ARGUMENTS` to determine the subcommand. If empty or unrecognized, defaul
    - "Notable Ideas" section highlighting concepts most likely to be referenced
    - "Sources" section with the URLs used for enrichment
 
-5. Add the entry to `library/catalog.md` (if not already there) and update the enriched entries table in `library/README.md`
+5. Register the entry in `library/catalog.md`, `library/README.md` and `library/log.md`: `python3 scripts/library-ingest.py <slug> --type youtube|book|article|course`. It reads `title`, `speaker`, `url`, `wing` and `tags` from the entry's frontmatter, or takes them as flags
 
 6. **Check project relevance**: Read `BACKLOG.md` and scan `.planning/` for active projects. If the new reference is relevant to any project, suggest adding it to that project's curated reading list.
 
