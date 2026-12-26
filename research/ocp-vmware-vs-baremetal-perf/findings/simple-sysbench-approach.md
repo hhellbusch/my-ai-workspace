@@ -74,7 +74,7 @@ Peer reference: ad-hoc host smoke test (two random machines with keyboard access
 
 Use identical YAML; only `KUBECONFIG` changes.
 
-**Image:** [quay.io/rh_hhellbusch/sysbench](https://quay.io/repository/rh_hhellbusch/sysbench) — build from [`Dockerfile`](Dockerfile), push, then apply Jobs. Pin by digest for repeatable runs.
+**Image:** [quay.io/rh_hhellbusch/sysbench](https://quay.io/repository/rh_hhellbusch/sysbench) — build from [`Dockerfile`](../benchmarks/simple/Dockerfile), push, then apply Jobs. Pin by digest for repeatable runs.
 
 ```yaml
 # benchmarks/simple/sysbench-cpu-job.yaml

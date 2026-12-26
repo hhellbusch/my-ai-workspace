@@ -50,7 +50,7 @@ Marp ships three base themes: `default`, `gaia`, `uncover`. The `invert` class f
 
 ### Custom theme (optional)
 
-For a branded palette, see [themes/field-notes-dark.css](themes/field-notes-dark.css). Register in [`.vscode/settings.json`](../.vscode/settings.json) and export with:
+For a branded palette, see [themes/field-notes-dark.css](themes/field-notes-dark.css). Register in `.vscode/settings.json` (gitignored) and export with:
 
 ```bash
 marp --theme-set themes/field-notes-dark.css field-notes-for-peers.md --pdf

@@ -82,7 +82,7 @@ Deck cited Agile Manifesto — working software over comprehensive documentation
 | Session continuity | [prompting-and-state.md](../prompting-and-state.md) · `.planning/*/whats-next.md` |
 | Maturity handoffs | [.planning/software-systems-maturity/](../../../.planning/software-systems-maturity/whats-next.md) |
 | Cross-link / review | [cross-link skill](../../../.agents/skills/cross-link/SKILL.md) · [review skill](../../../.agents/skills/review/SKILL.md) |
-| Research → library ingest | 4-step checklist in [AGENTS.md](../../../AGENTS.md) |
+| Research → library ingest | [`library-ingest.py`](../../../scripts/library-ingest.py), checked by [`check-indexes.py`](../../../scripts/check-indexes.py) |
 
 ---
 

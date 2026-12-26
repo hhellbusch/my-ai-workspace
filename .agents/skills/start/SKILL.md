@@ -103,13 +103,13 @@ For each planning project:
 2. Present: problem statement, success criteria, current state
 3. Ask: "Is this still the right scope, or has it evolved?"
 
-If no project is specified, default to the one with the most recent whats-next.md.
+If no project is specified and there are several, ask which one.
 
 ---
 
 ### `--handoff [path]` — dump the handoff content
 
-1. Read the specified whats-next.md (or the most recent if no path given)
+1. Read the specified whats-next.md (no path given: if there are several, list them and ask which one)
 2. Present it in full
 3. Ask: "Pick up from here?"
 

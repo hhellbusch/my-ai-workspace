@@ -18,14 +18,14 @@ nope() { FAILN=$((FAILN + 1)); echo "FAIL - $1"; }
 
 # Fixture repo with the real scripts and hook.
 R="$T/repo"; mkdir -p "$R/scripts" "$R/.githooks"
-cp "$SRC/scripts/publish-gate.sh" "$SRC/scripts/closeout.sh" "$SRC/scripts/check-review-frontmatter.py" "$R/scripts/"
+cp "$SRC/scripts/publish-gate.sh" "$SRC/scripts/closeout.sh" "$SRC/scripts/check-review-frontmatter.py" "$SRC/scripts/check-indexes.py" "$SRC/scripts/check-agents-size.sh" "$R/scripts/"
 printf '#!/usr/bin/env bash\nexit 0\n' >"$R/scripts/check-markdown-links.sh"   # link check is not under test
 cp "$SRC/.githooks/pre-commit" "$R/.githooks/"
 git -C "$R" init -q -b main
 git -C "$R" config user.email t@example.invalid
 git -C "$R" config user.name test
 git -C "$R" config core.hooksPath .githooks
-echo base >"$R/README.md"
+echo base >"$R/README.md"; echo base >"$R/AGENTS.md"
 git -C "$R" add -A
 SKIP_PRE_COMMIT=1 git -C "$R" commit -q -m base
 

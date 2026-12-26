@@ -168,20 +168,13 @@ Before stopping, create a minimal library entry stub so no transcript is left or
    ls library/ | grep -i "{subject-slug}"
    ```
 
-2. If none exists, create `library/{subject-slug}.md` with at minimum:
-   - Metadata block (title, author, URL, type, tags, added date, wing)
-   - One-line "Why This Matters (personal)" placeholder: `> Stub — full entry pending analysis phase.`
-
-3. Append to `library/log.md`:
+2. If none exists, write the stub and register it in `library/catalog.md`, `library/README.md` and `library/log.md`:
+   ```bash
+   python3 scripts/library-ingest.py {subject-slug} --type article \
+     --title "{Title}" --speaker "{Author}" --url "{URL}" --wing {wing} --tags "a, b" \
+     --note "Sources fetched; library entry stub created. Full enrichment pending analysis."
    ```
-   ## [YYYY-MM-DD] ingest | {Title}
-   - **Entry:** [{subject-slug}.md]({subject-slug}.md)
-   - **Wing:** {wing}
-   - **Source:** {type} / research/{subject-slug}/sources/
-   - **Note:** Transcript fetched; library entry stub created. Full enrichment pending analysis.
-   ```
-
-4. Add a row to `library/catalog.md` (or note that it already exists).
+   `--type` is `youtube`, `book`, `article` or `course`. For a transcript, `--transcript <file>` supplies the title and URL.
 
 This step is non-optional. An orphaned transcript with no library entry is an incomplete ingest.
 

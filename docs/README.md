@@ -152,3 +152,9 @@ Start with [Building a Personal Knowledge Management System with AI](case-studie
 - `workflow` [When the Bus Is the Bottleneck](case-studies/graph-splits-hybrid-inference.md) — A 72B model loaded successfully across GPU and system RAM, then took six minutes to produce a first token. The constraint wasn't capacity — it was 718 PCIe bus crossings per prefill batch. Documents why RAM quantity doesn't rescue hybrid inference at scale, and where the actual throughput ceiling is.
 - `workflow` [When Sparring Finds the Assumption, Not Just the Bug](case-studies/spar-finds-the-assumption.md) — Two different things a spar can catch: implementation errors and unexamined assumptions. The second is harder to find and more valuable — the assumption goes unnoticed precisely because it felt load-bearing.
 - `workflow` [Diagnosing Through the Stack — Audio Routing and the WirePlumber Priority Queue](case-studies/diagnosing-through-the-stack.md) — A USB microphone silently rerouted all audio output. Reading four system layers (ALSA → PipeWire → WirePlumber → state file) found the root cause in WirePlumber's priority stack. Stopping at the process layer gives you the command; stopping at the state layer gives you confidence.
+
+---
+
+### Notes
+
+- [Handoff Skill — Evaluation](notes/handoff-skill-evaluation.md) — Matt Pocock's `/handoff` skill compared with this workspace's `/checkpoint` and `/start`.

@@ -20,7 +20,7 @@ Resurrected a 2016–2017 maturity deck as a **trailhead + 14 axis deep dives + 
 | Repo ↔ axis index | [research/.../artifact-map.md](../../research/software-systems-maturity/findings/artifact-map.md) |
 | Team self-assessment | [docs/ai-engineering/maturity/worksheet.md](../../docs/ai-engineering/maturity/worksheet.md) |
 | Devops placement rules | [devops/ORGANIZATION.md#maturity-lens](../../devops/ORGANIZATION.md#maturity-lens) |
-| Agent behavior | [AGENTS.md](../../AGENTS.md) § Software Systems Maturity |
+| Agent behavior | [AGENTS.md](../../AGENTS.md) § Cross-Linking |
 | Design decisions | [2026-resurrection-notes.md](../../research/software-systems-maturity/findings/2026-resurrection-notes.md) |
 | DORA / Accelerate / AI map | [dora-accelerate-and-ai-systems.md](../../research/software-systems-maturity/findings/dora-accelerate-and-ai-systems.md) |
 | Project brief | [BRIEF.md](BRIEF.md) |

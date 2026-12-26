@@ -37,7 +37,7 @@ CI checks **only changed** scoped files so legacy content without frontmatter do
 bash scripts/install-githooks.sh   # once per clone — sets core.hooksPath=.githooks
 ```
 
-Runs `check-review-frontmatter.py --staged` and `check-markdown-links.sh` when the commit stages `devops/` or `docs/` markdown. See [`.githooks/README.md`](../.githooks/README.md). Bypass: `git commit --no-verify`.
+Runs `check-review-frontmatter.py --staged` when the commit stages markdown, and the link and index checks on every commit. See [`.githooks/README.md`](../.githooks/README.md). Bypass: `git commit --no-verify`.
 
 ## Status values
 

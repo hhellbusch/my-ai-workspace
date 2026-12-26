@@ -11,4 +11,4 @@
 - [paths.md](paths.md) — landscape: which control planes matter and in what order
 - [manifest.md](manifest.md) — curated sources to fetch
 - [sources/](sources/) — raw fetches (`.txt`)
-- [findings/](findings/) — batch analysis (later)
+- `findings/` — batch analysis (later)

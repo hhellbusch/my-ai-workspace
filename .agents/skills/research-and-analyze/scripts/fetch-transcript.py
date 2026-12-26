@@ -283,7 +283,8 @@ def main():
             filename = generate_filename(metadata, video_id)
             output_path = Path(filename)
 
-        if output_path.is_dir():
+        # A trailing slash means a directory, even one that does not exist yet.
+        if output_path.is_dir() or (args.output or "").endswith("/"):
             filename = generate_filename(metadata, video_id)
             output_path = output_path / filename
 
