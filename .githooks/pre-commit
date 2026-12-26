@@ -12,7 +12,7 @@ if [[ "${SKIP_PRE_COMMIT:-}" == "1" ]]; then
   exit 0
 fi
 
-mapfile -t STAGED < <(git diff --cached --name-only --diff-filter=ACMR)
+mapfile -t STAGED < <(git -c core.quotepath=off diff --cached --name-only --diff-filter=ACMR)
 if ((${#STAGED[@]} == 0)); then
   exit 0
 fi
@@ -21,7 +21,7 @@ bash scripts/publish-gate.sh --staged
 
 needs_markdown_checks=0
 for path in "${STAGED[@]}"; do
-  if [[ "$path" == scripts/check-markdown-links.sh || "$path" == scripts/check-review-frontmatter.py ]]; then
+  if [[ "$path" == scripts/check-* ]]; then
     needs_markdown_checks=1
     break
   fi
@@ -38,6 +38,10 @@ fi
 echo "pre-commit: markdown checks..."
 
 python3 scripts/check-review-frontmatter.py --staged
+python3 scripts/check-indexes.py
+if printf '%s\n' "${STAGED[@]}" | grep -x 'AGENTS.md' >/dev/null; then
+  bash scripts/check-agents-size.sh --staged
+fi
 
 if [[ "${SKIP_LINK_CHECK:-}" != "1" ]]; then
   bash scripts/check-markdown-links.sh

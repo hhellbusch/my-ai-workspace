@@ -4,15 +4,13 @@ on:
   pull_request:
     paths:
       - '**.md'
-      - 'scripts/check-markdown-links.sh'
-      - 'scripts/check-review-frontmatter.py'
+      - 'scripts/check-*'
       - '.githooks/pre-commit'
   push:
     branches: [main]
     paths:
       - '**.md'
-      - 'scripts/check-markdown-links.sh'
-      - 'scripts/check-review-frontmatter.py'
+      - 'scripts/check-*'
       - '.githooks/pre-commit'
 
 jobs:
@@ -26,6 +24,15 @@ jobs:
         run: git submodule update --init --recursive --depth 1
       - name: Check internal markdown links
         run: bash scripts/check-markdown-links.sh
+
+  indexes-and-agents-size:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check library, research and docs indexes
+        run: python3 scripts/check-indexes.py
+      - name: Check AGENTS.md word limit
+        run: bash scripts/check-agents-size.sh
 
   review-frontmatter:
     runs-on: ubuntu-latest

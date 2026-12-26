@@ -21,7 +21,9 @@ Every commit runs the **publish gate** first (`scripts/publish-gate.sh --staged`
 Then, when a commit stages markdown (or the markdown check scripts), the hook runs:
 
 1. `python3 scripts/check-review-frontmatter.py --staged`
-2. `bash scripts/check-markdown-links.sh` (all tracked markdown — same as CI)
+2. `python3 scripts/check-indexes.py` — every `library/` entry is in `library/README.md`, `catalog.md` and `log.md`; every `research/` directory in `research/README.md`; every `docs/` page in its nearest `README.md`
+3. `bash scripts/check-agents-size.sh --staged` — only when `AGENTS.md` is staged; fails at 1,000 words or more
+4. `bash scripts/check-markdown-links.sh` (all tracked markdown — same as CI)
 
 If the commit has no markdown, the hook exits after the publish gate.
 
@@ -40,7 +42,7 @@ CI still runs the markdown checks on pull requests and pushes to `main`, plus co
 
 `scripts/closeout.sh` runs the checks, lists uncommitted changes and unpushed commits for the repo and each submodule, and prints GitHub URLs for files changed on the branch. `--push` pushes the current branch (setting an upstream if needed) and refuses on `main`/`master` or a diverged branch. It never commits.
 
-Test: `bash tests/publish-gate.test.sh`.
+Tests: `bash tests/publish-gate.test.sh` and `bash tests/markdown-checks.test.sh`.
 
 ## Uninstall
 

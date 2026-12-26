@@ -16,6 +16,8 @@ Essays on using AI effectively in engineering work — skills, workflows, risks,
 
 - **[Prompting Is Necessary but Not Sufficient](prompting-and-state.md)** — The standard advice on AI-assisted work centers on prompting skill. For single-session tasks, prompting is the primary lever. For work that spans multiple sessions, the harder problem is state management: what does the next session start from? Prompting determines quality within a session; state management determines whether sessions add up to coherent long-horizon work. Both compound together.
 
+- **[LangChain vs. Behavioral Skills — Two Layers, One Mistake](frameworks-vs-behavior.md)** — Frameworks and skills are not alternatives; they solve different layers of the same problem. Explains what each layer does and when each is appropriate.
+
 - **[AI-Assisted Development Workflows](ai-assisted-development-workflows.md)** — Transferable patterns for using AI coding assistants effectively; tool-specific paths (Copilot, Cursor, Claude Code) appear where they help you start. Examples skew to infrastructure (Ansible, Argo CD, Helm, Kubernetes). From *Beyond context sharing…* onward, this repository is also used as a **reference implementation** of multi-session habits — patterns to re-create with your own conventions, not a stack requirement.
 
 - **[Using AI to Work Outside Your Expertise](ai-for-unfamiliar-domains.md)** — A real, step-by-step case study demonstrating the skills from *The Shift* in action. Someone uses AI to solve an image processing problem (recoloring animated GIFs) with zero prior domain knowledge, through iterative conversation. The implementation is trivial — the interesting part is the debugging and verification process.

@@ -36,6 +36,9 @@ Research workspaces containing fetched sources, analysis findings, and assessmen
 | `redhat-agentic-tooling/` | Public Red Hat and upstream agent, MCP, and sandbox projects | Landscape, no console trial | [landscape](redhat-agentic-tooling/landscape.md) |
 | `zach-lloyd-factory-engineering/` | Zach Lloyd (Warp) — software engineering as factory engineering | 1 transcript | [README](zach-lloyd-factory-engineering/README.md) · [library](../library/zach-lloyd-factory-engineering.md) |
 | `idrac-vault-credentials/` | iDRAC / BMC credential lifecycle vs HashiCorp Vault | Gather complete | [README](idrac-vault-credentials/README.md) · [library stub](../library/idrac-vault-credentials.md) |
+| `gpu-gitops-workflow/` | GPU management in the GitOps framework: current state and gaps | In progress | [README](gpu-gitops-workflow/README.md) |
+| `chrismdp-revealjs/` | Chris Parsons (AI Engineer) — Ralph loops workshop | 1 transcript | [library](../library/chris-parsons-ralph-loops.md) |
+| `ingest-queue/` | YouTube transcripts for library entries, one file per video | Transcripts on disk | [library entries](../library/README.md) |
 
 ## Structure Convention
 
