@@ -146,7 +146,7 @@ The seed observation — "one idea or thread i guess is the concept of ego and t
 | [Thread 14](../../.planning/zen-karate/threads.md) | The ideation thread that became the essay |
 | [Sparring notes (#1-7)](../../research/zen-karate-philosophy/sparring-notes.md#1-the-core-claim-is-unverified) | 7 counterarguments with blank response sections |
 | [Shi Heng Yi interview](https://www.youtube.com/watch?v=lPYnh357tLg) | Primary philosophical source |
-| [Voice and style guide](../../.planning/zen-karate/STYLE.md) | Conventions the essay followed |
+| [Voice and style guide](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/STYLE.md) | Conventions the essay followed |
 | [Cross-linking rule](../../AGENTS.md) (Cross-Linking section) | Rule that triggered provenance sections |
 
 ---
