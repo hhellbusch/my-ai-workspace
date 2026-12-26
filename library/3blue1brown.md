@@ -46,9 +46,8 @@ The author has watched all videos in this series and considers them excellent re
 - **Sycophancy and confidence** — Chapter 7's exploration of how LLMs store facts connects to why AI is confident about wrong answers: the storage mechanism doesn't have a built-in uncertainty signal.
 - **Audience calibration** — The essays target engineers, not ML researchers. 3Blue1Brown targets the same audience with the same philosophy: explain the real thing clearly, don't dumb it down or dress it up.
 
-## Transcripts
+## Videos
 
-Fetched transcripts are stored in `research/3blue1brown/`:
-- See individual transcript files for timestamped text
+[The five videos these notes come from](../research/3blue1brown/README.md)
 
 *This entry was created with AI assistance (Cursor) and has not been fully reviewed by the author. The "Why This Matters" section contains biographical content that needs `voice-approved` validation. See [AI-DISCLOSURE.md](../AI-DISCLOSURE.md) for how to interpret AI-generated content in this workspace.*

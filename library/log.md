@@ -140,7 +140,7 @@ Parseable: `grep "^## " library/log.md | tail -10`
 ## [2026-04-30] ingest | Alberta Tech — Why Devs Are OBSESSED with Claude Code
 - **Entry:** [alberta-tech-why-devs-obsessed-claude-code.md](alberta-tech-why-devs-obsessed-claude-code.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ai-tooling/why-devs-are-obsessed-with-claude-code.md
+- **Source:** YouTube
 
 ## [2026-05-03] ingest | Level1Techs — AI and You Against the Machine (run local / own Big AI)
 - **Entry:** [level1techs-ai-you-against-machine-local.md](level1techs-ai-you-against-machine-local.md)

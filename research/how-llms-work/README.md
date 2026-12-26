@@ -8,5 +8,5 @@
 **Enables:** Whether to write a new docs essay, enrich the library, or stop at an assessment.
 
 Already on disk elsewhere (not re-fetched):
-- [`research/3blue1brown/`](../3blue1brown/) — transformer, attention, LLM-brief transcripts
+- [`research/3blue1brown/`](../3blue1brown/) — transformer, attention, LLM-brief videos
 - [`library/3blue1brown.md`](../../library/3blue1brown.md)
