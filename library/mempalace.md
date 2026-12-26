@@ -105,4 +105,4 @@ Not yet installed in this workspace. Candidiate for Paude multi-agent memory lay
 - Docs: https://mempalaceofficial.com/
 - Related: [Simon Scrapes — Claude Code Memory Systems](simon-scrapes-claude-code-memory-systems.md) (Level 6 — cross-tool multi-agent)
 - Related: [Karpathy LLM Wiki](karpathy-llm-wiki.md) (complementary synthesis layer)
-- Related: `.planning/paude-integration/phases/04-multi-agent/04-01-PLAN.md`
+- Related: [the multi-agent plan for paude](../research/paude-integration/phases/04-multi-agent/04-01-PLAN.md)

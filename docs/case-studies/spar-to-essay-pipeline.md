@@ -124,8 +124,8 @@ Thesis D didn't emerge from the adversarial review alone. The spar generated the
 | [The Dojo After the Automation](../philosophy/the-dojo-after-the-automation.md) | The essay that spar #9 produced |
 | [The Full Cup — Open Review](../philosophy/the-full-cup.md) | Updated with counter-argument and third unresolved thread |
 | [Sparring notes — #9](../../research/zen-karate-philosophy/sparring-notes.md#9-the-miessler-counter-position-is-stronger-than-the-essay-acknowledges) | The argument and the author's response that outgrew the essay |
-| [Thread 20](../../.planning/zen-karate/threads.md) | Planning entry with thesis, connections, evidence gaps |
-| [Thread development — voice inputs #13-16](../../.planning/zen-karate/thread-development.md) | Author observations captured during the escalation |
+| [Thread 20](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/threads.md) | Planning entry with thesis, connections, evidence gaps |
+| [Thread development — voice inputs #13-16](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/thread-development.md) | Author observations captured during the escalation |
 | [/spar command](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/spar/SKILL.md) | The adversarial review tool that started the pipeline |
 | [When the Sparring Partner Shapes the Fighter](spar-distortion.md) | Sequel: the essay this case study documents was subsequently revised because the spar process distorted its framing |
 

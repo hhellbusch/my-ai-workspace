@@ -64,7 +64,7 @@ PAI and this workspace arrived at similar patterns independently:
 - **Skills** — PAI has 67; this workspace has 10+ in `.cursor/skills/`
 - **Hooks** — PAI has 17 across 7 events; this workspace has hook-like rules in `.cursor/rules/`
 - **Session orientation** — PAI primes context at session start; this workspace has `/start` and `/whats-next`
-- **Structured memory** — PAI uses Work Memory directories; this workspace uses `.planning/`, `research/`, and `BACKLOG.md`
+- **Structured memory** — PAI uses Work Memory directories; this workspace used `.planning/`, `research/`, and `BACKLOG.md` when this was written; planning has since moved to a private notebook
 - **Review/verification** — PAI uses ISC with binary criteria; this workspace uses review tracking with validation types (`read`, `fact-checked`, `voice-approved`)
 
 ### Key differences in emphasis
@@ -80,7 +80,7 @@ PAI and this workspace represent the same developmental loop viewed from differe
 
 ### What this workspace could learn from PAI
 
-- **Three-tier memory** — especially Learning Memory with failure captures and monthly synthesis. The workspace's flat `.planning/` and `research/` structure could benefit from structured work-unit tracking.
+- **Three-tier memory** — especially Learning Memory with failure captures and monthly synthesis. The workspace's flat `research/` structure could benefit from structured work-unit tracking.
 - **Explicit feedback loops** — rating/signal capture as a mechanism for the system to learn from its own failures, not just the practitioner's judgment.
 - **ISC-style verification** — granular, binary, testable criteria as a complement to the existing review/validate system.
 

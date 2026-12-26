@@ -23,7 +23,7 @@ review:
 | **Your assessment** | Where is *our* team or service today? | [Worksheet](maturity/worksheet.md) — your links, your scores, your disagreement |
 
 The rubric is **generic** — it should work for a VM shop, a product team, or a fleet platform group.
-Example evidence is **local** — it points at `devops/`, `docs/`, skills, and `.planning/` in this repo only.
+Example evidence is **local** — it points at `devops/`, `docs/` and skills in this repo only.
 Your assessment is **yours** — Field Notes does not publish or defend a maturity score for itself.
 
 ---

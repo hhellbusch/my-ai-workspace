@@ -145,8 +145,8 @@ The cup is always filling. The question is whether anyone is tending the tap.
 |---|---|
 | [Shi Heng Yi — Isolation Is The Gateway to Success](https://www.youtube.com/watch?v=WZPDGVIN0qA) | "Empty the cup" passage (~36:51), "the cup is growing by doing so" (~37:51) |
 | [Shi Heng Yi — enriched library entry](../../library/shi-heng-yi-isolation.md) | Key themes: internal awareness, mind becoming free, universal principles |
-| [Thread 19: The Full Cup](../../.planning/zen-karate/threads.md) | Thesis development, shoshin × capacity matrix, AI angle |
-| [Thread 9: Emptiness/Possibility](../../.planning/zen-karate/threads.md) | Philosophical foundation — shoshin, Inoue's "no style," Lucas and Doris |
+| [Thread 19: The Full Cup](../../research/zen-karate-philosophy/threads.md) | Thesis development, shoshin × capacity matrix, AI angle |
+| [Thread 9: Emptiness/Possibility](../../research/zen-karate-philosophy/threads.md) | Philosophical foundation — shoshin, Inoue's "no style," Lucas and Doris |
 | *The Goal* (Goldratt, 2011) | Theory of constraints — system throughput limited by tightest constraint |
 | *The Phoenix Project* (Kim et al., 2017) | WIP limits, the three ways, DevOps as systems thinking |
 | [Daniel Miessler — AI WILL Replace Knowledge Workers](../../library/daniel-miessler-ai-replace-knowledge-workers.md) | The automation-first counter-position: lattice architecture, expertise as articulation gap |

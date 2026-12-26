@@ -28,11 +28,7 @@ The two most important files in this directory are **user-populated**, not AI-ge
 
 These feed directly into the research manifest and every downstream drafting step.
 
-Essay ideation and thread mapping live in [`.planning/zen-karate/threads.md`](../../.planning/zen-karate/threads.md).
-
-## Planning
-
-Detailed project brief, roadmap, voice/style guide, and phase plans live in [`.planning/zen-karate/`](../../.planning/zen-karate/).
+The essay ideas are here too: [threads.md](threads.md) (the ideas), [thread-development.md](thread-development.md) (each one weighed), [essay-outlines.md](essay-outlines.md), [STYLE.md](STYLE.md) (voice), [workflow-notes.md](workflow-notes.md) and [CHANGELOG.md](CHANGELOG.md) (why the scope changed).
 
 ## Related
 

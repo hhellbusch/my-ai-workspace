@@ -836,7 +836,6 @@ Index: `docs/README.md`
 
 - **`AGENTS.md`** — workspace contract (always loaded)
 - **`.agents/skills/`** · **`.cursor/rules/`** — skills + rules
-- **`BACKLOG.md`** · **`.planning/`** — projects in flight
 
 ---
 

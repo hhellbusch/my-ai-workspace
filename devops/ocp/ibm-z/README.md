@@ -12,7 +12,7 @@ Built for peers who know x86 OpenShift or mainframe operations but not how the t
 
 > **Audience:** Platform engineers and architects evaluating or operating OCP on s390x
 > **Purpose:** Shared vocabulary, correct automation choices, and curated external sources to iterate on
-> **Status:** Early draft — see [.planning/ibm-z-openshift/whats-next.md](../../../.planning/ibm-z-openshift/whats-next.md) for gaps
+> **Status:** Early draft. The install path has not been run from these pages yet; gaps are under [open questions](provisioning-and-automation.md#open-questions-to-validate-in-next-iteration)
 
 ---
 
@@ -54,8 +54,6 @@ Installs are **user-provisioned** (`platform: none`) — there is no x86-style i
 ---
 
 ## Contributing / iterating
-
-Project brief: [.planning/ibm-z-openshift/BRIEF.md](../../../.planning/ibm-z-openshift/BRIEF.md)
 
 When adding guides, update this table and `references.md`.
 Flag unverified claims inline — this domain is actively being explored.

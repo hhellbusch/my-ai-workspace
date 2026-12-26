@@ -70,7 +70,7 @@ When there's a conflict between what the session remembers and what the repo con
 
 ## Context layers
 
-Instructions come from different places depending on the tool. This repository keeps a **written split** (what is always-on vs on-demand) in `.planning/ai-context-architecture/` — start with `BRIEF.md` and `ROADMAP.md` there.
+Instructions come from different places depending on the tool. This repository makes the **split** by place: `AGENTS.md` is always on and stays under 1,000 words, `rules/` and `.agents/skills/` are read on demand.
 
 **Rule of thumb:** Portable posture lives in this file (or the **zanshin-pi-extension** L0 for Pi). **Depth** lives in the kit's [WORKING-STYLE.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/WORKING-STYLE.md) — load it when the work needs full practice detail, not by default every turn. **Repo state** lives in headers and handoffs (`BACKLOG.md` summary block, `.planning/whats-next.md`, `git log`) — avoid reading large reference bodies until the task requires them.
 
@@ -88,7 +88,7 @@ For a more comprehensive portable option, see [WORKING-STYLE.md](https://github.
 
 **Any chat-based AI:** Paste the contents of this file as a system message or opening context.
 
-**Pi (terminal agent, including via paude):** If the project has `.pi/SYSTEM.md`, Pi treats it as **project-local** system context for that workspace. It is the right place for repo-specific guardrails (paths, `private/`, backlog bootstrap). It should stay short; the full Zanshin kit ships with [zanshin-pi-extension](https://github.com/hhellbusch/zanshin-pi-extension) after `pi install`; the extension injects L0 plus absolute paths to those files on the machine. For a **global** always-on Zanshin on any repo, install that extension (`pi install git:https://github.com/hhellbusch/zanshin-pi-extension.git` — pin a commit SHA when stable). Roadmap: `.planning/ai-context-architecture/ROADMAP.md` Phase 3.
+**Pi (terminal agent, including via paude):** If the project has `.pi/SYSTEM.md`, Pi treats it as **project-local** system context for that workspace. It is the right place for repo-specific guardrails (paths, `private/`, backlog bootstrap). It should stay short; the full Zanshin kit ships with [zanshin-pi-extension](https://github.com/hhellbusch/zanshin-pi-extension) after `pi install`; the extension injects L0 plus absolute paths to those files on the machine. For a **global** always-on Zanshin on any repo, install that extension (`pi install git:https://github.com/hhellbusch/zanshin-pi-extension.git` — pin a commit SHA when stable).
 
 ---
 

@@ -129,7 +129,7 @@ The author's observation — "I really like the Human 3.0 that the video explore
 | [Sparring notes — round 2 (#13-18)](../../research/zen-karate-philosophy/sparring-notes.md#13-the-essay-constructs-a-disagreement-that-may-not-exist) | The self-spar that caught the distortion |
 | [When a Spar Argument Outgrows Its Essay](spar-to-essay-pipeline.md) | The predecessor case study documenting the productive pattern |
 | [Library entry — Miessler talk](../../library/daniel-miessler-ai-replace-knowledge-workers.md) | Updated: "counter-tension" → "shared direction" |
-| [Thread development — voice inputs #15-16](../../.planning/zen-karate/thread-development.md) | The author's actual position: agree AND, co-development loop |
+| [Thread development — voice inputs #15-16](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/thread-development.md) | The author's actual position: agree AND, co-development loop |
 | [/spar command](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/spar/SKILL.md) | The tool that both created and caught the distortion |
 
 ---

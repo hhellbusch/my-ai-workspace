@@ -60,7 +60,7 @@ This repo is also a project: building tools and practices that make AI-assisted 
 
 The working-habit skills (`/shoshin`, `/craft`, `/spar` and the rest) live in the [zanshin kit](https://github.com/hhellbusch/zanshin-pi-extension), not in this repo. In Claude Code, install them with `/plugin install zanshin --marketplace hhellbusch/zanshin-pi-extension`.
 
-The skills system (`/spar`, `/shoshin`, `/checkpoint`, `/start`, `/stack`) and the directory structure (`docs/`, `devops/`, `library/`, `.planning/`, `rules/`) are all built to solve three problems:
+The skills system (`/spar`, `/shoshin`, `/checkpoint`, `/start`, `/stack`) and the directory structure (`docs/`, `devops/`, `library/`, `rules/`) are all built to solve three problems:
 
 1. **Cross-session statelessness** — commit decisions to files, use the repo as truth
 2. **Context compaction** — re-read before depending on summaries
@@ -100,7 +100,7 @@ Practical, runnable examples and troubleshooting guides for infrastructure and p
 
 **Share specific pieces** — individual `docs/` files are the primary sharing unit. Sharing a direct GitHub link to an essay or case study is the intended workflow.
 
-**Use as a template** — the workspace structure (`.agents/skills/`, `rules/`, `AGENTS.md`, `.planning/`) is designed to be portable. See the [AI Engineering](#ai-engineering---portable-session-context) section for how to adopt it. Clone alongside a project and reference these files in your AI tool's context to load the workflow patterns.
+**Use as a template** — the workspace structure (`.agents/skills/`, `rules/`, `AGENTS.md`) is designed to be portable. See the [AI Engineering](#ai-engineering---portable-session-context) section for how to adopt it. Clone alongside a project and reference these files in your AI tool's context to load the workflow patterns.
 
 Structure and discipline in [AGENTS.md](AGENTS.md). The [backlog](BACKLOG.md) shows what's actively in progress.
 

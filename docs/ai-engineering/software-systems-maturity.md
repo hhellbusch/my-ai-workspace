@@ -334,7 +334,7 @@ Full index: [maturity/README.md](maturity/README.md) — **14 axis v2 deep dives
 - Expanded **product discovery** corpus (optional axis — thin by choice)
 - **`maturity:` frontmatter** on corpus paths — optional; see [artifact map](../../research/software-systems-maturity/findings/artifact-map.md)
 
-Track progress: [resurrection notes](../../research/software-systems-maturity/findings/2026-resurrection-notes.md) · [artifact map](../../research/software-systems-maturity/findings/artifact-map.md) · [session handoff](../../.planning/software-systems-maturity/whats-next.md)
+Track progress: [resurrection notes](../../research/software-systems-maturity/findings/2026-resurrection-notes.md) · [artifact map](../../research/software-systems-maturity/findings/artifact-map.md)
 
 If this framework becomes an organizational standard, level rubrics need peer review — this document remains the **draft trailhead**.
 

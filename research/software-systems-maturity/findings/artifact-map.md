@@ -68,4 +68,3 @@ Primary home: [deployment-and-release.md](../../../docs/ai-engineering/maturity/
 | D5 | [Assessment worksheet](../../../docs/ai-engineering/maturity/worksheet.md) | Done |
 | D2 | Optional `maturity:` frontmatter on rich corpus files | Deferred until author review |
 | D3 | Generated artifact map from frontmatter | Deferred |
-| Planning | [`.planning/software-systems-maturity/`](../../../.planning/software-systems-maturity/BRIEF.md) | Done |

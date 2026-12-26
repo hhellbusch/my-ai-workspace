@@ -210,8 +210,6 @@ flowchart LR
 2. Full RHACM/MCE version matrix for standalone `AgentClusterInstall` on Z vs hosted-only
 3. Whether customer environments use HMC automation vs manual LPAR ops in practice
 
-Tracked in [.planning/ibm-z-openshift/whats-next.md](../../../.planning/ibm-z-openshift/whats-next.md).
-
 ---
 
 ## Related reading

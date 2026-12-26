@@ -115,7 +115,7 @@ Append-only. New entries at the top. One entry per session or notable decision.
 
 **Decisions:**
 
-- **Home:** `research/ocp-vmware-vs-baremetal-perf/` (workshop) + `.planning/ocp-vmware-vs-baremetal-perf/BRIEF.md` (cross-session anchor).
+- **Home:** `research/ocp-vmware-vs-baremetal-perf/` (workshop); the brief beside it has since moved into the README.
 - **Not** `devops/ocp/troubleshooting/` — this is comparative research, not a symptom guide.
 - **Not** `devops/ocp/guides/` yet — operational guide only after experiments run.
 - Seed DOE in `design-of-experiments.md`; iterate there rather than duplicating structure in the journal.

@@ -183,7 +183,7 @@ This essay draws from the following research and reference material:
 | [Shi Heng Yi interview](https://www.youtube.com/watch?v=lPYnh357tLg) | Ego as "a collection of thoughts," the antenna/hooking metaphor, identity and letting go |
 | [Jesse Enkamp — Mushin and Mindfulness](https://www.karatebyjesse.com/musings-on-mushin-karates-equivalent-of-mindfulness/) | Funakoshi's "empty of selfishness" quote, mushin as readiness not vacancy, silence as antidote |
 | [The Shift — sections 5-7](../ai-engineering/the-shift.md) | The sycophancy problem, ego reinforcement, practical mitigations table |
-| [Thread 14: Ego, AI, and the Zen Antidote](../../.planning/zen-karate/threads.md) | The ideation thread that became this essay |
+| [Thread 14: Ego, AI, and the Zen Antidote](../../research/zen-karate-philosophy/threads.md) | The ideation thread that became this essay |
 | [Curated reading list](../../research/zen-karate-philosophy/curated-reading.md) | Full annotated bibliography for the essay series |
 | [Library: Karate by Jesse](../../library/karate-by-jesse.md) | Enriched reference entry for Jesse Enkamp's work |
 

@@ -174,5 +174,4 @@ Each entry follows this structure:
 ## Related
 
 - [`research/`](../research/) — Project-specific research workspaces
-- [`.planning/`](../.planning/) — Project briefs and roadmaps that may reference library entries
 - [`docs/`](../docs/) — Published essays that draw from these sources

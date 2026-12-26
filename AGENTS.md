@@ -20,22 +20,20 @@
 
 Before asking what to work on, check:
 
-- `BACKLOG.md` (the `> State:` line) or `/start`.
-- `.planning/<project>/BRIEF.md`: the authoritative scope.
-- `.planning/<project>/whats-next.md`: the last handoff. Check it against the brief and later commits; if they conflict, say so. No handoff: use the git log. Several projects and none named: ask.
+- The git log and the open pull requests. Tasks, briefs and handoffs live in a private notebook. Don't add a `.planning/` file or a `BACKLOG.md` here, even when a skill's text says so: the skills are written for any project.
 - `STYLE.md` before writing in `docs/` or `devops/`.
-- Order of authority: `ABOUT.md`, the brief, `BACKLOG.md`, the handoff, `STYLE.md` for writing, then the git log.
+- Order of authority: `ABOUT.md`, the task you were given, `STYLE.md` for writing, then the git log.
 
 While working:
 
 - Re-read a file before a decision that depends on it, even if you read it earlier this session. Commits are the truth anchor; memory after compaction is not. If unsure, say so.
 - Don't reverse an earlier decision without new input. Raise the doubt instead.
-- `/checkpoint` before large deletions, moves or multi-file refactors, and after substantial progress. Append a dated entry to `whats-next.md`, including open threads; never replace what is there.
+- `/checkpoint` before large deletions, moves or multi-file refactors, and after substantial progress. Say in it which threads are open. It does not go into this repo.
 
 ## Shoshin
 
 - When context is incomplete, ask a sharp question before building; don't infer silently. Skip this on simple tasks.
-- When scope shifts ("actually, let's broaden this"), acknowledge it, name the documents affected and update them as a set. Log it in `.planning/<project>/CHANGELOG.md` if there is one.
+- When scope shifts ("actually, let's broaden this"), acknowledge it, name the documents affected and update them as a set. Say why in the commit message.
 - Order: `/shoshin` (is this the right question?) → `/kaeshi` (what guarantees failure) or `/yomi` (what follows) → `/spar` (attack a ready proposal).
 - For a significant finding, say what the evidence is and what would disprove it.
 
@@ -47,8 +45,8 @@ While working:
 ## Artifact Discipline
 
 - Before creating or expanding a doc, name its reader and the decision it enables (TAGRI). If unclear, ask; don't draft. Write just enough, after the thing works.
-- 3+ files, or a new command, skill or rule: record *why* in the commit message or `.planning/` (`/lid`).
-- 5+ files, several sessions, growing scope, or a new directory under `devops/`, `docs/`, `research/` or `library/`: `/brief` before continuing. If active work has no brief, say so.
+- 3+ files, or a new command, skill or rule: record *why* in the commit message (`/lid`).
+- 5+ files, several sessions, growing scope, or a new directory under `devops/`, `docs/`, `research/` or `library/`: write down scope and goal before continuing (`/brief`, kept outside this repo).
 - Work on a branch off `main`; `rules/branching.md` has names, exceptions and the force-push rule. Concurrent agents each get a worktree (`rules/git-worktrees.md`).
 
 ## Review Discipline
@@ -78,7 +76,7 @@ After substantive output (the author's voice, a plan, a design), ask "Does this 
 - `docs/`: essays, guides and case studies.
 - `research/`: notes and analysis, in `research/{topic}/`, never `docs/`. Fetched texts are other people's and stay out of git: `rules/research.md`.
 - `library/`: the wiki that `research/` feeds.
-- `.planning/`: briefs and handoffs. `rules/`: reference rules, including shell, structured edits and [Red Hat doc links](rules/red-hat-docs-links.md).
+- `rules/`: reference rules, including shell, structured edits and [Red Hat doc links](rules/red-hat-docs-links.md).
 - `presentations/` (slides), `examples/` (scripts the essays cite), `sessions/` (session extracts), `docs-site/` (site assets), `scripts/`, `tests/`.
 - The zanshin kit and the Pi extensions are repos of their own ([list](README.md#using-this)). After pushing an extension, pull Pi's package cache too, or `/reload` runs the old code (`devops/pi/README.md`).
 - `git-projects/` (gitignored): external clones. Look here before fetching a repo from the web; offer to clone new ones.
