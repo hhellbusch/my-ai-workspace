@@ -18,6 +18,15 @@
 
 ---
 
+## Unslop exceptions
+
+`/unslop` keeps these:
+
+- Title-case `#` headings with an em-dash subtitle in `docs/` and `devops/`. Still cut em dashes that glue body clauses, and use sentence case for `##` and `###`.
+- **harness**, **sandbox** (Ambler), **JBGE**, **TAGRI** and **clanker**, where they are the project's words.
+
+---
+
 ## Structure — docs/
 
 All essays, case studies, and guides in `docs/` follow this structure:

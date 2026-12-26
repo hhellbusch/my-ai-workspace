@@ -66,7 +66,7 @@ Shared team practices — not solo habits.
 | Framework map | [session-framework.md](../session-framework.md) |
 | Peer intro | [sparring-and-shoshin.md](../sparring-and-shoshin.md) |
 | Portable bootstrap | [framework-bootstrap.md](../framework-bootstrap.md) |
-| Craft principles | [craft skill](../../../.agents/skills/craft/SKILL.md) |
+| Craft principles | [craft skill](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/craft/SKILL.md) |
 | Feedback checkpoints | [AGENTS.md](../../../AGENTS.md) |
 
 ---
