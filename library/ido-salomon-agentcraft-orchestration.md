@@ -19,7 +19,6 @@ review:
 - **Channel:** AI Engineer
 - **URL:** https://www.youtube.com/watch?v=kR64LOqBBCU
 - **Duration:** 11:10
-- **Transcript:** [cached](../research/ingest-queue/sources/agentcraft-putting-the-orc-in-orchestration-ido-salomon.md)
 
 ---
 

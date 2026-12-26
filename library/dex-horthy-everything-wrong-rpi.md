@@ -19,7 +19,6 @@ review:
 - **Channel:** MLOps.community
 - **URL:** https://www.youtube.com/watch?v=YwZR6tc7qYg
 - **Duration:** 26:42
-- **Transcript:** [cached](../research/ingest-queue/sources/everything-we-got-wrong-about-research-plan-implement---dexter-horthy.md)
 
 ---
 

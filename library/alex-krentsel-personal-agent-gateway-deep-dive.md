@@ -10,7 +10,6 @@
 - **Personal Agent Gateway project:** upstream open-source gateway runtime (repository URL omitted — some corporate scanners block the vendor product name; see Krentsel talk above)
 - **Wing:** ai-engineering / agents / memory / harness
 - **Tags:** personal-agent-gateway, autonomous-agents, gateway, heartbeat, cron, skills, memory, proactivity, harness, agent-skills
-- **Transcript:** [cached](../research/personal-agent-gateway/sources/krentsel-gateway-deep-dive-sxX8BMscce0.md)
 
 ## Why This Matters (personal)
 
@@ -97,9 +96,8 @@ Everything collapses to one LLM call with a fixed template: tools list, skill he
 - [Daniel Miessler — Single DA Thesis](daniel-miessler-single-da-thesis.md) — proactivity / Personal Agent Gateway mention
 - [Portable AI Toolkit](../docs/ai-engineering/portable-ai-toolkit.md) — Paude + Pi + Zanshin vs Personal Agent Gateway-as-runtime
 - [Paude getting started](../docs/ai-engineering/paude-getting-started.md) — gateway runtime agent in Paude
-- Red Hat BYOA Personal Agent Gateway edition — `research/openshift-ai-llm-deployment/sources/ref-50.md`
+- Red Hat blog, "Operationalizing Bring Your Own Agent on Red Hat AI", 16 March 2026 (address left out: some company filters block the product name in it)
 
 ## Sources
 
 - Video: https://www.youtube.com/watch?v=sxX8BMscce0
-- Transcript: [research/personal-agent-gateway/sources/krentsel-gateway-deep-dive-sxX8BMscce0.md](../research/personal-agent-gateway/sources/krentsel-gateway-deep-dive-sxX8BMscce0.md)

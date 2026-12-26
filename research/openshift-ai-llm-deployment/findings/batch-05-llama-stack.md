@@ -3,7 +3,7 @@
 **Sources analyzed:** ref-25, ref-48, ref-47  
 **Date:** 2026-04-17
 
-**Original article:** `research/openshift-ai-llm-deployment/sources/original-article.md` (section on MCP and Llama Stack / OpenAI compatibility).
+**Original article:** [jaredburck.me](https://jaredburck.me/blog/openshift-ai-llm-enterprise-deployment/) (section on MCP and Llama Stack / OpenAI compatibility).
 
 **Claims under review (from the article):**
 

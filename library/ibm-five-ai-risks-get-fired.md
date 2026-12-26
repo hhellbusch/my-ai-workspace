@@ -18,7 +18,6 @@ review:
 - **Speaker:** IBM Technology
 - **URL:** https://www.youtube.com/watch?v=1m55T8xST9s
 - **Duration:** 10:45
-- **Transcript:** [cached](../research/ingest-queue/sources/five-ai-risks-that-can-get-you-firedand-how-to-avoid-them.md)
 
 ---
 

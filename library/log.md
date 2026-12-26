@@ -79,7 +79,7 @@ Parseable: `grep "^## " library/log.md | tail -10`
 ## [2026-04-20] ingest | Hank Green — Why is Everyone So Wrong About AI Water Use??
 - **Entry:** [hank-green-ai-water-use.md](hank-green-ai-water-use.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/youtube-sources-apr2026/
+- **Source:** YouTube
 
 ## [2026-04-28] ingest | Git For Ages 4 And Up — Michael Schwern
 - **Entry:** [git-for-ages-4-and-up.md](git-for-ages-4-and-up.md)
@@ -104,23 +104,23 @@ Parseable: `grep "^## " library/log.md | tail -10`
 ## [2026-04-29] ingest | Simon Scrapes — Every Claude Code Memory System Compared
 - **Entry:** [simon-scrapes-claude-code-memory-systems.md](simon-scrapes-claude-code-memory-systems.md)
 - **Wing:** ai-engineering / memory
-- **Source:** YouTube / research/pai-kai-paude/sources/ref-02-transcript.md
+- **Source:** YouTube
 - **Note:** Transcript fetched 2026-04-29; library entry created 2026-04-30
 
 ## [2026-04-30] ingest | Ryan Lopopolo — Harness Engineering (AI Engineer London 2026)
 - **Entry:** [ryan-lopopolo-harness-engineering.md](ryan-lopopolo-harness-engineering.md)
 - **Wing:** ai-engineering / harness
-- **Source:** YouTube / research/ai-engineering-talks-apr-2026/sources/
+- **Source:** YouTube
 
 ## [2026-04-30] ingest | Dex Horthy — No Vibes Allowed (AI Engineer London 2026)
 - **Entry:** [dex-horthy-no-vibes-allowed.md](dex-horthy-no-vibes-allowed.md)
 - **Wing:** ai-engineering / context-engineering
-- **Source:** YouTube / research/ai-engineering-talks-apr-2026/sources/
+- **Source:** YouTube
 
 ## [2026-04-30] ingest | Andrej Karpathy — From Vibe Coding to Agentic Engineering (Sequoia 2026)
 - **Entry:** [andrej-karpathy-vibe-coding-to-agentic-engineering.md](andrej-karpathy-vibe-coding-to-agentic-engineering.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ai-engineering-talks-apr-2026/sources/
+- **Source:** YouTube
 
 ## [2026-04-30] ingest | Andrej Karpathy — LLM Wiki (GitHub Gist)
 - **Entry:** [karpathy-llm-wiki.md](karpathy-llm-wiki.md)
@@ -145,175 +145,175 @@ Parseable: `grep "^## " library/log.md | tail -10`
 ## [2026-05-03] ingest | Level1Techs — AI and You Against the Machine (run local / own Big AI)
 - **Entry:** [level1techs-ai-you-against-machine-local.md](level1techs-ai-you-against-machine-local.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/youtube-sources-apr2026/sources/youtube-T17bpGItqXw-transcript.md
+- **Source:** YouTube
 - **Note:** Enriched entry added 2026-05-03 — themes, quotes, links to experiment journal + `local-llm-setup.md`. **Personal “Why”** section in entry still a short placeholder for author fill-in.
 
 ## [2026-05-29] ingest | Alex Krentsel — Principles for Autonomous System Design: Personal Agent Gateway Deep Dive
 - **Entry:** [alex-krentsel-personal-agent-gateway-deep-dive.md](alex-krentsel-personal-agent-gateway-deep-dive.md)
 - **Wing:** ai-engineering / agents / memory
-- **Source:** YouTube / research/personal-agent-gateway/sources/krentsel-gateway-deep-dive-sxX8BMscce0.md
+- **Source:** YouTube
 - **Note:** Architecture deep dive — gateway, cron/heartbeat proactivity, markdown config, skills vs MCP; maps to Simon Scrapes Level 3 and Field Notes gaps.
 
 ## [2026-05-29] ingest | Tejas Kumar — Harnesses in AI: A Deep Dive (AI Engineer)
 - **Entry:** [tejas-kumar-harnesses-in-ai.md](tejas-kumar-harnesses-in-ai.md)
 - **Wing:** ai-engineering / harness
-- **Source:** YouTube / research/harness-engineering/sources/harnesses-in-ai-a-deep-dive-tejas-kumar-ibm.md
+- **Source:** YouTube
 - **Note:** First-principles harness anatomy + live demo (GPT-3.5); verify step without prompt changes. AI Engineer channel.
 
 ## [2026-05-30] ingest | Mo Bitar — AI coding will be a minimum wage job
 - **Entry:** [mo-bitar-ai-coding-minimum-wage.md](mo-bitar-ai-coding-minimum-wage.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/ai-coding-will-be-a-minimum-wage-job.md
+- **Source:** YouTube
 - **Note:** Prompt ceiling (shrinks with model releases). Doctor vs MRI tech analogy. FOMO critique of CEO advice. 5th Mo Bitar entry.
 
 ## [2026-05-30] ingest | Mo Bitar — OpenAI founder admits AI isn't working
 - **Entry:** [mo-bitar-openai-founder-admits.md](mo-bitar-openai-founder-admits.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/openai-founder-admits-ai-isnt-working.md
+- **Source:** YouTube
 - **Note:** Karpathy contradiction (stopped checking + heart attack code). RL limits = jagged intelligence mechanism. Spec-writing as the new practice skill. 4th Mo Bitar entry.
 
 ## [2026-05-30] ingest | ThePrimeagen — I was a 10x engineer. Now I'm useless.
 - **Entry:** [primeagen-10x-engineer-useless.md](primeagen-10x-engineer-useless.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/i-was-a-10x-engineer-now-im-useless-prime-reacts.md
+- **Source:** YouTube
 - **Note:** Comprehension debt spiral. Two types of easy buttons (good/bad). Code review impossibility (agrees honestly). Vibe coding evolution analogy + broken feedback loop response.
 
 ## [2026-05-30] ingest | Anthropic — Build Agents That Run for Hours
 - **Entry:** [anthropic-agents-run-for-hours.md](anthropic-agents-run-for-hours.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/anthropic-workshop-build-agents-that-run-for-hours-ash-prabaker-andrew-wilson.md
+- **Source:** YouTube
 - **Note:** Context anxiety. GAN-style generator/evaluator. Contract negotiation pattern. 3-role arch (PM/IC/QA). Skills progressive disclosure. Harness co-evolves with model. 1h → 12h over 1 year.
 
 ## [2026-05-30] ingest | Maxime Labonne — Everything I Learned Training Frontier Small Models
 - **Entry:** [maxime-labonne-frontier-small-models.md](maxime-labonne-frontier-small-models.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/everything-i-learned-training-frontier-small-models-maxime-labonne-liquid-ai.md
+- **Source:** YouTube
 - **Note:** Small models: memory bound, task-specialized. Embedding layer overhead. Over-training works. RL effective at small scale. Tool use / data extraction are the right targets.
 
 ## [2026-05-30] ingest | ThePrimeagen — Industry Wide AI Psychosis
 - **Entry:** [primeagen-industry-ai-psychosis.md](primeagen-industry-ai-psychosis.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/industry-wide-ai-psychosis.md
+- **Source:** YouTube
 - **Note:** ThePrimeagen + Mitchell Hashimoto's AI psychosis tweet. MTTR/MTBF infrastructure analogy. Architecture decay invisible to local metrics. "Typing cheap, wisdom expensive." Mature codebase fallacy.
 
 ## [2026-05-30] ingest | IBM Technology — Five AI Risks That Can Get You Fired
 - **Entry:** [ibm-five-ai-risks-get-fired.md](ibm-five-ai-risks-get-fired.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/five-ai-risks-that-can-get-you-firedand-how-to-avoid-them.md
+- **Source:** YouTube
 - **Note:** Shadow AI, data leakage, hallucination laundering, prompt injection, zombie agents. Enterprise governance framing.
 
 ## [2026-05-30] ingest | Mo Bitar — I'm done. I'm f***ing done.
 - **Entry:** [mo-bitar-done-agi-rant.md](mo-bitar-done-agi-rant.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/im-done-im-fing-done.md
+- **Source:** YouTube
 - **Note:** AGI skepticism. Specialization beats generality for coding. Context is the real gap. David Deutsch — mechanism matters. Anti-extrapolation posture. Third Mo Bitar entry.
 
 ## [2026-05-30] ingest | The Serious CTO — Why Senior Devs Keep Shipping Slow
 - **Entry:** [serious-cto-senior-devs-shipping-slow.md](serious-cto-senior-devs-shipping-slow.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/why-senior-devs-keep-shipping-slow-and-how-to-stop.md
+- **Source:** YouTube
 - **Note:** Architect's ego. 7 architecture patterns (use/avoid). "Scale is a result of simplicity." Connects to infrastructure trap essay seed.
 
 ## [2026-05-30] ingest | Matt Pocock — /handoff is my new favourite skill
 - **Entry:** [matt-pocock-handoff-skill.md](matt-pocock-handoff-skill.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/handoff-is-my-new-favourite-skill.md
+- **Source:** YouTube
 - **Note:** /handoff skill = external /whats-next equivalent. Dumb zone at ~120k independently corroborates Dex Horthy. Compact vs handoff. DIY sub-agent (fork + return). Cross-agent portability.
 
 ## [2026-05-30] ingest | Mo Bitar — Ex-Google CEO just exposed the whole AI sh*tshow
 - **Entry:** [mo-bitar-ex-google-ceo-ai-shtshow.md](mo-bitar-ex-google-ceo-ai-shtshow.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/ex-google-ceo-just-exposed-the-whole-ai-shtshow.md
+- **Source:** YouTube
 - **Note:** Two pricing charts deception. Token costs rising for capable models. AI psychosis (Mitchell Hashimoto). Eric Schmidt boo moment. Companion to token-mania entry.
 
 ## [2026-05-30] ingest | Dex Horthy — Everything We Got Wrong About Research-Plan-Implement
 - **Entry:** [dex-horthy-everything-wrong-rpi.md](dex-horthy-everything-wrong-rpi.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/everything-we-got-wrong-about-research-plan-implement---dexter-horthy.md
+- **Source:** YouTube
 - **Note:** Primary source for the "dumb zone" concept. Instruction budget (150-200 max). RPI post-mortem. Design concept artifact. "Do not outsource the thinking." Read the code.
 
 ## [2026-05-30] ingest | IBM Technology — Why AI Agents Break Zero Trust at the Last Mile
 - **Entry:** [ibm-ai-agents-break-zero-trust-last-mile.md](ibm-ai-agents-break-zero-trust-last-mile.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/why-ai-agents-break-zero-trust-at-the-last-mile.md
+- **Source:** YouTube
 - **Note:** Last mile identity problem. Zero trust breaks when agent connects to legacy backend via API key — loses user identity, intent, context, delegation. Fix: ABAC/PBAC + vault intermediary.
 
 ## [2026-05-30] ingest | Hak — Is this the only skill left?
 - **Entry:** [hak-systems-thinking-only-skill-left.md](hak-systems-thinking-only-skill-left.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/is-this-the-only-skill-left.md
+- **Source:** YouTube
 - **Note:** Systems thinking as the remaining non-automated skill. Peter Naur "code is the shadow." LLM ≠ compiler abstraction. Three-question test. Jagged frontier / comprehension debt connections.
 
 ## [2026-05-30] ingest | Strength Side — Give me 5 minutes. I'll Fix your Hips.
 - **Entry:** [strength-side-fix-your-hips-ground.md](strength-side-fix-your-hips-ground.md)
 - **Wing:** health
-- **Source:** YouTube / research/ingest-queue/sources/give-me-5-minutes-ill-fix-your-hips-5-simple-steps.md
+- **Source:** YouTube
 - **Note:** 5 ground-based mobility positions (tailor, seiza, deep squat, pigeon, gorilla). Katy Bowman orca analogy. Completes floor-sitting cluster.
 
 ## [2026-05-30] ingest | Thoughtworthy Co — We Tried Sitting on the Floor for 5 Years
 - **Entry:** [thoughtworthy-co-floor-sitting-5-years.md](thoughtworthy-co-floor-sitting-5-years.md)
 - **Wing:** health
-- **Source:** YouTube / research/ingest-queue/sources/we-tried-sitting-on-the-floor-for-5-years-heres-what-really-happened.md
+- **Source:** YouTube
 - **Note:** 5-year longitudinal floor desk experience. "Stronger over weaker"; interrupt prolonged sitting; don't make setup so comfortable it becomes sedentary. Companion to Natasha Theresa's video.
 
 ## [2026-05-30] ingest | Natasha Theresa — I'm begging you to sit on the floor
 - **Entry:** [natasha-theresa-sit-on-the-floor.md](natasha-theresa-sit-on-the-floor.md)
 - **Wing:** health
-- **Source:** YouTube / research/ingest-queue/sources/im-begging-you-to-sit-on-the-floor.md
+- **Source:** YouTube
 - **Note:** Sitting-rising test as longevity signal; chairs lock hips at 90°; floor sitting as passive mobility training; Okinawa blue zone; ergonomic chairs counterproductive.
 
 ## [2026-05-30] ingest | Patrick Debois — Context Is the New Code (AI Engineer)
 - **Entry:** [patrick-debois-context-is-the-new-code.md](patrick-debois-context-is-the-new-code.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/context-is-the-new-code-patrick-debois-tessl.md
+- **Source:** YouTube
 - **Note:** DevOps inventor. CDLC (Context Development Life Cycle); evals and error budgets; skills as packages/registries; "LLMs are just the engine; context is the fuel." AI Engineer London 2026.
 
 ## [2026-05-30] ingest | Armin Ronacher — The Friction is Your Judgment (AI Engineer)
 - **Entry:** [armin-ronacher-friction-is-your-judgment.md](armin-ronacher-friction-is-your-judgment.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/the-friction-is-your-judgment-armin-ronacher-cristina-poncela-cubeiro-earendil.md
+- **Source:** YouTube
 - **Note:** Flask/Jinja creator. Friction is judgment; productivity trap; production/review ratio; agents optimize locally; agent-legible codebases; Pi review extension with human callouts. AI Engineer London 2026.
 
 ## [2026-05-30] ingest | Gergely Orosz — What AI Actually Means for Software Engineers (Jean Lee)
 - **Entry:** [gergely-orosz-ai-means-for-software-engineers.md](gergely-orosz-ai-means-for-software-engineers.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/what-ai-actually-means-for-software-engineers.md
+- **Source:** YouTube
 - **Note:** Pragmatic Engineer interview. AI grief; expert/novice gap (legal advice example); product-minded engineers; leap of abstraction (compiler history); Boris Cherny as radical adaptability model.
 
 ## [2026-05-30] ingest | Hannah Fry — Why AI Agents are either the best or worst thing we've ever built
 - **Entry:** [hannah-fry-ai-agents-best-or-worst.md](hannah-fry-ai-agents-best-or-worst.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/why-ai-agents-are-either-the-best-or-worst-thing-weve-ever-built.md
+- **Source:** YouTube
 - **Note:** Popular science documentary. Nicklas Lundblad on agency scarcity; lethal trifecta; "George" prompt injection; Summer Yu loses control of Personal Agent Gateway. Broader-audience bridge for non-technical peers.
 
 ## [2026-05-30] ingest | Lucas Meijer — A love letter to Pi (Build Monumental)
 - **Entry:** [lucas-meijer-love-letter-to-pi.md](lucas-meijer-love-letter-to-pi.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/a-love-letter-to-pi-lucas-meijer.md
+- **Source:** YouTube
 - **Note:** Unity co-creator. Marble Madness model for agent-friendly repos; evaluation packs; Pi `/tree` for context branching; Barbapapa self-morphing software; dumb zone at 50%. Build Monumental channel.
 
 ## [2026-05-30] ingest | Mario Zechner — Building pi in a World of Slop (AI Engineer)
 - **Entry:** [mario-zechner-pi-world-of-slop.md](mario-zechner-pi-world-of-slop.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/building-pi-in-a-world-of-slop-mario-zechner.md
+- **Source:** YouTube
 - **Note:** Creator of Pi (used in this workspace). Context ownership; minimal harness thesis; agents compound errors; clankers destroying OSS; "slow the f*** down." AI Engineer London 2026.
 
 ## [2026-05-30] ingest | Ido Salomon — AgentCraft: Putting the Orc in Orchestration (AI Engineer)
 - **Entry:** [ido-salomon-agentcraft-orchestration.md](ido-salomon-agentcraft-orchestration.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/agentcraft-putting-the-orc-in-orchestration-ido-salomon.md
+- **Source:** YouTube
 - **Note:** Human-as-bottleneck in multi-agent orchestration; gaming (RTS) as mental model; AgentCraft product demo — file system map, collision heatmap, campaign feature. AI Engineer London 2026.
 
 ## [2026-05-30] ingest | Mo Bitar — Joe Rogan accidentally exposed AI in four words
 - **Entry:** [mo-bitar-token-mania.md](mo-bitar-token-mania.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/joe-rogan-accidentally-exposed-ai-in-four-words.md
+- **Source:** YouTube
 - **Note:** Token mania critique — slot machine prompt loop, Jason Fried camera shutter analogy, enterprise sales pitch narrative, "token refinery" framing. 11 min.
 
 ## [2026-05-30] ingest | Chris Parsons — Ralph Loops: Build Dumb AI Loops That Ship (AI Engineer)
 - **Entry:** [chris-parsons-ralph-loops.md](chris-parsons-ralph-loops.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/ingest-queue/sources/ralph-loops-build-dumb-ai-loops-that-ship-chris-parsons-cherrypick.md
+- **Source:** YouTube
 - **Note:** Workshop. Ralph loop = re-run prompt after completion to catch gaps. Simple loops > n8n orchestration. Self-improving skills. Ticket-driven loops. AI Engineer channel.
 
 ## [2026-08-12] ingest | Accelerate — Forsgren, Humble, Kim
@@ -325,25 +325,25 @@ Parseable: `grep "^## " library/log.md | tail -10`
 ## [2026-07-17] ingest | OCP Container Density / Overcommit
 - **Entry:** [ocp-container-density-overcommit.md](ocp-container-density-overcommit.md)
 - **Wing:** devops
-- **Source:** research collection / research/ocp-container-density-overcommit/sources/
+- **Source:** research collection
 - **Note:** Landscape survey stub — 12 sources fetched (OKD/adoc mirrors where RH 403); paths P1–P10 in paths.md. Full enrichment pending analysis.
 
 ## [2026-09-02] ingest | How LLMs Work
 - **Entry:** [how-llms-work.md](how-llms-work.md)
 - **Wing:** ai-engineering
-- **Source:** research collection / research/how-llms-work/sources/
+- **Source:** research collection
 - **Note:** Landscape survey stub — transformer, tokenization, next-token, post-training. Full enrichment pending analysis.
 
 ## [2026-09-25] ingest | Matt Pocock — Fixing the PR Bottleneck (AI Engineer)
 - **Entry:** [matt-pocock-fixing-pr-bottleneck.md](matt-pocock-fixing-pr-bottleneck.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/matt-pocock-fixing-pr-bottleneck/sources/fixing-the-pr-bottleneck-matt-pocock-aihero.md
+- **Source:** YouTube
 - **Note:** Software-factory brakes, lying checks, deep modules, implement vs review context budgets, reviewer-commits, one-way doors, retro. Assessment written.
 
 ## [2026-10-13] ingest | Plural.sh
 - **Entry:** [plural-sh.md](plural-sh.md)
 - **Wing:** ai-engineering
-- **Source:** product docs / research/plural-sh/sources/
+- **Source:** product docs
 - **Note:** Landscape stub. What Plural does versus Claude Code, Codex, or Cursor plus skills and MCP. Full enrichment pending analysis.
 
 ## [2026-10-14] enrich | Plural.sh
@@ -355,7 +355,7 @@ Parseable: `grep "^## " library/log.md | tail -10`
 ## [2026-10-05] ingest | Zach Lloyd — Software Engineering Is Becoming Factory Engineering (AI Engineer)
 - **Entry:** [zach-lloyd-factory-engineering.md](zach-lloyd-factory-engineering.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/zach-lloyd-factory-engineering/sources/software-engineering-is-becoming-factory-engineering-zach-lloyd.md
+- **Source:** YouTube
 - **Note:** SDLC-as-factory. Triage on-ramp, product and tech specs, human gates, skill loop via an observer, measure shipped work against human and token time. Captions from the AI Engineer talk page; YouTube caption API was blocked.
 
 ## [2026-09-26] ingest | iDRAC Credential Management and HashiCorp Vault
@@ -367,11 +367,11 @@ Parseable: `grep "^## " library/log.md | tail -10`
 ## [2026-11-16] ingest | Lauren Tan — All Code Is Slop (Except Mine)
 - **Entry:** [lauren-tan-all-code-is-slop.md](lauren-tan-all-code-is-slop.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/lauren-tan-all-code-is-slop/sources/all-code-is-slop-except-mine.md
+- **Source:** YouTube
 - **Note:** Trust pyramid for agent volume: codebase and lint before prose, verification before a software factory. Grok Bot / Dune / pstack. Published 2026-11-14.
 
 ## [2026-12-25] ingest | Theo (t3.gg) — videos, Oct–Dec 2026 (34-video corpus)
 - **Entry:** [theo-t3gg-2026-q4.md](theo-t3gg-2026-q4.md)
 - **Wing:** ai-engineering
-- **Source:** YouTube / research/theo-t3gg-2026-q4/sources/ (34 transcripts)
+- **Source:** YouTube (34 transcripts)
 - **Note:** One corpus-level entry by design, not one per video. Gemini 4 Neon map plus four Sonnet extractions, cross-checked in findings.md (15 claims). Model selection over time, orchestration, skills/AGENTS.md, hill-climb method, local/open-model and pi critiques.

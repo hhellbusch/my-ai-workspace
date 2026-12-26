@@ -6,7 +6,6 @@
 - **URL:** https://www.youtube.com/watch?v=g3SrYIUv-OE
 - **Duration:** ~1:15:15
 - **Published:** 2026
-- **Transcript:** [cached](../research/zen-karate-philosophy/sources/youtube-g3SrYIUv-OE-transcript.md)
 
 ## About the Speaker
 

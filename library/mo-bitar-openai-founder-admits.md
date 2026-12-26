@@ -18,7 +18,6 @@ review:
 - **Speaker:** Mo Bitar (commentary on Karpathy interview)
 - **URL:** https://www.youtube.com/watch?v=ZugX7a99dLk
 - **Duration:** 8:03
-- **Transcript:** [cached](../research/ingest-queue/sources/openai-founder-admits-ai-isnt-working.md)
 
 ---
 

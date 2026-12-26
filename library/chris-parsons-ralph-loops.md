@@ -19,7 +19,6 @@ review:
 - **Channel:** AI Engineer
 - **URL:** https://www.youtube.com/watch?v=2TLXsxkz0zI
 - **Duration:** ~1h 48m (workshop format)
-- **Transcript:** [cached](../research/ingest-queue/sources/ralph-loops-build-dumb-ai-loops-that-ship-chris-parsons-cherrypick.md)
 
 ---
 

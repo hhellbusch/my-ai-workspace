@@ -18,7 +18,6 @@ review:
 - **Speaker:** Mo Bitar
 - **URL:** https://www.youtube.com/watch?v=gJgb9b0CcMo
 - **Duration:** 12:29
-- **Transcript:** [cached](../research/ingest-queue/sources/ai-coding-will-be-a-minimum-wage-job.md)
 
 ---
 

@@ -19,7 +19,6 @@ review:
 - **Channel:** AI Engineer
 - **URL:** https://www.youtube.com/watch?v=_Zcw_sVF6hU
 - **Duration:** 18:22
-- **Transcript:** [cached](../research/ingest-queue/sources/the-friction-is-your-judgment-armin-ronacher-cristina-poncela-cubeiro-earendil.md)
 
 ---
 

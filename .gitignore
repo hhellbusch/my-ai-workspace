@@ -90,6 +90,9 @@ git-projects/
 # Private workspace layer — local git repo, not tracked by parent
 private/
 
+# Saved articles and transcripts: other people's texts, never published here (rules/research.md)
+research/**/sources/
+
 # ===== Planning Artifacts =====
 # Project briefs, roadmaps, and style guides are tracked.
 # Phase execution files (PLAN.md, SUMMARY.md) are also tracked

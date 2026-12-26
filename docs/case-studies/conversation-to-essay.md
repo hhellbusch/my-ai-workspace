@@ -46,8 +46,8 @@ The idea became [thread 14](../../.planning/zen-karate/threads.md) (an ideation 
 
 The essay drew from material already cached in the repository:
 
-- **[Shi Heng Yi transcript](../../research/zen-karate-philosophy/sources/they-betrayed-me---master-shi-heng-yi-explains-the-true-cost-of-success-shaolin-.md)** — fetched via the research skill's transcript fetcher in an earlier session. Provided the ego-as-thoughts framework, the antenna/hooking metaphor, and the teaching on identity and letting go.
-- **[Jesse Enkamp on mushin](../../research/zen-karate-philosophy/sources/karatebyjesse-mushin-mindfulness.md)** — fetched via the research skill's source fetcher. Provided Funakoshi's "empty of selfishness" quote and the framing of mushin as readiness, not vacancy.
+- **[Shi Heng Yi interview](https://www.youtube.com/watch?v=lPYnh357tLg)** — fetched via the research skill's transcript fetcher in an earlier session. Provided the ego-as-thoughts framework, the antenna/hooking metaphor, and the teaching on identity and letting go.
+- **[Jesse Enkamp on mushin](https://www.karatebyjesse.com/musings-on-mushin-karates-equivalent-of-mindfulness/)** — fetched via the research skill's source fetcher. Provided Funakoshi's "empty of selfishness" quote and the framing of mushin as readiness, not vacancy.
 - **[The Shift sections 5-7](../ai-engineering/the-shift.md)** — the essay track's own content. Provided the sycophancy problem statement, the ego reinforcement mechanism, and the practical mitigations table.
 
 No new research was needed. The sources were on disk, cached and organized from prior sessions. The file-based research workflow meant the AI could read the full source text, not rely on recall or web search.
@@ -62,7 +62,7 @@ The draft wove together material from both tracks — The Shift's sycophancy ana
 
 This is where the conventions earned their keep. The essay included two sections that didn't exist in the earlier AI-engineering essays:
 
-**Sources and References** — a table linking every claim to the specific cached source that informed it. Not "this essay draws from Zen philosophy" but "[Shi Heng Yi transcript](../../research/zen-karate-philosophy/sources/they-betrayed-me---master-shi-heng-yi-explains-the-true-cost-of-success-shaolin-.md) — Ego as 'a collection of thoughts,' the antenna/hooking metaphor, identity and letting go." A reader — or a future AI session — can follow every link and verify what the source actually says.
+**Sources and References** — a table linking every claim to the specific cached source that informed it. Not "this essay draws from Zen philosophy" but "[Shi Heng Yi interview](https://www.youtube.com/watch?v=lPYnh357tLg) — Ego as 'a collection of thoughts,' the antenna/hooking metaphor, identity and letting go." A reader — or a future AI session — can follow every link and verify what the source actually says.
 
 **Open Review** — a section listing unresolved counterarguments and next steps, linking to the [sparring notes](../../research/zen-karate-philosophy/sparring-notes.md#1-the-core-claim-is-unverified) with a summary of those counterarguments. This didn't exist when the essay was first drafted. It was added after the adversarial review (step 5) and signals that the thesis has been challenged.
 
@@ -145,7 +145,7 @@ The seed observation — "one idea or thread i guess is the concept of ego and t
 | [Ego, AI, and the Zen Antidote](../philosophy/ego-ai-and-the-zen-antidote.md) | The essay produced by this pipeline |
 | [Thread 14](../../.planning/zen-karate/threads.md) | The ideation thread that became the essay |
 | [Sparring notes (#1-7)](../../research/zen-karate-philosophy/sparring-notes.md#1-the-core-claim-is-unverified) | 7 counterarguments with blank response sections |
-| [Shi Heng Yi transcript](../../research/zen-karate-philosophy/sources/they-betrayed-me---master-shi-heng-yi-explains-the-true-cost-of-success-shaolin-.md) | Primary philosophical source |
+| [Shi Heng Yi interview](https://www.youtube.com/watch?v=lPYnh357tLg) | Primary philosophical source |
 | [Voice and style guide](../../.planning/zen-karate/STYLE.md) | Conventions the essay followed |
 | [Cross-linking rule](../../AGENTS.md) (Cross-Linking section) | Rule that triggered provenance sections |
 

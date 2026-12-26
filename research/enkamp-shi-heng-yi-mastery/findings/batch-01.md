@@ -1,6 +1,6 @@
 # Findings: Jesse Enkamp × Shi Heng Yi — Mastery in Martial Arts
 
-**Source:** [ref-01-transcript.md](../sources/ref-01-transcript.md)
+**Source:** <https://www.youtube.com/watch?v=aq92sWWU4FM>
 **Analysis date:** 2026-04-19
 
 ---

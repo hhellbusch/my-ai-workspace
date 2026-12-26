@@ -5,10 +5,9 @@ Verification of Jared Burck's enterprise LLM deployment article against its 62 c
 ## Key Outputs
 
 - [assessment.md](assessment.md) — Full verification assessment with methodology and findings
-- [manifest.md](manifest.md) — Source manifest and fetch status
+- [manifest.md](manifest.md) — Source list with the original of each, and fetch status
 - [verification-notes-v1.md](verification-notes-v1.md) — Initial verification notes
 - `findings/` — Batch analysis files (8 batches)
-- `sources/` — Cached source content
 
 ## Related
 

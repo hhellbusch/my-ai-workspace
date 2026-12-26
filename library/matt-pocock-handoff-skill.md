@@ -18,7 +18,6 @@ review:
 - **Speaker:** Matt Pocock (skills.new, ~100k stars)
 - **URL:** https://www.youtube.com/watch?v=dtAJ2dOd3ko
 - **Duration:** 12:25
-- **Transcript:** [cached](../research/ingest-queue/sources/handoff-is-my-new-favourite-skill.md)
 
 ---
 

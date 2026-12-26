@@ -27,8 +27,8 @@ Karate Philosophy publishes analytical articles that go beyond surface-level tec
 
 | Content | Source File | Notes |
 |---------|------------|-------|
-| Inoue biography | `research/zen-karate-philosophy/sources/inoue-yoshimi-comprehensive.md` | Combined with official Inoue-ha site, Jesse Enkamp, and other sources |
-| Inoue lessons (part 1) | `research/zen-karate-philosophy/sources/inoue-yoshimi-comprehensive.md` | Teaching principles integrated into comprehensive source |
+| Inoue biography | `research/zen-karate-philosophy/findings/inoue-yoshimi-comprehensive.md` | Combined with official Inoue-ha site, Jesse Enkamp, and other sources |
+| Inoue lessons (part 1) | `research/zen-karate-philosophy/findings/inoue-yoshimi-comprehensive.md` | Teaching principles integrated into comprehensive source |
 
 ## Additional Articles of Interest (not yet fetched)
 

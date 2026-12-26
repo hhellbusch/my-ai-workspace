@@ -53,7 +53,7 @@ The article presents agentic AI and multi-agent orchestration on RHOAI as more m
 
 | Artifact | Location |
 |---------|---------|
-| Source article | `research/openshift-ai-llm-deployment/sources/original-article.md` |
+| Source article | [jaredburck.me](https://jaredburck.me/blog/openshift-ai-llm-enterprise-deployment/) |
 | 62-reference manifest | `research/openshift-ai-llm-deployment/manifest.md` |
 | Full assessment (confidence table, systemic issues) | `research/openshift-ai-llm-deployment/assessment.md` |
 | Docs output | `docs/ai-engineering/openshift-ai-llm-deployment-summary.md` |

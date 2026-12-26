@@ -7,7 +7,6 @@
 - **Event:** AI Engineer World's Fair (London, 2026)
 - **Duration:** 20:32
 - **Published:** 2026
-- **Transcript:** [cached](../research/ai-engineering-talks-apr-2026/sources/no-vibes-allowed-solving-hard-problems-in-complex-codebases-dex-horthy-humanlaye.md)
 
 ## About the Speaker
 

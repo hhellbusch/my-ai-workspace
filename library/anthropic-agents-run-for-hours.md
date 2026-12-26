@@ -19,7 +19,6 @@ review:
 - **Channel:** AI Engineer
 - **URL:** https://www.youtube.com/watch?v=mR-WAvEPRwE
 - **Duration:** 1:15:26
-- **Transcript:** [cached](../research/ingest-queue/sources/anthropic-workshop-build-agents-that-run-for-hours-ash-prabaker-andrew-wilson.md)
 
 ---
 

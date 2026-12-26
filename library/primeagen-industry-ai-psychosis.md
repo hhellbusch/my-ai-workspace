@@ -18,7 +18,6 @@ review:
 - **Speaker:** ThePrimeagen (commentary on Mitchell Hashimoto and George Hotz)
 - **URL:** https://www.youtube.com/watch?v=zdXsGF1hiZk
 - **Duration:** 12:57
-- **Transcript:** [cached](../research/ingest-queue/sources/industry-wide-ai-psychosis.md)
 
 ---
 

@@ -6,7 +6,6 @@
 - **URL:** https://www.youtube.com/watch?v=T17bpGItqXw
 - **Duration:** 15:01
 - **Published:** 2026
-- **Transcript:** [cached](../research/youtube-sources-apr2026/sources/youtube-T17bpGItqXw-transcript.md)
 - **Forum tie-in:** [Looking for tips for local LLM — post #2](https://forum.level1techs.com/t/looking-for-tips-for-local-llm/246807/2) (companion tips: MoE picks, llama.cpp Vulkan, LM Studio, gpt-oss)
 
 ## Summary
