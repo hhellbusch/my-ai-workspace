@@ -104,13 +104,13 @@ Point Cursor at the vLLM server: Settings → Models → OpenAI Base URL → `ht
 
 ### Pi + paude (OpenAI-compatible server on the LAN)
 
-**[paude](https://github.com/bbrowning/paude)** (this workspace’s fork) can run **[Pi](https://github.com/earendil-works/pi)** against any **OpenAI-compatible** HTTP API — including **RamaLama** / **llama.cpp** on the same machine or on a **dedicated LLM host** (flat home LAN, DHCP reservation + DNS such as `llm.lan`, host firewall allowing only the LAN CIDR). See the [experiment journal](../../research/ai-tooling/local-llm-experiment-journal.md) (**2026-05-03**, **2026-05-08**) for image / `n_ctx` notes.
+**[paude](https://github.com/bbrowning/paude)** (this workspace’s fork) can run **[Pi](https://github.com/earendil-works/pi)** against any **OpenAI-compatible** HTTP API — including **RamaLama** / **llama.cpp** on the same machine or on a **dedicated LLM host** (flat home LAN, DHCP reservation + DNS such as `llm.home.arpa`, host firewall allowing only the LAN CIDR). See the [experiment journal](../../research/ai-tooling/local-llm-experiment-journal.md) (**2026-05-03**, **2026-05-08**) for image / `n_ctx` notes.
 
 1. **Serve** the model (example: RamaLama with a ROCm image that matches host libc — journal).
 2. **On the host** (same shell you use for `paude create`):
 
    ```bash
-   export OPENAI_BASE_URL=http://127.0.0.1:8080/v1    # or http://llm.lan:8080/v1
+   export OPENAI_BASE_URL=http://127.0.0.1:8080/v1    # or http://llm.home.arpa:8080/v1
    export OPENAI_API_KEY=sk-local-placeholder        # if the server does not enforce keys
    ```
 
@@ -143,7 +143,7 @@ The solution is to put a TLS-terminating reverse proxy in front of the LLM serve
 **Step 1 — Generate a private CA and server cert:**
 
 ```bash
-./scripts/gen-llm-tls-cert.sh ~/llm-certs 192.0.2.10 llm.lan
+./scripts/gen-llm-tls-cert.sh ~/llm-certs 192.0.2.10 llm.home.arpa
 # Writes ca.crt, server.crt, server.key to ~/llm-certs/
 ```
 
