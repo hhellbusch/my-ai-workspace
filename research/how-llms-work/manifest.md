@@ -29,4 +29,4 @@ The stealth batch fetcher was blocked; sources were gathered via WebSearch full-
 | ref-13 | https://arxiv.org/abs/2304.10557 | fetched | Prince 2023 — An Introduction to Transformers |
 | ref-14 | https://openai.com/index/better-language-models/ | failed | OpenAI blog timed out twice; same material as ref-10 |
 | ref-15 | https://www.youtube.com/watch?v=kCc8FmEb1nY | fetched | Karpathy — Let's build GPT; 2955 transcript segments |
-| ref-16 | https://www.youtube.com/watch?v=LPZh9BOjkQs | skipped | Already in research/3blue1brown/ |
+| ref-16 | https://www.youtube.com/watch?v=LPZh9BOjkQs | skipped | Listed in research/3blue1brown/ |
