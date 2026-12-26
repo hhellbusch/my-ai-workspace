@@ -53,6 +53,7 @@ While working:
 ## Review Discipline
 
 - AI output is a draft until the author says otherwise. Never mark a file reviewed, approved or final. Metadata: `rules/review-tracking.md`; disclosure footer: `AI-DISCLOSURE.md`.
+- For code, test it before calling it done, and say what you ran.
 - Flag first-person biographical claims for the author.
 - If an edit makes a reviewed file stale, say so and proceed.
 - `/review` before committing; `/craft` on code or design changes; `/unslop` on prose drafts.
@@ -63,10 +64,10 @@ After substantive output (the author's voice, a plan, a design), ask "Does this 
 
 ## Cross-Linking
 
-`scripts/check-indexes.py` requires each new `library/` entry, `research/` directory and `docs/` page in its index. It can't check these:
+`scripts/check-indexes.py` requires each new `library/` entry, `research/` directory and `docs/` page in its index. The rest is yours:
 
 - New `docs/` page: also `docs/README.md`, and Related Reading in related essays (`/cross-link`).
-- Moved or renamed path: search for unlinked mentions too (backticks, `.gitignore`, scripts).
+- Moved, renamed or deleted path: update the links to it, and search for unlinked mentions (backticks, `.gitignore`, scripts).
 - Substantive `devops/` addition: name its primary maturity axis in the commit or PR, and update the artifact map ([maturity lens](devops/ORGANIZATION.md#maturity-lens)).
 - Non-trivial work that supports or challenges an essay: add a `Case study:` idea to `BACKLOG.md`, commit it as `backlog:`, and mention it.
 
