@@ -6,6 +6,8 @@ review:
 
 # Getting Started with Paude — Autonomous Agent Sessions
 
+> **Note (December 2026):** This guide is from spring 2026. Paude is not used in this workspace any more, and the scripts and submodules named below are gone.
+
 > **Status:** In progress — being written from first-hand exploration. Sections marked `[pending]` are not yet written.
 > **Source:** Paude v0.20.0a2+ · [github.com/hhellbusch/paude](https://github.com/hhellbusch/paude/tree/feature/wait-and-prompt-file) · Fedora Linux / Podman
 > **Fork of:** [github.com/bbrowning/paude](https://github.com/bbrowning/paude) — adds `paude wait`, `--prompt-file`, Pi agent, and GitHub Copilot agent

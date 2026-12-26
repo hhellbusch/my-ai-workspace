@@ -57,12 +57,6 @@ Two packages are installed at user scope by default. Each provides **extensions 
 
 Package extensions live at: `~/.pi/agent/git/github.com/hhellbusch/<name>/extensions/`
 
-Optional package (not auto-loaded by paude):
-
-| Package | What it provides |
-|---------|-----------------|
-| `paude-pi-extension` | Extension: injects Paude container-awareness context when `PAUDE_SUPPRESS_PROMPTS=1` |
-
 One additional extension is installed directly:
 - `~/.pi/agent/extensions/pi-anthropic-vertex/` — Anthropic Vertex AI provider
 

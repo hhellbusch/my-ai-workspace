@@ -162,8 +162,6 @@ def main() -> None:
     devops_nav.append({
         "Workspace tooling": [
             {"Pi": "devops/pi/README.md"},
-            {"Paude": "devops/paude/README.md"},
-            {"Paude proxy": "devops/paude-proxy/README.md"},
         ]
     })
 

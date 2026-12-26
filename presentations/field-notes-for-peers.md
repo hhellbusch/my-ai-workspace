@@ -859,7 +859,7 @@ Future you · peers · collaborators · tools — different rooms, same artifact
 
 | Layer | Solves | This workspace |
 |---|---|---|
-| **Runtime** | where the agent runs; git sync | Paude + Pi |
+| **Runtime** | where the agent runs; git sync | Pi |
 | **Discipline** | verify, spar, session tracking | Zanshin kit |
 | **Workspace** | accumulated context | this repo |
 

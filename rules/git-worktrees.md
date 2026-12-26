@@ -4,7 +4,7 @@ When multiple agents (or an agent and a human session) are working on the same r
 
 ## When to create a worktree
 
-- Starting a new paude/agent task while another is already running
+- Starting a new agent task while another is already running
 - Any long-running background task that will make commits
 - Parallel research or implementation work that should stay branch-isolated until merged
 
@@ -19,7 +19,7 @@ Worktrees live **inside** the main workspace under `worktrees/`:
 
 `worktrees/` is gitignored — git tracks the branch, not the working directory on disk.
 
-**Slug** = short kebab-case description of the task (e.g. `paude-async-delegation`, `obs-guide`, `ocp-storage-fix`). The branch name matches the slug.
+**Slug** = short kebab-case description of the task (e.g. `obs-guide`, `ocp-storage-fix`). The branch name matches the slug.
 
 ## Creating a worktree
 
@@ -43,19 +43,6 @@ git worktree list
 git worktree remove ~/workspace/worktrees/{slug}
 git branch -d {slug}
 ```
-
-## Handing a worktree to an agent (paude pattern)
-
-`cd` into the worktree before running `paude create` — it infers the workspace from `cwd`. The agent commits to its isolated branch; harvest the diff and open a PR to main when done.
-
-```bash
-git -C ~/workspace worktree add worktrees/{slug} -b {slug}
-cd ~/workspace/worktrees/{slug}
-paude create {slug} --git --yolo --prompt-file ~/workspace/.planning/.../spec.md
-```
-
-> `--git` is a boolean flag, not a path. The workspace is always the current directory.
-> Use absolute paths for `--prompt-file` — the cwd changes per worktree.
 
 ## Rules
 

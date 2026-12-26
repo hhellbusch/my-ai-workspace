@@ -82,8 +82,6 @@ After substantive output (the author's voice, a plan, a design), ask "Does this 
 - `submodules/`: the zanshin kit, Pi extensions and forks. An empty directory needs `git submodule update --init` (`rules/submodule-workflow.md`). After pushing an extension, pull Pi's package cache too, or `/reload` runs the old code (`devops/pi/README.md`).
 - `git-projects/` (gitignored): external clones. Look here before fetching a repo from the web; offer to clone new ones.
 
-**Paude** runs agent sessions in containers. You won't know this tool: use the `paude-*` skills and `rules/paude-workflow.md`.
-
 ## Library
 
 - YouTube URL: use the `youtube-transcript-library` skill; don't fetch the page.

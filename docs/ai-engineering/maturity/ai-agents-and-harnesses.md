@@ -41,7 +41,7 @@ Agents amplify existing maturity. High deployment + low review = accelerated dri
 
 | Layer | Examples |
 |---|---|
-| Runtime boundary | Paude containers, tool permissions |
+| Runtime boundary | Containers, tool permissions |
 | Discipline | [AGENTS.md](../../../AGENTS.md), skills, rules |
 | Session state | BRIEF, whats-next, git truth anchor |
 | Review | Spar, pre-commit, human merge authority |
@@ -68,7 +68,7 @@ Hypothesis: AI improves typing speed before org delivery metrics. **Open questio
 | State vs prompting | [prompting-and-state.md](../prompting-and-state.md) |
 | Artifact economics | [artifact-discipline-and-ai.md](../artifact-discipline-and-ai.md) |
 | Spar / shoshin | [sparring-and-shoshin.md](../sparring-and-shoshin.md) |
-| Paude | [paude-getting-started.md](../paude-getting-started.md) |
+| Agents in containers (spring 2026) | [paude-getting-started.md](../paude-getting-started.md) |
 | Session framework | [session-framework.md](../session-framework.md) |
 | Harnesses (library) | [tejas-kumar-harnesses-in-ai.md](../../../library/tejas-kumar-harnesses-in-ai.md) |
 
