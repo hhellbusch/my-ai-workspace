@@ -7,7 +7,7 @@
 
 ---
 
-| ref_id | url | status | file | notes |
-| --- | --- | --- | --- | --- |
-| ref-01 | https://www.youtube.com/watch?v=1ffBJ4sVUb4 | fetched | sources/ref-01-transcript.md | Git For Ages 4 And Up — Michael Schwern (linux.conf.au 2013) — 2241 segments, 1h 39m |
-| ref-02 | https://www.youtube.com/watch?v=mi1z5H4VL3Q | fetched | sources/ref-02-transcript.md | Automate OpenShift Cluster Deployment with RHACM and AAP — DevConf.US 2024 — 721 segments, 31m |
+| ref_id | url | status | notes |
+| --- | --- | --- | --- |
+| ref-01 | https://www.youtube.com/watch?v=1ffBJ4sVUb4 | fetched | Git For Ages 4 And Up — Michael Schwern (linux.conf.au 2013) — 2241 segments, 1h 39m |
+| ref-02 | https://www.youtube.com/watch?v=mi1z5H4VL3Q | fetched | Automate OpenShift Cluster Deployment with RHACM and AAP — DevConf.US 2024 — 721 segments, 31m |

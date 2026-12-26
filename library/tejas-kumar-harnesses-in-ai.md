@@ -13,7 +13,6 @@ review:
 - **URL:** https://www.youtube.com/watch?v=C_GG5g38vLU
 - **Duration:** 20:18
 - **Published:** 2026
-- **Transcript:** [cached](../research/harness-engineering/sources/harnesses-in-ai-a-deep-dive-tejas-kumar-ibm.md)
 
 ## About the Talk
 

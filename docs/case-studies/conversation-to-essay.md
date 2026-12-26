@@ -46,8 +46,8 @@ The idea became [thread 14](https://github.com/hhellbusch/my-ai-workspace/blob/2
 
 The essay drew from material already cached in the repository:
 
-- **[Shi Heng Yi transcript](../../research/zen-karate-philosophy/sources/they-betrayed-me---master-shi-heng-yi-explains-the-true-cost-of-success-shaolin-.md)** — fetched via the research skill's transcript fetcher in an earlier session. Provided the ego-as-thoughts framework, the antenna/hooking metaphor, and the teaching on identity and letting go.
-- **[Jesse Enkamp on mushin](../../research/zen-karate-philosophy/sources/karatebyjesse-mushin-mindfulness.md)** — fetched via the research skill's source fetcher. Provided Funakoshi's "empty of selfishness" quote and the framing of mushin as readiness, not vacancy.
+- **[Shi Heng Yi interview](https://www.youtube.com/watch?v=lPYnh357tLg)** — fetched via the research skill's transcript fetcher in an earlier session. Provided the ego-as-thoughts framework, the antenna/hooking metaphor, and the teaching on identity and letting go.
+- **[Jesse Enkamp on mushin](https://www.karatebyjesse.com/musings-on-mushin-karates-equivalent-of-mindfulness/)** — fetched via the research skill's source fetcher. Provided Funakoshi's "empty of selfishness" quote and the framing of mushin as readiness, not vacancy.
 - **[The Shift sections 5-7](../ai-engineering/the-shift.md)** — the essay track's own content. Provided the sycophancy problem statement, the ego reinforcement mechanism, and the practical mitigations table.
 
 No new research was needed. The sources were on disk, cached and organized from prior sessions. The file-based research workflow meant the AI could read the full source text, not rely on recall or web search.
@@ -62,7 +62,7 @@ The draft wove together material from both tracks — The Shift's sycophancy ana
 
 This is where the conventions earned their keep. The essay included two sections that didn't exist in the earlier AI-engineering essays:
 
-**Sources and References** — a table linking every claim to the specific cached source that informed it. Not "this essay draws from Zen philosophy" but "[Shi Heng Yi transcript](../../research/zen-karate-philosophy/sources/they-betrayed-me---master-shi-heng-yi-explains-the-true-cost-of-success-shaolin-.md) — Ego as 'a collection of thoughts,' the antenna/hooking metaphor, identity and letting go." A reader — or a future AI session — can follow every link and verify what the source actually says.
+**Sources and References** — a table linking every claim to the specific cached source that informed it. Not "this essay draws from Zen philosophy" but "[Shi Heng Yi interview](https://www.youtube.com/watch?v=lPYnh357tLg) — Ego as 'a collection of thoughts,' the antenna/hooking metaphor, identity and letting go." A reader — or a future AI session — can follow every link and verify what the source actually says.
 
 **Open Review** — a section listing unresolved counterarguments and next steps, linking to the [sparring notes](../../research/zen-karate-philosophy/sparring-notes.md#1-the-core-claim-is-unverified) with a summary of those counterarguments. This didn't exist when the essay was first drafted. It was added after the adversarial review (step 5) and signals that the thesis has been challenged.
 

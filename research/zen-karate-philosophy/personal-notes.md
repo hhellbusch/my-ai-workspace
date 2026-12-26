@@ -38,7 +38,7 @@ The Athens club sits at a historically significant node — direct connections t
 
 Training across lineages is interesting and productive. Agree with Inoue's words: "Your Karate style doesn't matter. As long as you have one head, two legs and two arms, human body mechanics and universal principles of efficient movement are the same across all styles."
 
-See [Athens Shotokan Lineage](sources/athens-shotokan-lineage.md) for full research with timeline and thread connections.
+See [Athens Shotokan Lineage](findings/athens-shotokan-lineage.md) for full research with timeline and thread connections.
 
 ### Okinawan vs. Modern Karate — The Full Lineage
 

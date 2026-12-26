@@ -25,7 +25,7 @@
 
 | Subdir | When |
 |--------|------|
-| `sources/` | Raw fetched pages, PDFs, transcripts (save as `.txt`) |
+| `sources/` | Raw fetched pages, PDFs, transcripts (on your disk only, git ignores it) |
 | `findings/` | Per-source analysis batches before synthesis |
 
 ## Primary external sources (initial survey)

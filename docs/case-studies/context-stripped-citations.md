@@ -109,7 +109,7 @@ The author remembered "some waffling" from the original verification pass and as
 
 | Artifact | What it is |
 |---|---|
-| [ref-61.md](../../research/openshift-ai-llm-deployment/sources/ref-61.md) | The recovered Braincuber source |
+| [Braincuber article](https://www.braincuber.com/blog/self-hosted-llms-vs-api-based-llms-cost-performance-analysis) (`ref-61.md`) | The recovered Braincuber source |
 | [Verification notes](../../research/openshift-ai-llm-deployment/verification-notes-v1.md) | Claim-by-claim analysis, updated with source recovery |
 | [Assessment](../../research/openshift-ai-llm-deployment/assessment.md) | Overall confidence assessment, economics section updated |
 | [AI-Assisted Development Workflows](../ai-engineering/ai-assisted-development-workflows.md) | Essay with inline caveat on the economics claim |

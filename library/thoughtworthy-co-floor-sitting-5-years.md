@@ -19,7 +19,6 @@ review:
 - **Channel:** Thoughtworthy Co (YouTube)
 - **URL:** https://www.youtube.com/watch?v=L_9oU88UH_I
 - **Duration:** 10:10
-- **Transcript:** [cached](../research/ingest-queue/sources/we-tried-sitting-on-the-floor-for-5-years-heres-what-really-happened.md)
 
 ---
 

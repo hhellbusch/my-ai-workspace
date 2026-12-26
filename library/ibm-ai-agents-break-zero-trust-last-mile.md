@@ -18,7 +18,6 @@ review:
 - **Speaker:** IBM Technology
 - **URL:** https://www.youtube.com/watch?v=SbrEk_tXZaE
 - **Duration:** 13:02
-- **Transcript:** [cached](../research/ingest-queue/sources/why-ai-agents-break-zero-trust-at-the-last-mile.md)
 
 ---
 

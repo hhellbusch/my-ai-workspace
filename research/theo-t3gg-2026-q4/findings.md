@@ -1,7 +1,7 @@
 ---
 review:
   status: unreviewed
-  notes: "AI-generated synthesis (Claude Code, Claude Opus 5.5) from auto-caption transcripts, a Gemini 4 Neon map and four Claude Sonnet extractions. Quotes and timestamps grep-checked against sources/; interpretation and zanshin-kit implications are not. Needs read + sources-checked."
+  notes: "AI-generated synthesis (Claude Code, Claude Opus 5.5) from auto-caption transcripts, a Gemini 4 Neon map and four Claude Sonnet extractions. Quotes and timestamps grep-checked against the transcripts; interpretation and zanshin-kit implications are not. Needs read + sources-checked."
 ---
 
 # Theo Browne (t3.gg), Oct–Dec 2026: cross-checked findings
@@ -9,8 +9,8 @@ review:
 > **Audience:** the maintainer of zanshin-kit (portable skills plugin for Claude Code and Codex, also a pi extension).
 > **Purpose:** decide what to adopt, test, or ignore from two months of Theo's practice, and which summary of it to trust.
 
-Sources: 34 auto-caption transcripts in [`sources/`](sources/), listed in [INDEX.md](INDEX.md).
-Citations are `[slug @ mm:ss]`, slug = filename without `.md`; a bare `[mm:ss]` refers to the last file cited.
+Sources: 34 auto-caption transcripts of the videos in [INDEX.md](INDEX.md).
+Citations are `[slug @ mm:ss]`, slug = the name in the index; a bare `[mm:ss]` refers to the last file cited.
 Captions garble names: "Soul" is GPT-6.x Sol, "claw MD" is CLAUDE.md.
 His opinions are dated and he says so: "this is how I feel about the models right now. When these came out, I felt different." [the-last-model-tier-list-of-2026-i-hope @ 7:21]
 He speaks from T3 Code (his product), six or seven Claude subs and lab early access: one heavy user, not a benchmark.

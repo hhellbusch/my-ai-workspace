@@ -6,9 +6,8 @@ description: Daniel Miessler — Single Da thesis research
 
 Research on Daniel Miessler's thesis and its workspace connections.
 
-- [Manifest](manifest.md) — Source list
+- [Manifest](manifest.md) — Source list, with the original of each
 - [Assessment](assessment.md) — Evaluation findings
 - [Findings](findings/) — Batch analyses
-- [Sources](sources/) — Source materials
 
 Browse the research index → [research/README.md](../README.md)

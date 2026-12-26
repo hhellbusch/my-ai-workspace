@@ -19,7 +19,6 @@ review:
 - **Channel:** Build Monumental
 - **URL:** https://www.youtube.com/watch?v=fdbXNWkpPMY
 - **Duration:** 27:10
-- **Transcript:** [cached](../research/ingest-queue/sources/a-love-letter-to-pi-lucas-meijer.md)
 
 ---
 

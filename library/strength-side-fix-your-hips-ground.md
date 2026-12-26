@@ -18,7 +18,6 @@ review:
 - **Speaker:** Strength Side
 - **URL:** https://www.youtube.com/watch?v=2Fmx-iHsKYg
 - **Duration:** 5:31
-- **Transcript:** [cached](../research/ingest-queue/sources/give-me-5-minutes-ill-fix-your-hips-5-simple-steps.md)
 
 ---
 

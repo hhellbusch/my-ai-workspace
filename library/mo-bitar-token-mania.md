@@ -19,7 +19,6 @@ review:
 - **Channel:** Mo Bitar
 - **URL:** https://www.youtube.com/watch?v=waFl4uBfXRA
 - **Duration:** 11:40
-- **Transcript:** [cached](../research/ingest-queue/sources/joe-rogan-accidentally-exposed-ai-in-four-words.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # 2026 resurrection notes — Software Systems Maturity
 
-**Source:** [deck-text-export.txt](../sources/deck-text-export.txt)
+**Source:** [deck-text-export.txt](../deck-text-export.txt)
 
 ---
 

@@ -7,7 +7,6 @@
 - **Event:** AI Engineer World's Fair (London, 2026)
 - **Duration:** 46:15 (keynote + Q&A)
 - **Published:** 2026
-- **Transcript:** [cached](../research/ai-engineering-talks-apr-2026/sources/harness-engineering-how-to-build-software-when-humans-steer-agents-execute-ryan-.md)
 
 ## About the Speaker
 

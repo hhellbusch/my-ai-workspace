@@ -13,7 +13,7 @@ Analysis of key claims from [Enterprise Generative AI: Architecting and Self-Hos
 ### Claim: "Breakeven threshold at approximately 11 billion tokens per month"
 - **Cited as:** refs 61 (braincuber.com)
 - **Verdict: VERIFIED IN SOURCE, BUT CONTEXT REVERSAL IN ARTICLE**
-- **Source recovered:** 2026-04-18 via manual browser copy (site blocks automated fetching). Saved as `sources/ref-61.md`.
+- **Source recovered:** 2026-04-18 via manual browser copy (site blocks automated fetching). Original: <https://www.braincuber.com/blog/self-hosted-llms-vs-api-based-llms-cost-performance-analysis>.
 - **What the source actually says:** The 11B tokens/month (~500M tokens/day) breakeven is stated clearly. But Braincuber's argument is that **API wins for 87% of use cases** and self-hosting only makes sense above this threshold or for regulated industries. The article frames self-hosting as the *exception*, not the rule. At typical volumes (1M tokens/day), self-hosting on Azure is 733× more expensive than API.
 - **How the Jared Burck article used it:** Presented the 11B number as supporting self-hosting economics — the opposite of the source's conclusion. The source is a consulting firm marketing piece arguing *against* self-hosting for most organizations.
 - **Cross-check against ref 1 (arXiv paper, Pan et al.):** The arXiv paper finds breakeven at ≥50M tokens/month for small models, with wide variance by model size. The paper's analysis assumes 8hr/day, 20 days/month — not continuous operation. 11B tokens/month is 220× higher than the arXiv paper's threshold. The two sources are analyzing different scenarios and models.

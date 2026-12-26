@@ -6,7 +6,6 @@ description: DevOps research — transcripts and analysis
 
 DevOps topic research, transcripts, and analysis.
 
-- [Manifest](manifest.md) — Source index
-- [Sources](sources/) — Transcripts
+- [Manifest](manifest.md) — Source list, with the original of each
 
 Browse the research index → [research/README.md](../README.md)

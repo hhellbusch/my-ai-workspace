@@ -178,7 +178,7 @@ ramalama serve ollama://qwen2.5-coder:7b
 
 **Level1Techs video (user link)**
 
-- [Best 120b Model for Offline Use? Nemotron 3 Super Out Now](https://www.youtube.com/watch?v=J5nwl38pev8) — Level1Techs (oEmbed title; **not** exclusively a “Halo buyer’s guide,” but in the same **offline / big-model** orbit). Transcript not fetched this session; add under `research/youtube-sources-apr2026/sources/` if you want it indexed like `T17bpGItqXw`.
+- [Best 120b Model for Offline Use? Nemotron 3 Super Out Now](https://www.youtube.com/watch?v=J5nwl38pev8) — Level1Techs (oEmbed title; **not** exclusively a “Halo buyer’s guide,” but in the same **offline / big-model** orbit).
 
 **“Context management is the bottleneck” — tune this knob first (software)**
 
@@ -316,7 +316,7 @@ ramalama run ollama://qwen3:30b-a3b
 # API: http://127.0.0.1:8080/v1  (not localhost); model id library/qwen3
 ```
 
-**Level1Techs video (same ecosystem):** [AI and You Against the Machine: Guide so you can own Big AI and Run Local](https://www.youtube.com/watch?v=T17bpGItqXw) — Level1Techs. **Transcript:** [`research/youtube-sources-apr2026/sources/youtube-T17bpGItqXw-transcript.md`](../youtube-sources-apr2026/sources/youtube-T17bpGItqXw-transcript.md). **Library entry:** [`library/level1techs-ai-you-against-machine-local.md`](../../library/level1techs-ai-you-against-machine-local.md) (see [`library/log.md`](../../library/log.md) **2026-05-03**). Themes in the table below stay high-level; use the transcript for quotes and chapter-level detail.
+**Level1Techs video (same ecosystem):** [AI and You Against the Machine: Guide so you can own Big AI and Run Local](https://www.youtube.com/watch?v=T17bpGItqXw) — Level1Techs. **Library entry:** [`library/level1techs-ai-you-against-machine-local.md`](../../library/level1techs-ai-you-against-machine-local.md) (see [`library/log.md`](../../library/log.md) **2026-05-03**). Themes in the table below stay high-level; use the video for quotes and chapter-level detail.
 
 **Level1Techs forum — what we can learn** ([post #2 by lambda, Mar 2026](https://forum.level1techs.com/t/looking-for-tips-for-local-llm/246807/2))
 

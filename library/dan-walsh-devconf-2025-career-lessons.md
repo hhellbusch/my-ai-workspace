@@ -63,7 +63,6 @@ This is the most useful thing the talk contributes to this workspace: not that A
 
 ## Sources
 
-- Full transcript (fetched with workspace script): [`youtube-YKDi-ePTmRA-transcript.md`](../research/ai-engineering-public/sources/youtube-YKDi-ePTmRA-transcript.md)
 - Video: https://www.youtube.com/watch?v=YKDi-ePTmRA
 - Red Hat author bio (public): https://www.redhat.com/en/authors/daniel-walsh
 

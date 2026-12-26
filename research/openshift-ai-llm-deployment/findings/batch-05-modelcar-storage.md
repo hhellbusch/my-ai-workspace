@@ -3,7 +3,7 @@
 **Sources analyzed:** ref-28, ref-31, ref-33, ref-34, ref-35  
 **Date:** 2026-04-17
 
-**Scope:** Verification of model storage and ModelCar-related claims in “Enterprise Generative AI: Architecting and Self-Hosting Large Language Models on Red Hat OpenShift” (Jared Burck), mapped to the cited workspace sources under `research/openshift-ai-llm-deployment/sources/`.
+**Scope:** Verification of model storage and ModelCar-related claims in “Enterprise Generative AI: Architecting and Self-Hosting Large Language Models on Red Hat OpenShift” (Jared Burck), mapped to the cited sources in the [manifest](../manifest.md).
 
 ---
 
@@ -49,7 +49,7 @@
 
 **Verdict:** **UNVERIFIABLE** (against this artifact)
 
-**Details:** The mapped technical claims cannot be confirmed or refuted from the text stored in `sources/ref-31.md`. Either the PDF was not extracted into the workspace file, or the fetch captured the wrong HTML layer. To verify (7) and (9), a full text or PDF extract of *Managing and monitoring models* (or the specific guide subsection) would be required.
+**Details:** The mapped technical claims cannot be confirmed or refuted from the text stored in `ref-31.md`. Either the PDF was not extracted into the workspace file, or the fetch captured the wrong HTML layer. To verify (7) and (9), a full text or PDF extract of *Managing and monitoring models* (or the specific guide subsection) would be required.
 
 **Impact:** Citations to ref-31 for storage initializer mechanics and chmod/rootless warnings are **not evidenced** by the available batch source file; the article’s accuracy on those points is **open** until the correct document body is present.
 

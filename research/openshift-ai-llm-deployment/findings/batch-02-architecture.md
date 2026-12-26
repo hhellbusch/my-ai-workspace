@@ -3,7 +3,7 @@
 **Sources analyzed:** ref-08, ref-12, ref-27  
 **Date:** 2026-04-17
 
-**Original article:** `research/openshift-ai-llm-deployment/sources/original-article.md` (Jared Burck, “Enterprise Generative AI…”, 2026-03-18)
+**Original article:** [jaredburck.me](https://jaredburck.me/blog/openshift-ai-llm-enterprise-deployment/) (Jared Burck, “Enterprise Generative AI…”, 2026-03-18)
 
 **Architecture claims under review:**
 
@@ -87,4 +87,4 @@
 
 **Key pattern in this batch:** **Red Hat 2.16 docs (ref-08)** and the **Minkowski blog (ref-12)** mutually reinforce the article’s **KServe + Serverless + Service Mesh + ServingRuntime/InferenceService + OCI model images + accelerator profiles** storyline. **Gaps:** (1) **PagedAttention** is asserted in the original article but **does not appear** in ref-08 or ref-12; (2) **“ModelCar”** as a branded concept is **explicit in ref-12**, **implicit** (“OCI containers for model storage”) in ref-08; (3) ref-08 documents **alternatives** (raw deployment, mesh optional in that path) that the article’s sweeping “composite stack” prose tends to **background**; (4) **ref-27** is the wrong granularity to defend the article’s architecture section.
 
-*AI disclosure: This assessment was drafted with AI assistance; claims were checked against the local source copies in `research/openshift-ai-llm-deployment/sources/`.*
+*AI disclosure: This assessment was drafted with AI assistance; claims were checked against local copies of the sources in the [manifest](../manifest.md).*

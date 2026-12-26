@@ -15,7 +15,7 @@ review:
 
 ## The Need
 
-The project needed YouTube transcripts. The research track had a [Shi Heng Yi interview](../../research/zen-karate-philosophy/sources/they-betrayed-me---master-shi-heng-yi-explains-the-true-cost-of-success-shaolin-.md) — Shi Heng Yi is a Shaolin master whose teachings on ego and discipline are primary sources for the essay series — (1 hour 37 minutes) that was a primary source. The personal reference library needed to enrich video entries with transcript content. Doing this manually — watching, pausing, copying — was impractical.
+The project needed YouTube transcripts. The research track had a [Shi Heng Yi interview](https://www.youtube.com/watch?v=lPYnh357tLg) — Shi Heng Yi is a Shaolin master whose teachings on ego and discipline are primary sources for the essay series — (1 hour 37 minutes) that was a primary source. The personal reference library needed to enrich video entries with transcript content. Doing this manually — watching, pausing, copying — was impractical.
 
 The question was how to automate it.
 
@@ -146,7 +146,7 @@ The AI presented three options with honest trade-offs. The human made the judgme
 | [fetch-transcript.py](../../.agents/skills/research-and-analyze/scripts/fetch-transcript.py) | The script that was built |
 | [/reference command](../../.agents/skills/reference/SKILL.md) | Updated to use the script for video enrichment |
 | [Research skill SKILL.md](../../.agents/skills/research-and-analyze/SKILL.md) | Scripts index updated to include the transcript fetcher |
-| [Shi Heng Yi transcript](../../research/zen-karate-philosophy/sources/they-betrayed-me---master-shi-heng-yi-explains-the-true-cost-of-success-shaolin-.md) | The first transcript fetched — primary source for the essay series |
+| [Shi Heng Yi interview](https://www.youtube.com/watch?v=lPYnh357tLg) | The first transcript fetched — primary source for the essay series |
 
 ---
 

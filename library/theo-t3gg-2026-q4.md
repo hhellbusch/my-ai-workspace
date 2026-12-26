@@ -20,7 +20,6 @@ review:
 - **URL:** https://www.youtube.com/@t3dotgg
 - **Window:** 2026-10-26 to 2026-12-24. 34 videos; Shorts under 3 minutes are excluded.
 - **Video list with links:** [INDEX.md](../research/theo-t3gg-2026-q4/INDEX.md)
-- **Transcripts:** [cached](../research/theo-t3gg-2026-q4/sources/)
 - **Cross-checked findings:** [findings.md](../research/theo-t3gg-2026-q4/findings.md)
 
 ---

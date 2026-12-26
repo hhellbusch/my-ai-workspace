@@ -19,7 +19,6 @@ review:
 - **Channel:** AI Engineer
 - **URL:** https://www.youtube.com/watch?v=RjfbvDXpFls
 - **Duration:** 18:11
-- **Transcript:** [cached](../research/ingest-queue/sources/building-pi-in-a-world-of-slop-mario-zechner.md)
 
 ---
 
