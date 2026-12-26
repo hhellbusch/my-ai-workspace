@@ -1,10 +1,14 @@
+---
+review:
+  status: unreviewed
+  notes: "Written with AI in July 2026. The static sandbox and its scenarios were run; the later steps were not built."
+---
+
 # Bare Metal Dev Sandbox
 
 Local **Tier G1** sandbox for developing ACM bare-metal / BMC (Redfish) automation without
 dedicated hardware per developer. Uses [sushy-static](https://docs.openstack.org/sushy-tools/latest/user/index.html)
 to serve Redfish mockups over **HTTPS** on `localhost`.
-
-Planning: [`.planning/bare-metal-dev-sandbox/`](../../.planning/bare-metal-dev-sandbox/BRIEF.md)
 
 **New here?** Start with **[WORKSHOP.md](WORKSHOP.md)** — hands-on labs and a peer teaching outline.
 
@@ -85,9 +89,9 @@ bare-metal-dev-sandbox/
 5. **No HTTP auth enforcement on sushy-static** — wrong credentials still return 200; use `auth_ok: false` in harness scenarios or test auth against real BMC in `live` mode.
 6. **No network/install-path simulation in static sushy alone** — use harness `state` or hybrid `mock_listener` for TCP checks.
 
-## Roadmap
+## What is built, and what is not
 
-See [`.planning/bare-metal-dev-sandbox/ROADMAP.md`](../../.planning/bare-metal-dev-sandbox/ROADMAP.md).
+Built: static Redfish over HTTPS, and the preflight harness with its scenarios. Not built: a Redfish server that changes state, and a full install inside the sandbox. The idea behind each step is in [the old roadmap](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/bare-metal-dev-sandbox/ROADMAP.md).
 
 ## Related
 

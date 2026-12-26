@@ -156,7 +156,7 @@ This is [The Shift](the-shift.md)'s sycophancy problem (section 6) expressed as 
 
 **Scope changes updated as a set.** When a project's scope shifts — the user's understanding evolves, priorities change, a new direction emerges — update all related documents in the same session: brief, roadmap, style guide, personal notes, threads. AI sessions read documents independently. If the brief says "broad scope" but the style guide still says "narrow terminology," the AI gets conflicting signals. Updating as a set eliminates the inconsistency. (See [How AI Handles Evolving Creative Scope](../case-studies/evolving-creative-scope.md) for the full pattern.)
 
-**Planning evolution logs.** Git history captures *what* changed in a file. It doesn't capture *why* the scope shifted, which documents were updated as a set, or what the user's reasoning was. A [CHANGELOG.md](../../.planning/zen-karate/CHANGELOG.md) in the planning directory — entries like "broadened from X to Y because the user's learning expanded" — gives future sessions the evolution story, not just the current state.
+**Planning evolution logs.** Git history captures *what* changed in a file. It doesn't capture *why* the scope shifted, which documents were updated as a set, or what the user's reasoning was. A [CHANGELOG.md](../../research/zen-karate-philosophy/CHANGELOG.md) beside the project's notes — entries like "broadened from X to Y because the user's learning expanded" — gives future sessions the evolution story, not just the current state.
 
 These patterns aren't theoretical. They were built iteratively through the [meta-development loop](the-meta-development-loop.md) — each one created in response to a specific friction point encountered during real multi-session work.
 

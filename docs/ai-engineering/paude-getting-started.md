@@ -32,7 +32,7 @@ Agents are installed automatically inside the container — no local agent insta
 
 Pi is the day-to-day agent in this workspace. It runs against Vertex AI (Claude Sonnet by default, switchable to Gemini) using the same ADC auth flow as Claude Code.
 
-**Project context in Pi:** After `--git`, your tree is under `/pvc/workspace/`. Pi loads **`.pi/SYSTEM.md`** as project-local system prompt material for that repo. It does **not** automatically ingest large files such as the full `BACKLOG.md` or `submodules/zanshin-pi-extension/kit/WORKING-STYLE.md` unless you or `.pi/SYSTEM.md` direct a read. Keep `.pi/SYSTEM.md` small. For the split between always-on vs on-demand context (and a future portable Pi extension), see `.planning/ai-context-architecture/`.
+**Project context in Pi:** After `--git`, your tree is under `/pvc/workspace/`. Pi loads **`.pi/SYSTEM.md`** as project-local system prompt material for that repo. It does **not** automatically ingest large files such as the full `BACKLOG.md` or `submodules/zanshin-pi-extension/kit/WORKING-STYLE.md` unless you or `.pi/SYSTEM.md` direct a read. Keep `.pi/SYSTEM.md` small. For the split between always-on and on-demand context, see [framework-bootstrap.md](framework-bootstrap.md).
 
 ## Pi prompt injection model (what is injected)
 
@@ -191,7 +191,7 @@ Four failure modes surfaced in hands-on runs — all from spec problems, not too
 
 ```bash
 paude create my-session --git --yolo \
-  --prompt-file .planning/paude-integration/task-specs/my-task-spec.txt
+  --prompt-file research/paude-integration/task-specs/my-task-spec.txt
 ```
 
 The spec file lives wherever is convenient. It does not need to be in the repo or committed. The agent receives the full content verbatim.
@@ -240,7 +240,7 @@ This surfaces where the spec was underspecified — the most useful output for i
 
 Every successful Paude run follows this sequence. Skipping steps produces empty diffs and confused agents.
 
-**Craft** — write the task spec to a file in `.planning/paude-integration/task-specs/`. Apply the prompt checklist. End with an explicit commit instruction. Write the AGENT-NOTES request at the bottom.
+**Craft** — write the task spec to a file in [`research/paude-integration/task-specs/`](../../research/paude-integration/task-specs/). Apply the prompt checklist. End with an explicit commit instruction. Write the AGENT-NOTES request at the bottom.
 
 **Gate** — read the spec file cold. Use `/grill-me` or a peer read. Would someone with no prior context know exactly what to do? If not, fix the spec — not the tool.
 
@@ -248,7 +248,7 @@ Every successful Paude run follows this sequence. Skipping steps produces empty 
 - Airtight spec → headless with `--prompt-file`:
   ```bash
   paude create my-session --git --yolo \
-    --prompt-file .planning/paude-integration/task-specs/my-task-spec.txt
+    --prompt-file research/paude-integration/task-specs/my-task-spec.txt
   ```
 - Exploratory or uncertain → interactive (`paude create --yolo --git`, then `paude connect`)
 
@@ -293,7 +293,7 @@ The analysis feeds the next spec. The pattern compounds — each run produces a 
 ```bash
 # Launch with spec from file
 paude create my-project --git --yolo \
-  --prompt-file .planning/paude-integration/task-specs/my-task-spec.txt
+  --prompt-file research/paude-integration/task-specs/my-task-spec.txt
 
 # Option A — block and watch; auto-harvest when Idle
 paude wait my-project \

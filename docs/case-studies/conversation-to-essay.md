@@ -40,7 +40,7 @@ What followed was a sequence that exercised every piece of the project's infrast
 
 ### 1. Thread crystallization
 
-The idea became [thread 14](../../.planning/zen-karate/threads.md) (an ideation thread in the planning system) in the ideation document — "Ego, AI, and the Zen Antidote." The thread captured the specific connections: Shi Heng Yi on ego as thoughts you identify with, the RLHF (reinforcement learning from human feedback — the training method that makes AI agree with users) mechanism, mushin and shoshin (beginner's mind) as structural (not behavioral) resistance, and the sensei/AI contrast.
+The idea became [thread 14](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/threads.md) (an ideation thread in the planning system) in the ideation document — "Ego, AI, and the Zen Antidote." The thread captured the specific connections: Shi Heng Yi on ego as thoughts you identify with, the RLHF (reinforcement learning from human feedback — the training method that makes AI agree with users) mechanism, mushin and shoshin (beginner's mind) as structural (not behavioral) resistance, and the sensei/AI contrast.
 
 ### 2. Source assembly
 
@@ -54,7 +54,7 @@ No new research was needed. The sources were on disk, cached and organized from 
 
 ### 3. Drafting
 
-The essay was drafted in a single pass, following the [voice and style guide](../../.planning/zen-karate/STYLE.md) (voice and structure conventions for philosophy essays in this repo): personal voice for philosophical sections, practitioner voice for applied sections, standard essay structure (front matter, sections, sources, related reading, AI disclosure).
+The essay was drafted in a single pass, following the [voice and style guide](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/STYLE.md) (voice and structure conventions for philosophy essays in this repo): personal voice for philosophical sections, practitioner voice for applied sections, standard essay structure (front matter, sections, sources, related reading, AI disclosure).
 
 The draft wove together material from both tracks — The Shift's sycophancy analysis with Shi Heng Yi's ego framework, Jesse Enkamp's mushin description with the concrete mitigations from the workflows essay. The philosophical concepts weren't decoration; they were the structural argument. The RLHF mechanism hooks identity formation the same way the Zen traditions describe ego hooking onto thoughts.
 
@@ -66,7 +66,7 @@ This is where the conventions earned their keep. The essay included two sections
 
 **Open Review** — a section listing unresolved counterarguments and next steps, linking to the [sparring notes](../../research/zen-karate-philosophy/sparring-notes.md#1-the-core-claim-is-unverified) with a summary of those counterarguments. This didn't exist when the essay was first drafted. It was added after the adversarial review (step 5) and signals that the thesis has been challenged.
 
-These conventions came from the [style guide](../../.planning/zen-karate/STYLE.md) and the [cross-linking rule](../../AGENTS.md), both built in earlier sessions. The essay didn't invent its own provenance system — it followed one that was already in place.
+These conventions came from the [style guide](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/STYLE.md) and the [cross-linking rule](../../AGENTS.md), both built in earlier sessions. The essay didn't invent its own provenance system — it followed one that was already in place.
 
 ### 5. Adversarial review
 
@@ -76,7 +76,7 @@ The sparring notes were saved with blank response sections for the author. The e
 
 ### 6. Integration
 
-The essay was published at [`docs/philosophy/ego-ai-and-the-zen-antidote.md`](../philosophy/ego-ai-and-the-zen-antidote.md), cross-linked from The Shift's Related Reading section, added to [`docs/README.md`](../README.md), registered in the backlog as Done, and the roadmap (the planned essay sequence in [`.planning/zen-karate/ROADMAP.md`](../../.planning/zen-karate/ROADMAP.md)) updated to note it was written ahead of the planned sequence (it was supposed to come after the dojo/ways-of-working essay, but the material was ready and the connection was clear).
+The essay was published at [`docs/philosophy/ego-ai-and-the-zen-antidote.md`](../philosophy/ego-ai-and-the-zen-antidote.md), cross-linked from The Shift's Related Reading section, added to [`docs/README.md`](../README.md), registered in the backlog as Done, and the roadmap (the planned essay sequence in [`.planning/zen-karate/ROADMAP.md`](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/ROADMAP.md)) updated to note it was written ahead of the planned sequence (it was supposed to come after the dojo/ways-of-working essay, but the material was ready and the connection was clear).
 
 ---
 
@@ -113,12 +113,12 @@ The roadmap was updated rather than followed rigidly. The plan is a tool, not a 
 | Step | What happened | Infrastructure used |
 |---|---|---|
 | Observation | User noticed connection between sycophancy section and Zen research | Cached sources, existing essays |
-| Thread | Idea captured as thread 14 | [`threads.md`](../../.planning/zen-karate/threads.md) in `.planning/zen-karate/` |
-| Draft | Essay written from cached sources and existing essays | [Style guide](../../.planning/zen-karate/STYLE.md), source cache, [cross-linking conventions](../../AGENTS.md) (Cross-Linking section) |
+| Thread | Idea captured as thread 14 | [`threads.md`](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/threads.md) in `.planning/zen-karate/` |
+| Draft | Essay written from cached sources and existing essays | [Style guide](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/STYLE.md), source cache, [cross-linking conventions](../../AGENTS.md) (Cross-Linking section) |
 | Provenance | Sources and References table added | [Cross-linking rule](../../AGENTS.md) (Cross-Linking section), file-based research workflow |
 | Challenge | [`/spar`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/spar/SKILL.md) applied, 7 counterarguments generated | `/spar` command (built same session) |
 | Capture | Sparring notes saved with blank response sections | [Sparring notes](../../research/zen-karate-philosophy/sparring-notes.md#1-the-core-claim-is-unverified) convention |
-| Integration | Essay published, cross-linked, backlog updated | docs/ track structure, [`BACKLOG.md`](../../BACKLOG.md), [roadmap](../../.planning/zen-karate/ROADMAP.md) |
+| Integration | Essay published, cross-linked, backlog updated | docs/ track structure, [`BACKLOG.md`](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/BACKLOG.md), [roadmap](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/ROADMAP.md) |
 
 ---
 
@@ -143,10 +143,10 @@ The seed observation — "one idea or thread i guess is the concept of ego and t
 | Artifact | What it is |
 |---|---|
 | [Ego, AI, and the Zen Antidote](../philosophy/ego-ai-and-the-zen-antidote.md) | The essay produced by this pipeline |
-| [Thread 14](../../.planning/zen-karate/threads.md) | The ideation thread that became the essay |
+| [Thread 14](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/threads.md) | The ideation thread that became the essay |
 | [Sparring notes (#1-7)](../../research/zen-karate-philosophy/sparring-notes.md#1-the-core-claim-is-unverified) | 7 counterarguments with blank response sections |
-| [Shi Heng Yi transcript](../../research/zen-karate-philosophy/sources/they-betrayed-me---master-shi-heng-yi-explains-the-true-cost-of-success-shaolin-.md) | Primary philosophical source |
-| [Voice and style guide](../../.planning/zen-karate/STYLE.md) | Conventions the essay followed |
+| [Shi Heng Yi interview](https://www.youtube.com/watch?v=lPYnh357tLg) | Primary philosophical source |
+| [Voice and style guide](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/STYLE.md) | Conventions the essay followed |
 | [Cross-linking rule](../../AGENTS.md) (Cross-Linking section) | Rule that triggered provenance sections |
 
 ---

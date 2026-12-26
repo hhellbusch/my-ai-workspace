@@ -51,7 +51,7 @@ git branch -d {slug}
 ```bash
 git -C ~/workspace worktree add worktrees/{slug} -b {slug}
 cd ~/workspace/worktrees/{slug}
-paude create {slug} --git --yolo --prompt-file ~/workspace/.planning/.../spec.md
+paude create {slug} --git --yolo --prompt-file ~/workspace/path/to/spec.md
 ```
 
 > `--git` is a boolean flag, not a path. The workspace is always the current directory.

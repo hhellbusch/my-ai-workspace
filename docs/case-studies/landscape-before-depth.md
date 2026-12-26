@@ -118,7 +118,7 @@ The landscape pass required evaluating first. That evaluation caught two things 
 
 ## What This Connects To
 
-The landscape pass is a form of shoshin (beginner's mind — approaching a familiar subject as if seeing it for the first time) applied to project scope — the beginner's mind check that asks "what do we actually have here?" rather than assuming the answer from prior investment. It shares structure with the [thread development documentation in `.planning/zen-karate/workflow-notes.md`](../../.planning/zen-karate/workflow-notes.md) and connects to the meta-development loop's (notice a gap → build a tool → apply immediately → let the output reshape the work) emphasis on noticing gaps before building toward them.
+The landscape pass is a form of shoshin (beginner's mind — approaching a familiar subject as if seeing it for the first time) applied to project scope — the beginner's mind check that asks "what do we actually have here?" rather than assuming the answer from prior investment. It shares structure with the [thread development documentation in `.planning/zen-karate/workflow-notes.md`](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/workflow-notes.md) and connects to the meta-development loop's (notice a gap → build a tool → apply immediately → let the output reshape the work) emphasis on noticing gaps before building toward them.
 
 The 20/80 ratio finding connects to the honest verification question in [The Shift](../ai-engineering/the-shift.md) (the foundational essay in this collection on engineering skills in the AI age): AI makes it easy to produce well-organized, fluently cited material. That fluency is not evidence of practitioner insight. The landscape pass is one way to check the distinction before it gets embedded in finished prose.
 
@@ -128,10 +128,10 @@ The 20/80 ratio finding connects to the honest verification question in [The Shi
 
 | Artifact | What it is |
 |---|---|
-| [workflow-notes.md](../../.planning/zen-karate/workflow-notes.md) | The thread development pass pattern documented while fresh |
-| [thread-development.md](../../.planning/zen-karate/thread-development.md) | The actual landscape document — 16 threads with verdicts |
-| [threads.md](../../.planning/zen-karate/threads.md) | Thread registry showing merge candidates and sequencing decisions |
-| [BACKLOG.md](../../BACKLOG.md) | Verdicts fed directly into backlog: Essay 1 in Up Next, Phase 1 personal content as critical path |
+| [workflow-notes.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/workflow-notes.md) | The thread development pass pattern documented while fresh |
+| [thread-development.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/thread-development.md) | The actual landscape document — 16 threads with verdicts |
+| [threads.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/threads.md) | Thread registry showing merge candidates and sequencing decisions |
+| [BACKLOG.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/BACKLOG.md) | Verdicts fed directly into backlog: Essay 1 in Up Next, Phase 1 personal content as critical path |
 
 ---
 

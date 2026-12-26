@@ -43,5 +43,3 @@ Shipped drafts: all axes in [maturity/README.md](../../../docs/ai-engineering/ma
 - Deck PDF for diagram-only slides (CMM, sandbox "too late", quality continuum)
 - Worked SLO YAML examples (primer shipped: [slo-and-runbooks.md](../../../devops/slo-and-runbooks.md))
 - D2/D3 metadata automation — only if corpus tags will be maintained
-
-Handoff: [.planning/software-systems-maturity/whats-next.md](../../../.planning/software-systems-maturity/whats-next.md)

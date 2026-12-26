@@ -187,7 +187,7 @@ paude create --dry-run
 - **Host skills:** `paude-launch`, `paude-spec`, `paude-harvest`, `paude-triage` — session lifecycle, in [the repo as it was in 2026](https://github.com/hhellbusch/my-ai-workspace/tree/17977a930c4d54e64bf86a44f02e3e7e5a1d13c4/.agents/skills)
 - [`devops/paude/harvest-prep-prompt.md`](harvest-prep-prompt.md) — paste into container agent when task is done
 - [`docs/ai-engineering/paude-getting-started.md`](../../docs/ai-engineering/paude-getting-started.md) — narrative guide
-- [`.planning/paude-skills/SKILLS-SPEC.md`](../../.planning/paude-skills/SKILLS-SPEC.md) — skill requirements
+- [`research/paude-skills/SKILLS-SPEC.md`](../../research/paude-skills/SKILLS-SPEC.md) — skill requirements
 - [`devops/paude-proxy/README.md`](../paude-proxy/README.md) — proxy architecture, CA certs, PAT scopes
 - [`devops/pi/README.md`](../pi/README.md) — Pi agent configuration, extensions, skills discovery
 - [`docs/CONFIGURATION.md`](https://github.com/hhellbusch/paude/blob/develop/docs/CONFIGURATION.md) — full config reference

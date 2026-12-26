@@ -143,7 +143,7 @@ These gaps are named, not concealed. The evidence base will build over time. The
 | [The Full Cup — Practitioner's Guide](the-full-cup-practitioners-guide.md) | The intervention playbook, including "build yourself out of the job" |
 | [Ego, AI, and the Zen Antidote](ego-ai-and-the-zen-antidote.md) | AI reinforces the posture you bring — the no-shoshin column |
 | [The Shift — Engineering Skills in the Age of AI](../ai-engineering/the-shift.md) | The new skills (decomposition, verification, communication) reframed as survival, not career advice |
-| [Thread 20: The Dojo After the Automation](../../.planning/zen-karate/threads.md) | Thesis development, voice inputs #5-16, spar #9 response |
+| [Thread 20: The Dojo After the Automation](../../research/zen-karate-philosophy/threads.md) | Thesis development, voice inputs #5-16, spar #9 response |
 | *Accelerate* (Forsgren, Humble, Kim, 2018) | Evidence gap — culture investment → business outcomes (cataloged, not yet deeply engaged) |
 
 ## Related Reading

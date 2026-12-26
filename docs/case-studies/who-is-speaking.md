@@ -44,7 +44,7 @@ The fix was a new validation type — `voice-approved` — with elevated priorit
 
 ### At generation time
 
-The [review tracking principles](../../AGENTS.md) (Review Coverage section) and the [project style guide](../../.planning/zen-karate/STYLE.md) now instruct the AI to:
+The [review tracking principles](../../AGENTS.md) (Review Coverage section) and the [project style guide](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/STYLE.md) now instruct the AI to:
 
 - Avoid fabricating biographical details about the author
 - Use general framing ("a practitioner might notice...") when personal voice is needed but the author hasn't provided the specific detail
@@ -109,7 +109,7 @@ The concern was the author's — triggered by a single sentence that claimed a p
 | [/audit](../../.agents/skills/audit/SKILL.md) | Content audit with Layer 5b biographical scan |
 | [/validate](../../.agents/skills/validate/SKILL.md) | Validation command with `voice-approved` type and prompting |
 | [AI-DISCLOSURE.md](../../AI-DISCLOSURE.md) | Disclosure policy documenting `voice-approved` significance |
-| [STYLE.md](../../.planning/zen-karate/STYLE.md) | Style guide with biographical caution in personal voice section |
+| [STYLE.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/STYLE.md) | Style guide with biographical caution in personal voice section |
 | [The Shift — section 6](../ai-engineering/the-shift.md) | The confidence uniformity problem this case study extends |
 
 ---

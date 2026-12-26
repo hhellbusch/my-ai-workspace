@@ -8,7 +8,7 @@ review:
 
 Essays connecting martial arts, Zen, and contemplative practice to engineering culture, teamwork, and ways of working.
 
-The primary lens is karate (Hayashi-ha Shito-ryu, Okinawan tradition), but the series draws from martial arts broadly. Planning and research for this track live in [.planning/zen-karate/](../../.planning/zen-karate/) and [research/zen-karate-philosophy/](../../research/zen-karate-philosophy/).
+The primary lens is karate (Hayashi-ha Shito-ryu, Okinawan tradition), but the series draws from martial arts broadly. The research, the threads and the style guide for this track live in [research/zen-karate-philosophy/](../../research/zen-karate-philosophy/).
 
 ## Essays
 
@@ -24,7 +24,7 @@ The primary lens is karate (Hayashi-ha Shito-ryu, Okinawan tradition), but the s
 
 - **[Zanshin — What Remains When the Session Ends](zanshin.md)** — The AI collaboration framework is named Zanshin for a reason. This essay explains what the term means in the dojo (remaining mind after the technique), why that concept names the hardest problem in AI-assisted work (what survives the session boundary), and what the framework is actually doing when it encodes that awareness into structure.
 
-*More essays planned — see [roadmap](../../.planning/zen-karate/ROADMAP.md) and [threads](../../.planning/zen-karate/threads.md) for what's coming.*
+*More essays are being explored: the [threads](../../research/zen-karate-philosophy/threads.md) show what is in progress.*
 
 ## Cross-Track Links
 

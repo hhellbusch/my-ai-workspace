@@ -23,7 +23,7 @@ review:
 5. **Security — two tracks** — score **application security** and **secrets & IAM** separately (same deep dive, two numbers).
 6. **Product discovery** — mark **N/A** for pure platform/infra teams if appropriate.
 
-Copy the table below into `.planning/<project>/` or a team wiki. Disagreement about level is often the valuable output.
+Copy the table below into your project's notes or a team wiki. Disagreement about level is often the valuable output.
 
 ---
 

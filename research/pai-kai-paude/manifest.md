@@ -55,8 +55,8 @@ This research session builds on that foundation with a **different angle**: what
 | library-pai | `../../library/daniel-miessler-pai.md` | on-disk | PAI seven-component breakdown |
 | dojo-essay | `../../docs/philosophy/the-dojo-after-the-automation.md` | on-disk | Primary essay connection |
 | meta-dev | `../../docs/ai-engineering/the-meta-development-loop.md` | on-disk | Pi upgrade skill correspondence |
-| paude-brief | `../../.planning/paude-integration/BRIEF.md` | on-disk | Current Paude evaluation brief |
-| paude-roadmap | `../../.planning/paude-integration/ROADMAP.md` | on-disk | Current Paude evaluation roadmap |
+| paude-brief | `../paude-integration/BRIEF.md` | on-disk | Current Paude evaluation brief |
+| paude-roadmap | `../paude-integration/ROADMAP.md` | on-disk | Current Paude evaluation roadmap |
 
 ---
 

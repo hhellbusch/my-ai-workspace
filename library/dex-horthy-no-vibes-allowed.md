@@ -43,7 +43,7 @@ Dex Horthy is co-founder at HumanLayer, building an agentic IDE to help teams re
 
 ### RPI maps to this workspace's planning habit
 
-The research → plan → implement structure described here is structurally identical to what this workspace does with `.planning/` briefs, session checkpoints, and the create-plans skill. The insight that bad research poisons the plan and bad plans poison the implementation maps directly to why the workspace invests in briefs before execution.
+The research → plan → implement structure described here is structurally identical to what this workspace does with written briefs, session checkpoints, and the create-plans skill. The insight that bad research poisons the plan and bad plans poison the implementation maps directly to why the workspace invests in briefs before execution.
 
 ### "Dumb zone" explains context management in long sessions
 

@@ -6,7 +6,9 @@
 
 **Output:** TBD — experiment results and (if warranted) `devops/ocp/guides/` operational guide.
 
-**Project brief:** [`.planning/ocp-vmware-vs-baremetal-perf/BRIEF.md`](../../.planning/ocp-vmware-vs-baremetal-perf/BRIEF.md)
+**Question:** Does OpenShift on bare metal outperform OpenShift on VMware for representative workloads, and under what conditions? First hypothesis: a new bare-metal cluster is at least 20% faster than older hardware with VMware.
+
+**Not in scope:** VKS/Tanzu against OpenShift, migration performance, cost and licensing.
 
 ## Working documents
 

@@ -71,7 +71,7 @@ The project started as **"Zen and Karate"** — a series of essays connecting Ze
 | Gap | Status | Why it matters |
 |---|---|---|
 | No distinction between coverage expansion and frame dissolution | **Addressed** — the frame-check in the [`shoshin` skill](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/shoshin/SKILL.md) names the triggers and the diagnostic question | Without the distinction named, AI treats all scope changes as coverage changes and misses the frame question entirely |
-| No "project evolution" log | **Already existed** — [`.planning/zen-karate/CHANGELOG.md`](../../.planning/zen-karate/CHANGELOG.md) captures *why* scope shifted, not just what changed | Git history has the diffs; the reasoning doesn't survive without an explicit log |
+| No "project evolution" log | **Already existed** — [`.planning/zen-karate/CHANGELOG.md`](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/CHANGELOG.md) captures *why* scope shifted, not just what changed | Git history has the diffs; the reasoning doesn't survive without an explicit log |
 | No cross-session tonal drift detection | **Still missing** — `/audit` checks links, registries, and biographical content but not whether prose framing has drifted from the author's current understanding | Structural changes cascade; tonal shifts don't — they only surface when the AI writes prose and the author reads it feeling slightly off |
 
 ---
@@ -98,10 +98,10 @@ Every scope change in this case study originated from the author: the broadening
 
 | Artifact | What it is |
 |---|---|
-| [BRIEF.md](../../.planning/zen-karate/BRIEF.md) | Project brief — broadened from "Zen and Karate" to "Martial Arts, Zen, and the Way of Working" |
-| [STYLE.md](../../.planning/zen-karate/STYLE.md) | Voice and style guide — "Terminology from Source Traditions" (was "Japanese Terminology") |
+| [BRIEF.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/BRIEF.md) | Project brief — broadened from "Zen and Karate" to "Martial Arts, Zen, and the Way of Working" |
+| [STYLE.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/STYLE.md) | Voice and style guide — "Terminology from Source Traditions" (was "Japanese Terminology") |
 | [personal-notes.md](../../research/zen-karate-philosophy/personal-notes.md) | Personal knowledge base — training history, tradition distinctions |
-| [threads.md](../../.planning/zen-karate/threads.md) | Ideation threads — scope note added, 14 threads spanning the broadened scope |
+| [threads.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/threads.md) | Ideation threads — scope note added, 14 threads spanning the broadened scope |
 | [cross-linking rule](../../AGENTS.md) (Cross-Linking section) | Convention that caught the cascade of scope changes |
 
 ## What Happened Next

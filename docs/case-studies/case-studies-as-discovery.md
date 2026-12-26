@@ -46,13 +46,13 @@ That question led to a plan with five integration points:
 - **[`/start`](../../.agents/skills/start/SKILL.md) (session orientation command) step 2.5** — Fresh-eyes check comparing brief goals against current backlog work.
 - **[`/whats-next`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/whats-next/SKILL.md) (session handoff command) assumptions section** — Capture framing decisions the next session should question.
 - **[`/review`](../../.agents/skills/review/SKILL.md) (pre-commit quality gate) step 8.5** — Brief-alignment drift check for docs/planning commits.
-- **[CHANGELOG.md](../../.planning/zen-karate/CHANGELOG.md) (evolution log for planning projects) convention** — Evolution log for `.planning/` projects capturing *why* scope changed.
+- **[CHANGELOG.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/CHANGELOG.md) (evolution log for planning projects) convention** — Evolution log for `.planning/` projects capturing *why* scope changed.
 
 All five were implemented in one pass. The zen-karate project got a backfilled changelog with five retroactive entries.
 
 ### 5. The circle closed
 
-The case study documented the absence of an evolution log. The shoshin integration created the [evolution log](../../.planning/zen-karate/CHANGELOG.md). The case study documented the absence of tonal drift detection. The shoshin integration added brief-alignment checking to [`/review`](../../.agents/skills/review/SKILL.md). The case study documented the absence of nuance propagation. The [shoshin principles](../../AGENTS.md) (Session Awareness / Shoshin sections) address this by triggering set-based document updates when scope language appears.
+The case study documented the absence of an evolution log. The shoshin integration created the [evolution log](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/CHANGELOG.md). The case study documented the absence of tonal drift detection. The shoshin integration added brief-alignment checking to [`/review`](../../.agents/skills/review/SKILL.md). The case study documented the absence of nuance propagation. The [shoshin principles](../../AGENTS.md) (Session Awareness / Shoshin sections) address this by triggering set-based document updates when scope language appears.
 
 The case study *produced* the system improvements it was documenting the need for.
 
@@ -103,7 +103,7 @@ The leap from observation to design principle was the user's. The case study not
 |---|---|
 | [Evolving Creative Scope](evolving-creative-scope.md) | The case study that surfaced the gaps |
 | [shoshin principles](../../AGENTS.md) (Session Awareness / Shoshin sections) | The always-applied rule that resulted |
-| [CHANGELOG.md](../../.planning/zen-karate/CHANGELOG.md) | The evolution log that the case study identified as missing |
+| [CHANGELOG.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/CHANGELOG.md) | The evolution log that the case study identified as missing |
 | [/start — step 2.5](../../.agents/skills/start/SKILL.md) | Fresh-eyes check comparing briefs against current work |
 | [/whats-next — assumptions section](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/whats-next/SKILL.md) | Captures framing decisions for the next session to question |
 | [/review — step 8.5](../../.agents/skills/review/SKILL.md) | Brief-alignment drift check for docs/planning commits |

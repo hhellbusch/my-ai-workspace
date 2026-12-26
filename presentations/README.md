@@ -8,7 +8,7 @@ Slide decks for sharing workspace concepts with peers. Source format is [Marp](h
 |---|---|---|
 | [field-notes-for-peers.md](field-notes-for-peers.md) | Learners & peers | Master learning path: five acts (agents → memory → PKM → discipline → Field Notes) + appendix |
 
-Capture notes and iteration checklist: [`.planning/field-notes-peer-deck/NOTES.md`](../.planning/field-notes-peer-deck/NOTES.md)
+Capture notes and iteration checklist: [field-notes-for-peers-notes.md](field-notes-for-peers-notes.md)
 
 ## Slide discipline
 

@@ -33,4 +33,4 @@ Both speakers appear independently in the zen-karate essay research (`research/z
 
 ## Feeds Into
 
-`.planning/zen-karate/` — specifically threads 2 (ego arc), 4 (mastery stages), 5 (student-teacher), 14 (invisible masters).
+[The essay threads](../zen-karate-philosophy/threads.md) — specifically threads 2 (ego arc), 4 (mastery stages), 5 (student-teacher), 14 (invisible masters).

@@ -1,7 +1,7 @@
 # Style Guide
 
 > Workspace-level defaults for all content in this repo. Project-specific supplements
-> live in `.planning/{project}/STYLE.md` and extend or override these defaults for that track.
+> live in `research/{project}/STYLE.md` and extend or override these defaults for that track.
 > Check this file first; check the project supplement when working on a specific project.
 
 ---
@@ -74,7 +74,7 @@ Each track in `docs/` has a distinct purpose that determines framing:
 - **`philosophy/`** — Applied philosophy from practice to engineering culture. Practitioner-grounded, not academic. Insight must land with someone in a production meeting.
 - **`case-studies/`** — Named patterns documented from real sessions. What happened, what it demonstrates, what it connects to. Specific over abstract.
 
-**Cross-track priority:** AI engineering and case studies lead. Philosophy supports — it responds to what AI engineering diagnoses. When prioritizing across tracks, this order applies. For prioritization *within* the zen-karate essay series specifically, see `.planning/zen-karate/STYLE.md` (*Guiding Stars*).
+**Cross-track priority:** AI engineering and case studies lead. Philosophy supports — it responds to what AI engineering diagnoses. When prioritizing across tracks, this order applies. For prioritization *within* the zen-karate essay series specifically, see [its own style guide](research/zen-karate-philosophy/STYLE.md) (*Guiding Stars*).
 
 ---
 
@@ -99,7 +99,7 @@ When mentioning a specific file, command, rule, or skill by name in prose, link 
 
 ## Project-specific supplements
 
-When a project needs style conventions beyond these defaults, add a `STYLE.md` to its `.planning/` directory. It extends or overrides the workspace defaults for that project only.
+When a project needs style conventions beyond these defaults, add a `STYLE.md` to its `research/` directory. It extends or overrides the workspace defaults for that project only.
 
 Current supplements:
-- **`.planning/zen-karate/STYLE.md`** — voice, terminology, and essay-format specifics for the martial arts / philosophy series
+- **[`research/zen-karate-philosophy/STYLE.md`](research/zen-karate-philosophy/STYLE.md)** — voice, terminology, and essay-format specifics for the martial arts / philosophy series

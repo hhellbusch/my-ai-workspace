@@ -22,7 +22,7 @@ Station-specific names and BLE addresses are **not** in this repo. Keep them in 
 
 ## Desktop client
 
-Client code: public repo [hhellbusch/mesh-desk](https://github.com/hhellbusch/mesh-desk), local checkout under `git-projects/mesh-desk` (gitignored). Product framing: [`.planning/meshtastic/SPEC.md`](../../.planning/meshtastic/SPEC.md).
+Client code: public repo [hhellbusch/mesh-desk](https://github.com/hhellbusch/mesh-desk), local checkout under `git-projects/mesh-desk` (gitignored). What it set out to do: [the first specification](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/meshtastic/SPEC.md).
 
 The public `mesh-desk` source should not embed station names, addresses, or home coordinates. Remembered radios belong in local app config after connect.
 
