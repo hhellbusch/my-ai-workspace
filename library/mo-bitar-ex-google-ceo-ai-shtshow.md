@@ -68,7 +68,7 @@ University of Arizona commencement: students booed every time Schmidt said "AI."
 ## Connections to this workspace
 
 - Companion to [Mo Bitar — Token Mania](mo-bitar-token-mania.md) — economic reality behind the token obsession pattern
-- The "two pricing charts" finding is directly relevant to the economics essay idea in BACKLOG.md ("The economics of AI — tokens, context windows, and what it actually costs")
+- The "two pricing charts" finding is directly relevant to an essay idea ("The economics of AI — tokens, context windows, and what it actually costs")
 - Connects to the electricity measurement track: the local LLM research is partly about escaping the frontier model cost curve
 - "AI psychosis" (optimize for fixing faster, not creating fewer bugs) connects to harness engineering: a good harness produces fewer bugs in the first place, not just faster repairs
 

@@ -128,10 +128,10 @@ The 20/80 ratio finding connects to the honest verification question in [The Shi
 
 | Artifact | What it is |
 |---|---|
-| [workflow-notes.md](../../.planning/zen-karate/workflow-notes.md) | The thread development pass pattern documented while fresh |
-| [thread-development.md](../../.planning/zen-karate/thread-development.md) | The actual landscape document — 16 threads with verdicts |
-| [threads.md](../../.planning/zen-karate/threads.md) | Thread registry showing merge candidates and sequencing decisions |
-| [BACKLOG.md](../../BACKLOG.md) | Verdicts fed directly into backlog: Essay 1 in Up Next, Phase 1 personal content as critical path |
+| [workflow-notes.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/workflow-notes.md) | The thread development pass pattern documented while fresh |
+| [thread-development.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/thread-development.md) | The actual landscape document — 16 threads with verdicts |
+| [threads.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/threads.md) | Thread registry showing merge candidates and sequencing decisions |
+| [BACKLOG.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/BACKLOG.md) | Verdicts fed directly into backlog: Essay 1 in Up Next, Phase 1 personal content as critical path |
 
 ---
 

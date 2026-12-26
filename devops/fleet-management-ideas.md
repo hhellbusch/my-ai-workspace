@@ -11,7 +11,7 @@ review:
 > **Scope:** Documentation and framework follow-ups from fleet control spectrum / RHACM-as-code work
 
 Items here are **candidates for later**.
-Nothing in this file is in-flight unless it also appears in [BACKLOG.md](../BACKLOG.md) or an active epic.
+Nothing in this file is in-flight unless an active epic says so.
 
 ---
 

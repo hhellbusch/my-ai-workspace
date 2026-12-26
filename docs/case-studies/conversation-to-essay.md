@@ -118,7 +118,7 @@ The roadmap was updated rather than followed rigidly. The plan is a tool, not a 
 | Provenance | Sources and References table added | [Cross-linking rule](../../AGENTS.md) (Cross-Linking section), file-based research workflow |
 | Challenge | [`/spar`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/spar/SKILL.md) applied, 7 counterarguments generated | `/spar` command (built same session) |
 | Capture | Sparring notes saved with blank response sections | [Sparring notes](../../research/zen-karate-philosophy/sparring-notes.md#1-the-core-claim-is-unverified) convention |
-| Integration | Essay published, cross-linked, backlog updated | docs/ track structure, [`BACKLOG.md`](../../BACKLOG.md), [roadmap](../../.planning/zen-karate/ROADMAP.md) |
+| Integration | Essay published, cross-linked, backlog updated | docs/ track structure, [`BACKLOG.md`](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/BACKLOG.md), [roadmap](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/.planning/zen-karate/ROADMAP.md) |
 
 ---
 

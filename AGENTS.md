@@ -20,11 +20,9 @@
 
 Before asking what to work on, check:
 
-- `BACKLOG.md` (the `> State:` line) or `/start`.
-- `.planning/<project>/BRIEF.md`: the authoritative scope.
-- `.planning/<project>/whats-next.md`: the last handoff. Check it against the brief and later commits; if they conflict, say so. No handoff: use the git log. Several projects and none named: ask.
+- The git log and the open pull requests. Tasks, briefs and handoffs live in a private notebook. Don't add a `.planning/` file or a `BACKLOG.md` here, even when a skill's text says so: the skills are written for any project.
 - `STYLE.md` before writing in `docs/` or `devops/`.
-- Order of authority: `ABOUT.md`, the brief, `BACKLOG.md`, the handoff, `STYLE.md` for writing, then the git log.
+- Order of authority: `ABOUT.md`, the task you were given, `STYLE.md` for writing, then the git log.
 
 While working:
 
@@ -70,7 +68,7 @@ After substantive output (the author's voice, a plan, a design), ask "Does this 
 - New `docs/` page: also `docs/README.md`, and Related Reading in related essays (`/cross-link`).
 - Moved, renamed or deleted path: update the links to it, and search for unlinked mentions (backticks, `.gitignore`, scripts).
 - Substantive `devops/` addition: name its primary maturity axis in the commit or PR, and update the artifact map ([maturity lens](devops/ORGANIZATION.md#maturity-lens)).
-- Non-trivial work that supports or challenges an essay: add a `Case study:` idea to `BACKLOG.md`, commit it as `backlog:`, and mention it.
+- Non-trivial work that supports or challenges an essay: mention it as a case study idea in the pull request.
 
 ## Workspace Structure
 

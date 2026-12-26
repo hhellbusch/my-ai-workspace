@@ -23,8 +23,6 @@ Use short kebab-case slugs.
 
 ## What may go direct to `main`
 
-- Routine backlog bookkeeping (`backlog:` commits)
-- Lightweight checkpoint/handoff updates
 - Tiny typo/link corrections in otherwise complete work
 
 If uncertain, branch.

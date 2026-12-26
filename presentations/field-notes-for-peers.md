@@ -836,7 +836,6 @@ Index: `docs/README.md`
 
 - **`AGENTS.md`** — workspace contract (always loaded)
 - **`.agents/skills/`** · **`.cursor/rules/`** — skills + rules
-- **`BACKLOG.md`** · **`.planning/`** — projects in flight
 
 ---
 
@@ -891,7 +890,7 @@ library/, docs/, rules         cron, heartbeat, channels
          └──── workspace mounted ───────┘
 ```
 
-**Promotion rule:** commit to `library/` or `BACKLOG` — not only vector memory.
+**Promotion rule:** commit to `library/` or a task list — not only vector memory.
 
 *Library:* `alex-krentsel-personal-agent-gateway-deep-dive.md` *(exploratory)*
 

@@ -81,7 +81,7 @@ Three things to validate at the backend boundary:
 ## Connections to this workspace
 
 - The "last mile" framing maps to the broader harness problem: the LLM/agent side can be well-designed while the integration layer remains a security gap
-- ABAC/PBAC + vault pattern is directly relevant to enterprise deployments of agentic systems (see OpenShift + OpenShift AI reference architecture in BACKLOG.md)
+- ABAC/PBAC + vault pattern is directly relevant to enterprise deployments of agentic systems
 - The identity-loss problem is a concrete instance of **interface bleed** going in the other direction — not just contamination into the agent's context, but loss of human-origin context flowing out to downstream systems
 - Relates to: [Tejas Kumar — Harnesses in AI](tejas-kumar-harnesses-in-ai.md) (harness design); [Ido Salomon — AgentCraft](ido-salomon-agentcraft-orchestration.md) (orchestration and agent chains)
 
