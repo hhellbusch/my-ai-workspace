@@ -52,7 +52,7 @@ Opening premise: the login button that needs a Kafka stream, secondary cluster h
 
 ## Connections to this workspace
 
-- The "architect's ego" pattern is the infrastructure trap under a different name — see BACKLOG.md "The infrastructure trap" essay seed: building the dojo instead of training
+- The "architect's ego" pattern is the infrastructure trap under a different name (an essay idea of its own): building the dojo instead of training
 - "Minimum infrastructure for maximum value" parallels the harness discipline: add what's needed, not what's theoretically optimal
 - Relevant when evaluating the agentic platform architecture (OpenShift + OpenShift AI + Paude) — resist adding complexity before the simpler thing is validated
 

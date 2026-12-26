@@ -67,7 +67,7 @@ For fleet/GitOps work, also read [fleet-management ideas](../../../devops/fleet-
 | **Partial** | Security, monitoring, architecture, builds, source control | `devops/vault/`, `devops/ocp/troubleshooting/`, fleet notes |
 | **Thin** | Code quality, data, product discovery | Deep dives + external canon |
 
-These paths **illustrate** rubric language for this workspace — they do **not** certify Field Notes or your team. When this assessment drives backlog work, tag items in `BACKLOG.md` with axis and gap (e.g. `deployment 3→4`).
+These paths **illustrate** rubric language for this workspace — they do **not** certify Field Notes or your team. When this assessment drives backlog work, tag the items in your backlog with axis and gap (e.g. `deployment 3→4`).
 
 ---
 

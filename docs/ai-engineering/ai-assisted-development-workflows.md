@@ -148,7 +148,7 @@ This is [The Shift](the-shift.md)'s sycophancy problem (section 6) expressed as 
 
 **Patterns that help:**
 
-**Persistent tracking with periodic fresh evaluation.** A [`BACKLOG.md`](../../BACKLOG.md) managed through a structured command ([`/backlog`](../../.agents/skills/backlog/SKILL.md)) keeps work visible across sessions. But periodic re-prioritization should use [zero-base evaluation](../case-studies/debugging-ai-judgment.md) — strip existing section labels and score items on merits before comparing against the current ordering. Without this, each re-prioritization reinforces the last one.
+**Persistent tracking with periodic fresh evaluation.** A `BACKLOG.md` ([this repo's, until December 2026](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/BACKLOG.md)) managed through a structured command ([`/backlog`](../../.agents/skills/backlog/SKILL.md)) keeps work visible across sessions. But periodic re-prioritization should use [zero-base evaluation](../case-studies/debugging-ai-judgment.md) — strip existing section labels and score items on merits before comparing against the current ordering. Without this, each re-prioritization reinforces the last one.
 
 **Session orientation that checks for drift.** A [`/start`](../../.agents/skills/start/SKILL.md) command that reads the backlog, checks recent git activity, and suggests focus options gives a new session structure. Adding a [fresh-eyes check](../../AGENTS.md) (Shoshin section) — comparing project brief goals against current backlog items — catches scope drift that accumulates across sessions without anyone noticing.
 

@@ -102,7 +102,7 @@ Practical, runnable examples and troubleshooting guides for infrastructure and p
 
 **Use as a template** — the workspace structure (`.agents/skills/`, `rules/`, `AGENTS.md`) is designed to be portable. See the [AI Engineering](#ai-engineering---portable-session-context) section for how to adopt it. Clone alongside a project and reference these files in your AI tool's context to load the workflow patterns.
 
-Structure and discipline in [AGENTS.md](AGENTS.md). The [backlog](BACKLOG.md) shows what's actively in progress.
+Structure and discipline in [AGENTS.md](AGENTS.md). What is being worked on is kept in a private notebook, not here.
 
 ---
 

@@ -103,7 +103,7 @@ The counterargument: every essay written after this session benefits from the in
 
 | Tool | Purpose | How it fits |
 |---|---|---|
-| [BACKLOG.md](../../BACKLOG.md) | Track work across sessions | Persistent state that `/start` reads and `/backlog` manages |
+| [BACKLOG.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/BACKLOG.md) | Track work across sessions | Persistent state that `/start` reads and `/backlog` manages |
 | [/backlog](../../.agents/skills/backlog/SKILL.md) | Manage the backlog | add, pick, done, review, prioritize |
 | [library/](../../library/) | Personal reference library | Enriched entries with AI-researched context |
 | [/reference](../../.agents/skills/reference/SKILL.md) | Manage library entries | add, search, enrich, link |

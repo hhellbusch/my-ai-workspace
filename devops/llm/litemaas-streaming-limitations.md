@@ -6,8 +6,7 @@ review:
 
 # LiteMaaS / LiteLLM — Streaming Limitations with Thinking Models
 
-**Status:** Active limitation as of 2026-05-13.
-Tracked in [BACKLOG.md](../../BACKLOG.md) — search "RHOAI LiteLLM: enable `reasoning_content`".
+**Status:** Active limitation as of 2026-05-13. Not checked since.
 
 ---
 
@@ -24,7 +23,7 @@ The fix is a LiteLLM upgrade on the RHOAI/LiteMaaS side.
 
 **Workaround — paude-proxy relay:** Modify `paude-proxy` to intercept streaming requests when `enable_thinking` is set, issue the request non-streaming internally, then re-emit synthetic SSE chunks: first `delta.reasoning_content` chunks, then regular `delta.content`, then `[DONE]`.
 Pi's stream parser handles this without changes.
-See BACKLOG.md "paude-proxy thinking relay" for implementation detail.
+The price: the first token arrives only after the whole answer is ready, so it belongs behind a switch. It was not built; a newer LiteLLM makes it unnecessary.
 
 ---
 
@@ -50,8 +49,6 @@ A model that reasons silently and produces bad output gives you less to work wit
 
 ## References
 
-- BACKLOG.md: "RHOAI LiteLLM: enable `reasoning_content` in streaming for Qwen3" — technical detail, action item
-- BACKLOG.md: "paude-proxy thinking relay — surface Qwen3 reasoning in Pi UI" — workaround design
 - [pi-openai-compat `index.ts`](https://github.com/hhellbusch/pi-openai-compat/blob/main/index.ts) — `thinkingFormat: "qwen-chat-template"` (already correct)
 - `git-projects/pi-mono/packages/ai/src/providers/openai-completions.ts` lines 258–299 — stream parser that handles `reasoning_content`
 

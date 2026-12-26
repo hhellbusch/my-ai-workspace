@@ -14,7 +14,7 @@ review:
 
 ## The Setup
 
-The project uses a persistent backlog ([`BACKLOG.md`](../../BACKLOG.md)) with a rolling cap: at most 15 completed items stay in the Done section, with older items archived (rolling archive of older Done items). This convention is documented in [`/backlog`](../../.agents/skills/backlog/SKILL.md) (project tracking command managing a persistent markdown-based task list) and referenced by several always-applied rules.
+The project used a persistent backlog ([`BACKLOG.md`](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/BACKLOG.md)) with a rolling cap: at most 15 completed items stay in the Done section, with older items archived (rolling archive of older Done items). This convention is documented in [`/backlog`](../../.agents/skills/backlog/SKILL.md) (project tracking command managing a persistent markdown-based task list) and referenced by several always-applied rules.
 
 In an earlier part of the session, the AI decided to simplify the backlog system by removing the archive mechanism entirely. It committed the removal across 5 files — the backlog command, session start command, repo-structure rule, session-awareness rule, and README.
 
@@ -105,7 +105,7 @@ The user prompted the AI to re-read the system rules, noting that "they could ge
 
 | Artifact | What it is |
 |---|---|
-| [BACKLOG.md](../../BACKLOG.md) | The file edited based on stale context |
+| [BACKLOG.md](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/BACKLOG.md) | The file edited based on stale context |
 | `BACKLOG-ARCHIVE.md` | The archive file the AI was acting as if didn't exist |
 | [/backlog](../../.agents/skills/backlog/SKILL.md) | The command defining the rolling cap convention |
 | [AGENTS.md](../../AGENTS.md) (Session Awareness / Shoshin sections) | The existing principles that already covered this — applied too narrowly |

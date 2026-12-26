@@ -890,7 +890,7 @@ library/, docs/, rules         cron, heartbeat, channels
          └──── workspace mounted ───────┘
 ```
 
-**Promotion rule:** commit to `library/` or `BACKLOG` — not only vector memory.
+**Promotion rule:** commit to `library/` or a task list — not only vector memory.
 
 *Library:* `alex-krentsel-personal-agent-gateway-deep-dive.md` *(exploratory)*
 

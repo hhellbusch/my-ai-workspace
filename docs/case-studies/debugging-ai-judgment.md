@@ -14,7 +14,7 @@ review:
 
 ## The Symptom
 
-The project uses a persistent backlog ([`BACKLOG.md`](../../BACKLOG.md)) managed through [`/backlog`](../../.agents/skills/backlog/SKILL.md). When asked to re-prioritize, the AI would analyze all items and produce a recommended ordering. The ordering was always reasonable. It was also always suspiciously close to the existing ordering.
+The project used a persistent backlog ([`BACKLOG.md`](https://github.com/hhellbusch/my-ai-workspace/blob/24c2467e42efc8af2979d48dc3ef65409f2628f2/BACKLOG.md)) managed through [`/backlog`](../../.agents/skills/backlog/SKILL.md). When asked to re-prioritize, the AI would analyze all items and produce a recommended ordering. The ordering was always reasonable. It was also always suspiciously close to the existing ordering.
 
 Items that were already in "Up Next" stayed in "Up Next." Items in "Ideas" stayed in "Ideas." The AI would shuffle within sections, occasionally promote one item, and produce a confident justification for why the current structure was mostly right. It looked like analysis. It was anchoring.
 
