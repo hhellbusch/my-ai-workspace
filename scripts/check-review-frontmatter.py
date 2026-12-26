@@ -88,7 +88,7 @@ def has_review_frontmatter(path: Path) -> bool:
 
 def git_output(*args: str) -> str:
     result = subprocess.run(
-        ["git", *args],
+        ["git", "-c", "core.quotepath=off", *args],
         cwd=ROOT,
         check=False,
         capture_output=True,

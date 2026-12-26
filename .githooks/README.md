@@ -18,14 +18,14 @@ Every commit runs the **publish gate** first (`scripts/publish-gate.sh --staged`
 2. Private denylist: case-insensitive whole-word match against `~/.config/publish-denylist.txt` (override with `PUBLISH_DENYLIST=/path`). One term per line, `#` comments. The list stays outside the repo, so this check is local-only; CI cannot run it. A hit prints `file:line` and never the term. If the file is missing you get a one-line notice and the check is skipped.
 3. Secrets: `gitleaks` if installed, otherwise built-in patterns (private key blocks, `sk-ant-`, `sk-proj-`, `ghp_`/`github_pat_`, AWS access keys).
 
-Then, when a commit stages markdown (or the markdown check scripts), the hook runs:
+Then it runs:
 
-1. `python3 scripts/check-review-frontmatter.py --staged`
-2. `python3 scripts/check-indexes.py` — every `library/` entry is in `library/README.md`, `catalog.md` and `log.md`; every `research/` directory in `research/README.md`; every `docs/` page in its nearest `README.md`
-3. `bash scripts/check-agents-size.sh --staged` — only when `AGENTS.md` is staged; fails at 1,000 words or more
-4. `bash scripts/check-markdown-links.sh` (all tracked markdown — same as CI)
+1. `python3 scripts/check-review-frontmatter.py --staged` — when markdown or a check script is staged
+2. `bash scripts/check-agents-size.sh --staged` — when `AGENTS.md` is staged; fails at 1,000 words or more
+3. `python3 scripts/check-indexes.py` — on every commit. Every `library/` entry is in `library/README.md`, `catalog.md` and `log.md`; every `research/` directory in `research/README.md`; every `docs/` page in its nearest `README.md`
+4. `bash scripts/check-markdown-links.sh` — on every commit, over all tracked markdown, because moving or deleting any file can break a link elsewhere. It needs no network: links into submodules you have not initialised are skipped with a notice. CI checks those too
 
-If the commit has no markdown, the hook exits after the publish gate.
+The link, index and frontmatter checks read file contents from the working tree, not the staged version. If you stage part of a change, they can pass or fail on the part you left out; CI checks what was committed.
 
 ### Bypass
 
@@ -36,7 +36,7 @@ If the commit has no markdown, the hook exits after the publish gate.
 | Skip publish gate only | `SKIP_PUBLISH_GATE=1 git commit` |
 | Skip link check only | `SKIP_LINK_CHECK=1 git commit` |
 
-CI still runs the markdown checks on pull requests and pushes to `main`, plus conflict markers and gitleaks (`.github/workflows/publish-gate.yml`).
+CI still runs the markdown checks on all pull requests and pushes to `main`, plus conflict markers and gitleaks (`.github/workflows/publish-gate.yml`).
 
 ## closeout.sh
 

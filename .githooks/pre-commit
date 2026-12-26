@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Optional local pre-commit hook — install: bash scripts/install-githooks.sh
 # 1. Publish gate on every commit: conflict markers, private denylist, secrets.
-# 2. Markdown checks, skipped when no markdown (or check scripts) are staged.
+# 2. Links and indexes on every commit: moving or deleting any file can break them.
+# 3. Frontmatter and AGENTS.md size, when those files are staged.
 # Bypass: git commit --no-verify  |  SKIP_PRE_COMMIT=1 git commit  |  SKIP_PUBLISH_GATE=1 git commit
 set -euo pipefail
 
@@ -12,41 +13,25 @@ if [[ "${SKIP_PRE_COMMIT:-}" == "1" ]]; then
   exit 0
 fi
 
-mapfile -t STAGED < <(git -c core.quotepath=off diff --cached --name-only --diff-filter=ACMR)
-if ((${#STAGED[@]} == 0)); then
+if git diff --cached --quiet; then
   exit 0
 fi
 
 bash scripts/publish-gate.sh --staged
 
-needs_markdown_checks=0
-for path in "${STAGED[@]}"; do
-  if [[ "$path" == scripts/check-* ]]; then
-    needs_markdown_checks=1
-    break
-  fi
-  if [[ "$path" == *.md ]]; then
-    needs_markdown_checks=1
-    break
-  fi
-done
-
-if ((needs_markdown_checks == 0)); then
-  exit 0
+STAGED="$(git -c core.quotepath=off diff --cached --name-only --diff-filter=ACMR)"
+if grep -E '\.md$|^scripts/check-' <<<"$STAGED" >/dev/null; then
+  python3 scripts/check-review-frontmatter.py --staged
 fi
-
-echo "pre-commit: markdown checks..."
-
-python3 scripts/check-review-frontmatter.py --staged
-python3 scripts/check-indexes.py
-if printf '%s\n' "${STAGED[@]}" | grep -x 'AGENTS.md' >/dev/null; then
+if grep -x 'AGENTS.md' <<<"$STAGED" >/dev/null; then
   bash scripts/check-agents-size.sh --staged
 fi
 
+python3 scripts/check-indexes.py
 if [[ "${SKIP_LINK_CHECK:-}" != "1" ]]; then
   bash scripts/check-markdown-links.sh
 else
   echo "pre-commit: skipping link check (SKIP_LINK_CHECK=1)"
 fi
 
-echo "pre-commit: markdown checks passed."
+echo "pre-commit: checks passed."

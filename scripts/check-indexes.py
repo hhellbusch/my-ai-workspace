@@ -4,6 +4,7 @@
   library/<entry>.md      -> library/README.md, library/catalog.md, library/log.md
   research/<topic>/       -> research/README.md
   docs/**/<page>.md       -> the nearest README.md above it, inside docs/
+  docs/<track>/README.md  -> the next README.md up (a link to the directory counts)
 
 Looks at tracked and staged files (git ls-files), so a new file counts once it
 is staged. Used by .githooks/pre-commit, scripts/closeout.sh, CI and
@@ -73,12 +74,15 @@ def check_docs(files: list[PurePosixPath]) -> list[str]:
     cache: dict[PurePosixPath, set[str]] = {}
     problems = []
     for path in files:
-        if path.parts[0] != "docs" or path.suffix != ".md" or path.name == "README.md" or "_meta" in path.parts:
+        if path.parts[0] != "docs" or path.suffix != ".md" or path.as_posix() == "docs/README.md" or "_meta" in path.parts:
             continue
-        index = next(d / "README.md" for d in path.parents if (ROOT / d / "README.md").is_file())
+        is_readme = path.name == "README.md"
+        above = path.parent.parents if is_readme else path.parents
+        index = next((d / "README.md" for d in above if (ROOT / d / "README.md").is_file()), PurePosixPath("docs/README.md"))
         if index not in cache:
             cache[index] = link_targets(index)
-        if path.as_posix() not in cache[index]:
+        names = {path.as_posix(), path.parent.as_posix()} if is_readme else {path.as_posix()}
+        if not names & cache[index]:
             problems.append(f"{path} is not linked from {index}")
     return problems
 

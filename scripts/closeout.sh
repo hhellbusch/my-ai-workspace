@@ -51,17 +51,16 @@ if [[ -n "$BASE" ]] && [[ -n "$(git rev-list "$BASE..HEAD" 2>/dev/null | head -1
   bash scripts/publish-gate.sh --range "$MB..HEAD" || CHECKS_OK=0
   # quotepath off: otherwise non-ASCII names come back quoted and never match.
   CHANGED_MD="$(git -c core.quotepath=off diff --name-only --diff-filter=ACMR "$MB..HEAD")"
-  if grep -qE '\.md$|^scripts/check-' <<<"$CHANGED_MD"; then
-    echo "-- markdown checks (branch touches markdown)"
-    # --ci off GitHub only sees uncommitted files, so name the committed ones.
-    mapfile -t FM_FILES < <(grep -E '^(devops|docs)/.*\.md$' <<<"$CHANGED_MD" || true)
-    if ((${#FM_FILES[@]})); then
-      python3 scripts/check-review-frontmatter.py "${FM_FILES[@]}" || CHECKS_OK=0
-    fi
-    python3 scripts/check-indexes.py || CHECKS_OK=0
-    bash scripts/check-agents-size.sh || CHECKS_OK=0
-    bash scripts/check-markdown-links.sh || CHECKS_OK=0
+  # --ci off GitHub only sees uncommitted files, so name the committed ones.
+  mapfile -t FM_FILES < <(grep -E '^(devops|docs)/.*\.md$' <<<"$CHANGED_MD" || true)
+  if ((${#FM_FILES[@]})); then
+    python3 scripts/check-review-frontmatter.py "${FM_FILES[@]}" || CHECKS_OK=0
   fi
+  # Always: moving or deleting any file can break links and indexes.
+  echo "-- markdown checks"
+  python3 scripts/check-indexes.py || CHECKS_OK=0
+  bash scripts/check-agents-size.sh || CHECKS_OK=0
+  bash scripts/check-markdown-links.sh || CHECKS_OK=0
 fi
 if ((CHECKS_OK)); then echo "checks: ok"; else echo "checks: FAILED"; fi
 
