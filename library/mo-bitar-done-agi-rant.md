@@ -18,7 +18,6 @@ review:
 - **Speaker:** Mo Bitar
 - **URL:** https://www.youtube.com/watch?v=VucjurQUHO8
 - **Duration:** 5:52
-- **Transcript:** [cached](../research/ingest-queue/sources/im-done-im-fing-done.md)
 
 ---
 

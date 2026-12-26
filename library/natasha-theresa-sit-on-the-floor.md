@@ -19,7 +19,6 @@ review:
 - **Channel:** Natasha Theresa (YouTube)
 - **URL:** https://www.youtube.com/watch?v=Fsh1NAuAXfc
 - **Duration:** 14:23
-- **Transcript:** [cached](../research/ingest-queue/sources/im-begging-you-to-sit-on-the-floor.md)
 
 ---
 

@@ -4,9 +4,9 @@ Sources and notes on Personal Agent Gateway as an autonomous personal-agent plat
 
 ## Sources
 
-| ID | Title | Status | File |
+| ID | Title | Status | Original |
 |---|---|---|---|
-| video-01 | Alex Krentsel — Principles for Autonomous System Design: Personal Agent Gateway Deep Dive | fetched | [sources/krentsel-gateway-deep-dive-sxX8BMscce0.md](sources/krentsel-gateway-deep-dive-sxX8BMscce0.md) |
+| video-01 | Alex Krentsel — Principles for Autonomous System Design: Personal Agent Gateway Deep Dive | fetched | [YouTube](https://www.youtube.com/watch?v=sxX8BMscce0) |
 
 ## Library entry
 

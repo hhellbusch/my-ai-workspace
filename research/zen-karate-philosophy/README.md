@@ -14,8 +14,7 @@ zen-karate-philosophy/
 ├── personal-notes.md       # Training history, formative moments, philosophical anchors (user-populated)
 ├── curated-reading.md      # Annotated bibliography from lifelong practice (user-populated)
 ├── manifest.md             # Reference tracking (created after curated sources populated)
-├── sources/                # Fetched source content (Shi Heng Yi transcript, etc.)
-├── findings/               # Per-batch analysis results
+├── findings/               # Notes compiled from several sources (lineage, biographies, Essay 2)
 ├── assessment.md           # Synthesized themes (created after analysis)
 └── glossary.md             # Shared term definitions (extracted after Essay 1)
 ```

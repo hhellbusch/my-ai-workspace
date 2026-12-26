@@ -9,6 +9,5 @@
 ## On this page
 
 - [paths.md](paths.md) — landscape: which control planes matter and in what order
-- [manifest.md](manifest.md) — curated sources to fetch
-- [sources/](sources/) — raw fetches (`.txt`)
+- [manifest.md](manifest.md) — curated sources, with the original of each
 - `findings/` — batch analysis (later)

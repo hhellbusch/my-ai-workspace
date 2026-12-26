@@ -5,7 +5,7 @@ A persistent collection of books, talks, articles, videos, and other sources tha
 ## How It Works
 
 - **Catalog**: [`catalog.md`](catalog.md) is the master table of all references with basic metadata (50+ entries covering books, courses, and training from 2010–present).
-- **Enriched entries**: References that need deep context for active projects get their own file with AI-researched summaries, key themes, and cached sources.
+- **Enriched entries**: References that need deep context for active projects get their own file with AI-researched summaries, key themes, and links to the originals.
 - **Ingest log**: [`log.md`](log.md) records every ingest in date order — parseable with `grep "^## " library/log.md`. Required for every new entry.
 - **Adding references**: Use `/reference add <title>` for enriched entries, or add rows directly to `catalog.md` for quick logging. Always append to `log.md`.
 - **Connecting to projects**: Project-specific reading lists (like `research/zen-karate-philosophy/curated-reading.md`) link to enriched entries rather than duplicating context.
@@ -13,7 +13,7 @@ A persistent collection of books, talks, articles, videos, and other sources tha
 
 ## Enriched Entries
 
-These references have deep AI-researched context (summaries, key themes, notable ideas, cached sources):
+These references have deep AI-researched context (summaries, key themes, notable ideas):
 
 | Entry | Type | Tags | Added |
 |---|---|---|---|

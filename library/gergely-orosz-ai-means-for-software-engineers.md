@@ -20,7 +20,6 @@ review:
 - **Channel:** Jean Lee (YouTube)
 - **URL:** https://www.youtube.com/watch?v=JOA5x89MjRc
 - **Duration:** 43:08
-- **Transcript:** [cached](../research/ingest-queue/sources/what-ai-actually-means-for-software-engineers.md)
 
 ---
 

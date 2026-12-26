@@ -13,9 +13,9 @@ His perspective as a tech worker (sitting at a desk, shipping software, managing
 
 ## Fetched Content
 
-| Title | File | Fetched |
+| Title | Original | Fetched |
 |-------|------|---------|
-| I Tried the World's Simplest Productivity Trick (it worked) | [`youtube-NZD5IFpyDcE-transcript.md`](../research/zen-karate-philosophy/sources/youtube-NZD5IFpyDcE-transcript.md) | 2026-04-18 |
+| I Tried the World's Simplest Productivity Trick (it worked) | [YouTube](https://www.youtube.com/watch?v=NZD5IFpyDcE) | 2026-04-18 |
 
 ## Thread Connections
 

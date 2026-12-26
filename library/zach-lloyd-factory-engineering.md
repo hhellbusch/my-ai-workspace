@@ -22,7 +22,6 @@ review:
 - **Duration:** 20:36
 - **Published:** 2026-09-27 (DevelopersTV listing; confirm against the YouTube publish date)
 - **Spoken title:** "Self-improving software factories, the new open source model"
-- **Transcript:** [cached](../research/zach-lloyd-factory-engineering/sources/software-engineering-is-becoming-factory-engineering-zach-lloyd.md)
 
 ---
 

@@ -80,6 +80,6 @@
 - **Verified:** 0 (no claim met all criteria without any caveat in this batch’s framing)
 - **Verified with caveats:** 4 (ref-51, ref-53 for Prometheus/Grafana thread, ref-57, ref-59)
 - **Problematic:** 0 (none contradicted outright by these sources)
-- **Unverifiable / unsupported:** RHOAI 2.25 ↔ OCP compatibility and one-year workbench images vs ref-58 capture (and `ref-19` not present under `sources/`); detailed vLLM metric names vs ref-53 body text alone
+- **Unverifiable / unsupported:** RHOAI 2.25 ↔ OCP compatibility and one-year workbench images vs ref-58 capture (and `ref-19` not fetched); detailed vLLM metric names vs ref-53 body text alone
 
 - **Key pattern in this batch:** First-party lifecycle pages (ref-58 capture) may be incomplete in local archives—compatibility matrices need explicit capture. Secondary blogs (ref-51) align well with technical examples but should not replace Red Hat doc citations for GA status. Observability claims should distinguish OpenShift’s core monitoring stack from optional/community Grafana overlays described in ref-53.

@@ -305,7 +305,7 @@ Published estimates for system-level power draw under inference load:
 
 At US average electricity rates (~$0.15/kWh), a 24/7 RTX 4090 setup costs roughly $55–75/month in electricity alone. An M4 Max Mac Studio running continuously is around $9/month.
 
-Break-even against API costs depends on usage volume. The [Braincuber economics analysis](../../research/openshift-ai-llm-deployment/sources/ref-61.md) found that API wins for 87% of real-world use cases — the crossover to self-hosting only makes economic sense at industrial scale (~500M+ tokens/day).
+Break-even against API costs depends on usage volume. The [Braincuber economics analysis](https://www.braincuber.com/blog/self-hosted-llms-vs-api-based-llms-cost-performance-analysis) found that API wins for 87% of real-world use cases — the crossover to self-hosting only makes economic sense at industrial scale (~500M+ tokens/day).
 
 **What's different here:** circuit monitoring captures actual draw from known hardware at known times, correlated against real workloads — more honest than published TDP specs. As experiments run, the delta between GPU-at-idle and GPU-under-inference becomes the actual cost figure. Case studies will follow.
 

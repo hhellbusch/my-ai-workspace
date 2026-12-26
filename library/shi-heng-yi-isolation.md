@@ -53,7 +53,7 @@ A recurring theme: the principles discovered through martial arts training are "
 This interview is distinct from the "They Betrayed Me" interview (also Mulligan Brothers, 2026) which focused more on childhood wounds, identity dissolution ("wanting to be someone → trying to be no one"), betrayal, and breaking generational cycles. The "Isolation" interview is more *instructional* — it teaches through the framework of practice, awareness, and repetition rather than through personal narrative. Together they form complementary perspectives: the personal journey and the universal principles.
 
 ## Sources
-- Transcript fetched via `fetch-transcript.py`: [`youtube-WZPDGVIN0qA-transcript.md`](../research/zen-karate-philosophy/sources/youtube-WZPDGVIN0qA-transcript.md)
+- Video: https://www.youtube.com/watch?v=WZPDGVIN0qA
 - Mulligan Brothers Interviews channel: https://www.youtube.com/@MulliganBrothersInterviews
 
 ---

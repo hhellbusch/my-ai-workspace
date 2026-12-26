@@ -143,7 +143,7 @@ The cup is always filling. The question is whether anyone is tending the tap.
 
 | Source | What it provides |
 |---|---|
-| [Shi Heng Yi — Isolation Is The Gateway to Success](../../research/zen-karate-philosophy/sources/youtube-WZPDGVIN0qA-transcript.md) | "Empty the cup" passage (~36:51), "the cup is growing by doing so" (~37:51) |
+| [Shi Heng Yi — Isolation Is The Gateway to Success](https://www.youtube.com/watch?v=WZPDGVIN0qA) | "Empty the cup" passage (~36:51), "the cup is growing by doing so" (~37:51) |
 | [Shi Heng Yi — enriched library entry](../../library/shi-heng-yi-isolation.md) | Key themes: internal awareness, mind becoming free, universal principles |
 | [Thread 19: The Full Cup](../../.planning/zen-karate/threads.md) | Thesis development, shoshin × capacity matrix, AI angle |
 | [Thread 9: Emptiness/Possibility](../../.planning/zen-karate/threads.md) | Philosophical foundation — shoshin, Inoue's "no style," Lucas and Doris |

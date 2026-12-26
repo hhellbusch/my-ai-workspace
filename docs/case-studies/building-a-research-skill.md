@@ -194,7 +194,7 @@ The article verification exercise is a concrete example of what [The Shift](../a
 | File | Purpose |
 | --- | --- |
 | [`manifest.md`](../../research/openshift-ai-llm-deployment/manifest.md) | 62-reference tracking manifest |
-| [`sources/`](../../research/openshift-ai-llm-deployment/sources/) (54 files) | Fetched reference content |
+| `sources/` (54 files) | Fetched reference content. Not published here, because it is other people's text; the manifest links every original |
 | [`findings/`](../../research/openshift-ai-llm-deployment/findings/) (15 files) | Per-batch analysis results |
 | [`assessment.md`](../../research/openshift-ai-llm-deployment/assessment.md) | Final synthesized assessment |
 

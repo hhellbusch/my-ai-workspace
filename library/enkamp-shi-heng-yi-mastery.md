@@ -69,8 +69,7 @@ This is the only source where both primary philosophical voices appear together.
 
 | Artifact | Location |
 |---|---|
-| Transcript | [`research/enkamp-shi-heng-yi-mastery/sources/ref-01-transcript.md`](../research/enkamp-shi-heng-yi-mastery/sources/ref-01-transcript.md) |
-| Transcript (also in zen-karate sources) | [`research/zen-karate-philosophy/sources/if-i-started-martial-arts-from-scratch-in-2026-id-do-this.md`](../research/zen-karate-philosophy/sources/if-i-started-martial-arts-from-scratch-in-2026-id-do-this.md) |
+| Video | [If I Started Martial Arts From Scratch In 2026](https://www.youtube.com/watch?v=aq92sWWU4FM) |
 | Manifest | [`research/enkamp-shi-heng-yi-mastery/manifest.md`](../research/enkamp-shi-heng-yi-mastery/manifest.md) |
 | Findings | [`research/enkamp-shi-heng-yi-mastery/findings/batch-01.md`](../research/enkamp-shi-heng-yi-mastery/findings/batch-01.md) |
 | Assessment | [`research/enkamp-shi-heng-yi-mastery/assessment.md`](../research/enkamp-shi-heng-yi-mastery/assessment.md) |

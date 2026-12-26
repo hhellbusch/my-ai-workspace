@@ -54,7 +54,6 @@ Schwern explicitly tells beginners not to rebase until they fully understand the
 
 ## Sources
 
-- Full transcript (fetched 2026-04-28): [`research/devops/sources/ref-01-transcript.md`](../research/devops/sources/ref-01-transcript.md)
 - Video: https://www.youtube.com/watch?v=1ffBJ4sVUb4
 
 ---

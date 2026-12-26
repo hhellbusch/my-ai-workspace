@@ -23,7 +23,6 @@ from __future__ import annotations
 import argparse
 import datetime
 import json
-import os
 import re
 import sys
 from pathlib import Path
@@ -61,7 +60,7 @@ review:
 
 - **Speaker:** {speaker_text}
 - **URL:** {url_text}
-{transcript}
+
 ## About
 
 TODO: one-paragraph summary, from the source only.
@@ -190,15 +189,11 @@ def ingest(args: argparse.Namespace) -> int:
     added: list[tuple[str, str]] = []
 
     if not entry.is_file():
-        transcript = ""
-        if args.transcript:
-            path = quote(os.path.relpath(args.transcript.resolve(), LIBRARY))
-            transcript = f"- **Transcript:** [cached]({path})\n"
         writes[entry] = STUB.format(
             **{k: yaml_value(meta[k]) for k in ("title", "speaker", "channel", "url", "wing")},
             date=yaml_value(meta["date"]) if meta["date"] else "",
             tags=", ".join(yaml_value(t) for t in meta["tags"]),
-            label=label, speaker_text=md(meta["speaker"]), url_text=md_url(meta["url"]), transcript=transcript,
+            label=label, speaker_text=md(meta["speaker"]), url_text=md_url(meta["url"]),
         )
         added.append((f"library/{slug}.md", "stub; replace the TODO lines"))
 
@@ -226,8 +221,6 @@ def ingest(args: argparse.Namespace) -> int:
     text = log.read_text(encoding="utf-8")
     if linked not in text:
         source = md(args.source or kind)
-        if not args.source and (ROOT / "research" / slug / "sources").is_dir():
-            source += f" / research/{slug}/sources/"
         block = (
             f"## [{args.added}] ingest | {label}\n- **Entry:** [{slug}.md]({slug}.md)\n"
             f"- **Wing:** {md(meta['wing'])}\n- **Source:** {source}\n"
@@ -253,7 +246,7 @@ def main() -> int:
     parser.add_argument("slug", help="entry name: library/<slug>.md")
     parser.add_argument("--type", choices=sorted(TYPES), default="youtube")
     parser.add_argument("--subtopic", help="wing-table text (default: the first three tags)")
-    parser.add_argument("--source", help="log.md source text (default: type and research/<slug>/sources/)")
+    parser.add_argument("--source", help="log.md source text (default: the type)")
     parser.add_argument("--note", help="one line for log.md")
     parser.add_argument("--added", default=datetime.date.today().isoformat(), help="date added (default: today)")
     parser.add_argument("--transcript", type=Path, help="fetch-transcript.py output, for a new stub")

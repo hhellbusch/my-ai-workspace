@@ -40,17 +40,15 @@ Relevant to the author's Hayashi-ha Shito-ryu background: Jesse writes extensive
 - **Dojo atmosphere** — In Okinawa, "nobody tries to hurt you or outwork you." Friends working together. No holier-than-thou sensei aura.
 - **Mabuni's warning** — "Those who are thinking of the future of Karate should have an open mind and strive to study the complete art."
 
-## Cached Sources
+## Articles Read
 
-Three articles fetched and saved in `research/zen-karate-philosophy/sources/`:
-
-| Article | File | Key thread connections |
-|---------|------|----------------------|
-| 10 Differences Between Okinawan & Japanese Karate | `karatebyjesse-10-differences-okinawan-japanese.md` | Thread 13, Thread 11 |
-| Musings on Mushin: Karate's Equivalent of Mindfulness | `karatebyjesse-mushin-mindfulness.md` | Thread 5, Thread 9, Thread 12 |
-| Why Modern Karate Is Broken | `karatebyjesse-why-modern-karate-is-broken.md` | Thread 13, Thread 11 |
-| The Wisdom of Inoue Yoshimi (Seminar Recap) | `karatebyjesse-wisdom-of-inoue-yoshimi.md` | Lineage, Thread 2, Thread 12 |
-| 42 Secrets from the World's Greatest Kata Coach | `karatebyjesse-42-secrets-inoue-yoshimi.md` | Thread 2, Thread 11, Thread 12, Thread 13, Thread 14 |
+| Article | Key thread connections |
+|---------|----------------------|
+| [10 Differences Between Okinawan & Japanese Karate](https://www.karatebyjesse.com/10-differences-okinawan-karate-japanese-karate/) | Thread 13, Thread 11 |
+| [Musings on Mushin: Karate's Equivalent of Mindfulness](https://www.karatebyjesse.com/musings-on-mushin-karates-equivalent-of-mindfulness/) | Thread 5, Thread 9, Thread 12 |
+| [Why Modern Karate Is Broken](https://www.karatebyjesse.com/why-karate-is-broken/) | Thread 13, Thread 11 |
+| [The Wisdom of Inoue Yoshimi (Seminar Recap)](https://www.karatebyjesse.com/the-wisdom-of-inoue-yoshimi-legendary-japanese-national-team-kata-coach-seminar-recap/) | Lineage, Thread 2, Thread 12 |
+| [42 Secrets from the World's Greatest Kata Coach](https://www.karatebyjesse.com/42-secrets-of-inoue-yoshimi-kata-coach/) | Thread 2, Thread 11, Thread 12, Thread 13, Thread 14 |
 
 ## Additional Articles of Interest (not yet fetched)
 
@@ -65,4 +63,4 @@ Three articles fetched and saved in `research/zen-karate-philosophy/sources/`:
 
 ## Related Sources (fetched separately)
 
-The Rika Usami interview from Jesse's site was fetched as part of a broader Rika Usami research pass and incorporated into `research/zen-karate-philosophy/sources/rika-usami-biography.md` alongside Finding Karate, Karate Philosophy, and other sources.
+The Rika Usami interview from Jesse's site was fetched as part of a broader Rika Usami research pass and incorporated into `research/zen-karate-philosophy/findings/rika-usami-biography.md` alongside Finding Karate, Karate Philosophy, and other sources.

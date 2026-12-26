@@ -28,9 +28,9 @@ His DMN/TPN (default mode network / task positive network) framework gives neuro
 
 ## Fetched Content
 
-| Title | File | Fetched |
+| Title | Original | Fetched |
 |-------|------|---------|
-| How To Reprogram Your Dopamine To Crave Hard Work | [`youtube-8GUNhGRlQDU-transcript.md`](../research/zen-karate-philosophy/sources/youtube-8GUNhGRlQDU-transcript.md) | 2026-04-18 |
+| How To Reprogram Your Dopamine To Crave Hard Work | [YouTube](https://www.youtube.com/watch?v=8GUNhGRlQDU) | 2026-04-18 |
 
 ## Thread Connections
 

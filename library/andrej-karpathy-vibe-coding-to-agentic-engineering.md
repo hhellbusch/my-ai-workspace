@@ -7,7 +7,6 @@
 - **Event:** Sequoia Capital interview (2026)
 - **Duration:** 29:44
 - **Published:** 2026
-- **Transcript:** [cached](../research/ai-engineering-talks-apr-2026/sources/andrej-karpathy-from-vibe-coding-to-agentic-engineering.md)
 
 ## About the Speaker
 

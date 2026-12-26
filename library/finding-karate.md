@@ -22,8 +22,8 @@ Fetched content incorporated into research source files:
 
 | Content | Source File | Notes |
 |---------|------------|-------|
-| Rika Usami biography | `research/zen-karate-philosophy/sources/rika-usami-biography.md` | Combined with Karate by Jesse interview and other sources |
-| Greer Golden biography | `research/zen-karate-philosophy/sources/athens-shotokan-lineage.md` | Combined with other Athens club lineage research |
+| Rika Usami biography | `research/zen-karate-philosophy/findings/rika-usami-biography.md` | Combined with Karate by Jesse interview and other sources |
+| Greer Golden biography | `research/zen-karate-philosophy/findings/athens-shotokan-lineage.md` | Combined with other Athens club lineage research |
 
 ## Additional Profiles of Interest (not yet fetched)
 

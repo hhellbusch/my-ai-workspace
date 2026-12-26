@@ -1,7 +1,7 @@
 # Extraction: group AC (8 Theo / t3.gg transcripts)
 
 Conventions
-- Citations are `[file @ mm:ss]` using the segment-start timestamp in the transcript. Files are in `../sources/`.
+- Citations are `[file @ mm:ss]` using the segment-start timestamp in the transcript. [INDEX.md](../INDEX.md) has the video for each file name.
 - Quotes are verbatim from the auto-captions, including ASR errors. "Soul" / "Sole" = the model/skill name "Sol" (GPT-6.x Sol). "false end / false stop" = "full send / full stop". "Muse", "Argon", "Neon", "Fable", "Astra" are model names as transcribed. "claw MD" = CLAUDE.md. (interp) = my reading, not Theo's words.
 - Model names/versions change fast; every opinion carries the video's upload date (from `video-index.txt`).
 
