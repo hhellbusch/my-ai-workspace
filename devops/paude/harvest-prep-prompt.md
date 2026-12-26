@@ -9,6 +9,8 @@ review:
 Paste into a paude agent session when work is done.
 Replace `<session-name>` and `<short-task-slug>` before sending.
 
+> **Submodules:** Written when this repo had submodules. Leave out "Submodule discipline" and "Backup patches" unless the repo you work on has them.
+
 ---
 
 You are finishing work in this paude session. Prepare the workspace for harvest by the operator on the host — do NOT push unless explicitly instructed.
