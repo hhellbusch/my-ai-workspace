@@ -45,7 +45,7 @@ Agents amplify existing maturity. High deployment + low review = accelerated dri
 | Discipline | [AGENTS.md](../../../AGENTS.md), skills, rules |
 | Session state | BRIEF, whats-next, git truth anchor |
 | Review | Spar, pre-commit, human merge authority |
-| Maturity lens | [Software Systems Maturity](../../../AGENTS.md) § |
+| Maturity lens | [devops/ORGANIZATION.md](../../../devops/ORGANIZATION.md#maturity-lens) |
 
 Maturity ≠ model choice — **constrain and record** work.
 

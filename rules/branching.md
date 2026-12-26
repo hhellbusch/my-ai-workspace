@@ -42,6 +42,7 @@ If you need a clean history on a branch, rebase or squash locally before merging
 
 ## Merge discipline
 
+- `git pull --rebase origin main` before pushing
 - Prefer `git merge --no-ff` to preserve branch boundaries in history
 - Run the appropriate `/review` depth before merging
 - Avoid merging half-finished experimental branches just to checkpoint; keep them open or park with a clear branch name

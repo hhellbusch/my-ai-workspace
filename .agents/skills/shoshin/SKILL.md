@@ -22,7 +22,7 @@ When gathering ground truth (Step 2 of the core process), check these in order o
 | Priority | Artifact | Role |
 |---|---|---|
 | 1 | `ABOUT.md` | Owner identity and priorities — precedes corpus inference |
-| 2 | `.planning/<project>/BRIEF.md` | Authoritative scope (project = most recently modified BRIEF) |
+| 2 | `.planning/<project>/BRIEF.md` | Authoritative scope (one brief: use it; several and none named: ask) |
 | 3 | `BACKLOG.md` | Current work state (`> State:` line) |
 | 4 | `.planning/<project>/whats-next.md` | Session handoff — verify against brief, don't inherit blindly |
 | 5 | `STYLE.md` / `.planning/<project>/STYLE.md` | Writing conventions when content is involved |
@@ -38,7 +38,7 @@ When the target is a plan, epic, brief, or design doc, also ask:
 
 **Audience and purpose (TAGRI):** Who reads this? What decision does it enable? If unclear, ask before expanding.
 
-Signals that warrant frame-check (from ambient `AGENTS.md`):
+Signals that warrant frame-check:
 
 - External feedback shows fundamental confusion about what the document is trying to do
 - A structural choice survives review but still feels off
