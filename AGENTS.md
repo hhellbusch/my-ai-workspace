@@ -79,7 +79,7 @@ After substantive output (the author's voice, a plan, a design), ask "Does this 
 - `library/`: the wiki that `research/` feeds.
 - `.planning/`: briefs and handoffs. `rules/`: reference rules, including shell, structured edits and [Red Hat doc links](rules/red-hat-docs-links.md).
 - `presentations/` (slides), `examples/` (scripts the essays cite), `sessions/` (session extracts), `docs-site/` (site assets), `scripts/`, `tests/`.
-- `submodules/`: the zanshin kit, Pi extensions and forks. An empty directory needs `git submodule update --init` (`rules/submodule-workflow.md`). After pushing an extension, pull Pi's package cache too, or `/reload` runs the old code (`devops/pi/README.md`).
+- The zanshin kit and the Pi extensions are repos of their own ([list](README.md#using-this)). After pushing an extension, pull Pi's package cache too, or `/reload` runs the old code (`devops/pi/README.md`).
 - `git-projects/` (gitignored): external clones. Look here before fetching a repo from the web; offer to clone new ones.
 
 ## Library

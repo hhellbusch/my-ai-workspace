@@ -193,39 +193,30 @@ Extensions are auto-discovered from any package that declares `"extensions": [".
 
 ## Extension development workflow
 
-Extensions are developed in `submodules/<name>/` but Pi loads them from the package cache at `~/.pi/agent/git/github.com/hhellbusch/<name>/`. These are two different copies. After pushing changes to the submodule, the cache must be updated before `/reload` will pick them up.
+Each extension is a repo of its own. You edit your clone, but Pi loads the package cache at `~/.pi/agent/git/github.com/hhellbusch/<name>/`. These are two different copies. After pushing changes, the cache must be updated before `/reload` will pick them up.
 
 **Full workflow:**
 
 ```bash
-# 1. Edit extension code in the workspace submodule
-#    submodules/pi-openai-compat/index.ts
-
-# 2. Commit and push the submodule
-cd submodules/pi-openai-compat
+# 1. Edit, commit and push in your clone of the extension
+cd <your-clone>/pi-openai-compat
 git add index.ts && git commit -m "feat: ..."
 git push origin main
 
-# 3. Bump the submodule pointer in the parent repo
-cd /pvc/workspace
-git add submodules/pi-openai-compat
-git commit -m "deps: bump pi-openai-compat"
-git push
-
-# 4. Pull into the Pi package cache
+# 2. Pull into the Pi package cache
 git -C ~/.pi/agent/git/github.com/hhellbusch/pi-openai-compat pull origin main
 
-# 5. /reload in Pi — extension is now live
+# 3. /reload in Pi — extension is now live
 ```
 
-Step 4 is the one that's easy to forget. It's equivalent to what `pi update git:github.com/hhellbusch/pi-openai-compat` does, but without needing `pi` on the PATH inside the container.
+Step 2 is the one that's easy to forget. It's equivalent to what `pi update git:github.com/hhellbusch/pi-openai-compat` does, but without needing `pi` on the PATH.
 
 To check whether the cache is stale:
 
 ```bash
 git -C ~/.pi/agent/git/github.com/hhellbusch/pi-openai-compat log --oneline -1
-git -C /pvc/workspace/submodules/pi-openai-compat log --oneline -1
-# These should match after step 4
+git -C <your-clone>/pi-openai-compat log --oneline -1
+# These should match after step 2
 ```
 
 ---
@@ -235,14 +226,13 @@ git -C /pvc/workspace/submodules/pi-openai-compat log --oneline -1
 1. **`! ls .agents/skills/`** — confirm skill directories are present with `SKILL.md` inside
 2. **No `.pi/settings.json`** should exist — if it does, check for `skills: [...]` override entries that might be disabling resources
 3. **Quiet startup** — if pi was started with quiet mode, no sections show; check `~/.pi/agent/settings.json` for `"quietStartup": true`
-4. **Extension not loading?** — Pi discovers from installed packages (git clone → `PackageManager.resolve()`), **not** from workspace submodules. The installed clone lives at `~/.pi/agent/git/github.com/hhellbusch/<name>/`. If you're developing in a workspace submodule, check whether the installed clone is stale:
+4. **Extension not loading?** — Pi discovers from installed packages (git clone → `PackageManager.resolve()`), **not** from your development clone. The installed clone lives at `~/.pi/agent/git/github.com/hhellbusch/<name>/`. If you're developing an extension, check whether the installed clone is stale:
    ```bash
    git -C ~/.pi/agent/git/github.com/hhellbusch/<name> log --oneline -3
    # vs
-   git -C submodules/<name> log --oneline -3
+   git -C <your-clone>/<name> log --oneline -3
    ```
    If the installed clone is behind, update it: `pi update <name>` (or `pi update source` for the global source).
-5. **`ls` shows directory but `stat`/`read`/`cat` fail** — likely a git submodule that's not checked out (empty commit). Run `git submodule update --init <name>` in the workspace or `git submodule status` to check. The paude container's auto-init can fail silently if the container image predates the init hook.
 
 ---
 

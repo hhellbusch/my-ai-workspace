@@ -68,7 +68,7 @@ The level shift at 3–4 reflects 2026 norm: **merge review before automation**,
 | **3** | Protected main, PR workflow, no force-push to main | [branching.md](../../../rules/branching.md) · [PR-WORKFLOW-GUIDE.md](../../../devops/argo/examples/docs/workflows/PR-WORKFLOW-GUIDE.md) · [GUIDELINES — Git is source of truth](../../../devops/argo/examples/framework/GUIDELINES.md) |
 | **3–4** | Platform/policy in Git, not just apps | [git-driven-configuration.md](../../../devops/rhacm/git-driven-configuration.md) |
 | **4** | CI/hooks on change | Pre-commit in repo root · [GitHub workflows — Argo diff](../../../devops/argo/examples/github-workflows/) |
-| **5** | Submodule governance, merge discipline, history safety | [branching.md — merge/force-push](../../../rules/branching.md) · [submodule-workflow.md](../../../rules/submodule-workflow.md) |
+| **5** | Merge discipline, history safety | [branching.md — merge/force-push](../../../rules/branching.md) |
 
 ---
 

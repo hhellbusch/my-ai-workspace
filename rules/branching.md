@@ -17,7 +17,6 @@ Use short kebab-case slugs.
 
 - Any multi-commit change
 - New or modified rules/skills/automation
-- Work in `submodules/`
 - Planning or structure changes (new directories, moves, renames)
 - Essay/doc drafts until author review is complete
 - Agent work
