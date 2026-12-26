@@ -1,6 +1,6 @@
 # Structured Edit Discipline
 
-> **Canonical (portable anchor rule):** `submodules/zanshin-pi-extension/kit/kihon/structured-edit.md`  
+> **Canonical (portable anchor rule):** [structured-edit.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/kihon/structured-edit.md) in the zanshin kit  
 > Invoked: `/kihon edit`
 
 ## Field Notes — Python safety net

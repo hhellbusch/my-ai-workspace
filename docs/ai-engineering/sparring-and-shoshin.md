@@ -98,7 +98,7 @@ If you're new to these ideas and want to go further:
 | For | Read |
 |---|---|
 | The shoshin rule as implemented in this workspace | [AGENTS.md](../../AGENTS.md) (Session Awareness / Shoshin sections) |
-| The `/spar` command definition | [`.cursor/commands/spar.md`](../../submodules/zanshin-pi-extension/skills/spar/SKILL.md) |
+| The `/spar` command definition | [`.cursor/commands/spar.md`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/spar/SKILL.md) |
 | A real instance of sparring finding an assumption, not just a bug | [When Sparring Finds the Assumption, Not Just the Bug](../case-studies/spar-finds-the-assumption.md) |
 | A real instance of AI operating on stale context mid-session | [When AI Ignores Changes Made by Other Sessions](../case-studies/stale-context-in-long-sessions.md) |
 | What shoshin means for AI ego and validation traps | [Ego, AI, and the Zen Antidote](../philosophy/ego-ai-and-the-zen-antidote.md) |

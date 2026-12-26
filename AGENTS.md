@@ -1,6 +1,6 @@
 # Field Notes — Workspace Context
 
-> Loaded every session, so it stays under 1,000 words (`scripts/check-agents-size.sh`). It holds only what is specific to this repo. General working discipline is the zanshin kit's: `submodules/zanshin-pi-extension/kit/WORKING-STYLE.md`. Commands are skills in `.agents/skills/<name>/SKILL.md`; reference detail is in `rules/`.
+> Loaded every session, so it stays under 1,000 words (`scripts/check-agents-size.sh`). It holds only what is specific to this repo. General working discipline is the zanshin kit's: [WORKING-STYLE.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/WORKING-STYLE.md), installed as a [plugin](.agents/skills/README.md#portable-core-reference--zanshin-kit). Commands are skills in `.agents/skills/<name>/SKILL.md`; reference detail is in `rules/`.
 
 ## Identity
 
