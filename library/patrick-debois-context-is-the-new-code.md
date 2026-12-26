@@ -19,7 +19,6 @@ review:
 - **Channel:** AI Engineer
 - **URL:** https://www.youtube.com/watch?v=bSG9wUYaHWU
 - **Duration:** 27:05
-- **Transcript:** [cached](../research/ingest-queue/sources/context-is-the-new-code-patrick-debois-tessl.md)
 
 ---
 

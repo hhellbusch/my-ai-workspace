@@ -8,9 +8,9 @@
 
 ---
 
-| ref_id | url | status | file | notes |
-| --- | --- | --- | --- | --- |
-| ref-01 | https://www.youtube.com/watch?v=uUForkn00mk | fetched | sources/ref-01-transcript.md | Full transcript, 933 segments, 32:16 duration. Fetched 2026-04-18 via youtube-transcript-api. |
+| ref_id | url | status | notes |
+| --- | --- | --- | --- |
+| ref-01 | https://www.youtube.com/watch?v=uUForkn00mk | fetched | Full transcript, 933 segments, 32:16 duration. Fetched 2026-04-18 via youtube-transcript-api. |
 
 ---
 

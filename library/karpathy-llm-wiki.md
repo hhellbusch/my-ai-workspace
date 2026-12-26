@@ -64,7 +64,7 @@ Without the schema, the LLM drifts — it forgets to cross-link, creates duplica
 
 | LLM Wiki Layer | This Workspace |
 |---------------|----------------|
-| `raw-sources/` | `research/*/sources/` — verbatim transcripts and fetched articles |
+| `raw-sources/` | `research/*/sources/` — verbatim transcripts and fetched articles (kept outside this public repo: other people's texts) |
 | `wiki/` | `library/` — enriched entries; the synthesized layer |
 | `schema/` | `CLAUDE.md` cross-linking rules + library entry template + `library/log.md` |
 | `ingest` operation | `/reference add` + gather-sources workflow |

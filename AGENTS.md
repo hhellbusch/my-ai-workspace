@@ -74,7 +74,7 @@ After substantive output (the author's voice, a plan, a design), ask "Does this 
 
 - `devops/`: technical reference by product. Troubleshooting goes in `devops/{product}/troubleshooting/`, never `docs/`.
 - `docs/`: essays, guides and case studies.
-- `research/`: raw sources and analysis, in `research/{topic}/`, never `docs/`. Conventions: `rules/research.md`.
+- `research/`: notes and analysis, in `research/{topic}/`, never `docs/`. Fetched texts are other people's and stay out of git: `rules/research.md`.
 - `library/`: the wiki that `research/` feeds.
 - `.planning/`: briefs and handoffs. `rules/`: reference rules, including shell, structured edits and [Red Hat doc links](rules/red-hat-docs-links.md).
 - `presentations/` (slides), `examples/` (scripts the essays cite), `sessions/` (session extracts), `docs-site/` (site assets), `scripts/`, `tests/`.

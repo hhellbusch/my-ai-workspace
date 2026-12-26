@@ -8,11 +8,11 @@
 
 ## Sources
 
-| ref_id | url | status | file | notes |
-| --- | --- | --- | --- | --- |
-| ref-01 | https://www.youtube.com/watch?v=am_oeAoUhew | fetched | sources/harness-engineering-how-to-build-software-when-humans-steer-agents-execute-ryan-.md | Ryan Lopopolo, OpenAI — Harness Engineering keynote + Q&A — AI Engineer London |
-| ref-02 | https://www.youtube.com/watch?v=rmvDxxNubIg | fetched | sources/no-vibes-allowed-solving-hard-problems-in-complex-codebases-dex-horthy-humanlaye.md | Dex Horthy, HumanLayer — No Vibes Allowed — AI Engineer London |
-| ref-03 | https://www.youtube.com/watch?v=96jN2OCOfLs | fetched | sources/andrej-karpathy-from-vibe-coding-to-agentic-engineering.md | Andrej Karpathy — From Vibe Coding to Agentic Engineering — Sequoia Capital interview |
+| ref_id | url | status | notes |
+| --- | --- | --- | --- |
+| ref-01 | https://www.youtube.com/watch?v=am_oeAoUhew | fetched | Ryan Lopopolo, OpenAI — Harness Engineering keynote + Q&A — AI Engineer London |
+| ref-02 | https://www.youtube.com/watch?v=rmvDxxNubIg | fetched | Dex Horthy, HumanLayer — No Vibes Allowed — AI Engineer London |
+| ref-03 | https://www.youtube.com/watch?v=96jN2OCOfLs | fetched | Andrej Karpathy — From Vibe Coding to Agentic Engineering — Sequoia Capital interview |
 
 ---
 

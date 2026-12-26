@@ -187,7 +187,7 @@ printf '# Transcript: Clip\n\n- **Channel:** Chan\n- **URL:** https://example.co
 blocked "a stub needs a speaker; the channel is not assumed" "missing in flags: speaker" \
   ingest clip --transcript research/topic/sources/clip.md --wing devops --tags a
 passes "a stub is written from a transcript" ingest clip --transcript research/topic/sources/clip.md --speaker Lee --wing devops --tags a
-if grep -qF '[cached](../research/topic/sources/clip.md)' library/clip.md; then ok "stub links the transcript"; else nope "stub: $(cat library/clip.md)"; fi
+if grep -qF 'https://example.com/c' library/clip.md && ! grep -qF 'sources/' library/clip.md library/log.md; then ok "stub links the original, not our copy"; else nope "stub: $(cat library/clip.md)"; fi
 before="$(cat library/*.md | cksum)"
 blocked "an unknown wing is refused" "no '### \`nope\`' section" ingest other --title T --speaker S --url u --wing nope --tags a
 passes "dry run succeeds" ingest other --title T --speaker S --url u --wing devops --tags a --dry-run

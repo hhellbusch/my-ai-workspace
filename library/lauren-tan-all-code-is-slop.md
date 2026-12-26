@@ -21,7 +21,6 @@ review:
 - **Published:** 2026-11-14
 - **Duration:** 17:16
 - **Links from the description:** [x.com/poteto](https://x.com/poteto), [github.com/poteto](https://github.com/poteto), [pstack](https://github.com/cursor/plugins/tree/main/pstack)
-- **Transcript:** [cached](../research/lauren-tan-all-code-is-slop/sources/all-code-is-slop-except-mine.md)
 
 ---
 

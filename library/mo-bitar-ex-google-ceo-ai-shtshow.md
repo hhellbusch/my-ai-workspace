@@ -18,7 +18,6 @@ review:
 - **Speaker:** Mo Bitar (Standard Notes founder)
 - **URL:** https://www.youtube.com/watch?v=XSxki8gaWHk
 - **Duration:** 6:42
-- **Transcript:** [cached](../research/ingest-queue/sources/ex-google-ceo-just-exposed-the-whole-ai-shtshow.md)
 
 ---
 

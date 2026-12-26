@@ -9,9 +9,9 @@
 
 ## Sources
 
-| ref_id | status | path | notes |
+| ref_id | status | original | notes |
 |---|---|---|---|
-| ref-01 | fetched | [sources/fixing-the-pr-bottleneck-matt-pocock-aihero.md](sources/fixing-the-pr-bottleneck-matt-pocock-aihero.md) | 594 segments via fetch-transcript.py |
+| ref-01 | fetched | [YouTube](https://www.youtube.com/watch?v=LlgiOCmFG_w) | 594 segments via fetch-transcript.py |
 
 ## Claims extracted (for evaluation)
 

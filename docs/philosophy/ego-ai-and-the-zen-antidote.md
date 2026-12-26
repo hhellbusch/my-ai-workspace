@@ -176,12 +176,12 @@ The practical mitigations from *The Shift* work better when they're built on thi
 
 ## Sources and References
 
-This essay draws from the following research and reference material cached in the repository:
+This essay draws from the following research and reference material:
 
 | Source | What it contributed |
 |---|---|
-| [Shi Heng Yi transcript](../../research/zen-karate-philosophy/sources/they-betrayed-me---master-shi-heng-yi-explains-the-true-cost-of-success-shaolin-.md) | Ego as "a collection of thoughts," the antenna/hooking metaphor, identity and letting go |
-| [Jesse Enkamp — Mushin and Mindfulness](../../research/zen-karate-philosophy/sources/karatebyjesse-mushin-mindfulness.md) | Funakoshi's "empty of selfishness" quote, mushin as readiness not vacancy, silence as antidote |
+| [Shi Heng Yi interview](https://www.youtube.com/watch?v=lPYnh357tLg) | Ego as "a collection of thoughts," the antenna/hooking metaphor, identity and letting go |
+| [Jesse Enkamp — Mushin and Mindfulness](https://www.karatebyjesse.com/musings-on-mushin-karates-equivalent-of-mindfulness/) | Funakoshi's "empty of selfishness" quote, mushin as readiness not vacancy, silence as antidote |
 | [The Shift — sections 5-7](../ai-engineering/the-shift.md) | The sycophancy problem, ego reinforcement, practical mitigations table |
 | [Thread 14: Ego, AI, and the Zen Antidote](../../.planning/zen-karate/threads.md) | The ideation thread that became this essay |
 | [Curated reading list](../../research/zen-karate-philosophy/curated-reading.md) | Full annotated bibliography for the essay series |

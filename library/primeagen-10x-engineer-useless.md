@@ -18,7 +18,6 @@ review:
 - **Speaker:** ThePrimeagen reacting to an anonymous dev's video
 - **URL:** https://www.youtube.com/watch?v=_vB0PDzaa7I
 - **Duration:** 55:52
-- **Transcript:** [cached](../research/ingest-queue/sources/i-was-a-10x-engineer-now-im-useless-prime-reacts.md)
 
 ---
 

@@ -19,7 +19,6 @@ review:
 - **Channel:** Hannah Fry (YouTube)
 - **URL:** https://www.youtube.com/watch?v=WnzR5aOElvw
 - **Duration:** 20:19
-- **Transcript:** [cached](../research/ingest-queue/sources/why-ai-agents-are-either-the-best-or-worst-thing-weve-ever-built.md)
 - **Features:** Philosopher Nicklas Lundblad on agency scarcity
 
 ---

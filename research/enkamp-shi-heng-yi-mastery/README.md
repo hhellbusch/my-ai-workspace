@@ -28,7 +28,6 @@ Both speakers appear independently in the zen-karate essay research (`research/z
 |---|---|
 | `assessment.md` | Full confidence-rated assessment with overall quality verdict |
 | `manifest.md` | Source tracking |
-| `sources/` | Fetched transcript |
 | `findings/` | Per-batch analysis |
 
 ## Feeds Into

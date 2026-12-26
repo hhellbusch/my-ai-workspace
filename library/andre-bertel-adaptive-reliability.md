@@ -98,7 +98,7 @@ Asai Tetsuhiko (1935–2006) trained under Nakayama Masatoshi at Takushoku Unive
 **Overall source quality:** Medium-High. A 7-minute seminar excerpt — conceptually dense but brief. Bertel is a credible practitioner (trained directly under Asai) but less widely known than the project's other primary sources. The "adaptive reliability" concept is the unique contribution; the rest reinforces existing material from different angles.
 
 ## Sources
-- Transcript: [`research/zen-karate-philosophy/sources/andré-bertel-karate-adaptive-reliability.md`](../research/zen-karate-philosophy/sources/andré-bertel-karate-adaptive-reliability.md)
+- Video: https://www.youtube.com/watch?v=MX-ZulxpwCs
 - André Bertel's blog: https://andrebertel.blogspot.com/ (not fetched)
 
 ---

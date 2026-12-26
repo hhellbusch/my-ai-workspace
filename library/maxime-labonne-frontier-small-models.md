@@ -19,7 +19,6 @@ review:
 - **Channel:** AI Engineer
 - **URL:** https://www.youtube.com/watch?v=fLUtUkqYHnQ
 - **Duration:** 19:56
-- **Transcript:** [cached](../research/ingest-queue/sources/everything-i-learned-training-frontier-small-models-maxime-labonne-liquid-ai.md)
 
 ---
 

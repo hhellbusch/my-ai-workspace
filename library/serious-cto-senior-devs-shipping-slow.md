@@ -17,7 +17,6 @@ review:
 
 - **URL:** https://www.youtube.com/watch?v=bNKRiN86cho
 - **Duration:** 3:52
-- **Transcript:** [cached](../research/ingest-queue/sources/why-senior-devs-keep-shipping-slow-and-how-to-stop.md)
 
 ---
 

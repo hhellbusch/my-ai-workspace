@@ -19,7 +19,6 @@ review:
 - **Channel:** AI Engineer (Paris)
 - **URL:** https://www.youtube.com/watch?v=LlgiOCmFG_w
 - **Duration:** 22:35
-- **Transcript:** [cached](../research/matt-pocock-fixing-pr-bottleneck/sources/fixing-the-pr-bottleneck-matt-pocock-aihero.md)
 - **Assessment:** [research assessment](../research/matt-pocock-fixing-pr-bottleneck/assessment.md)
 
 ---

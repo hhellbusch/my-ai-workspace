@@ -40,38 +40,21 @@ directory, declare its purpose, and say where the output went.
 
 | Subdir | Contents |
 |--------|----------|
-| `sources/` | Raw fetched content — scraped pages, transcripts, downloaded docs. Used to inform writing. **Not linked from articles or library entries.** Save as `.txt`, not `.md` (see below). |
+| `sources/` | Raw fetched content: scraped pages, transcripts, downloaded docs. **On your disk only; git ignores it** (see below). |
 | `findings/` | Intermediate analysis — notes, excerpts, structured summaries from sources. |
 
 Do not use `resources/` — that name is ambiguous between "things I read" and
 "things a reader would use." Use `sources/` for raw material.
 
-### Save fetched sources as `.txt`, not `.md`
+### Fetched texts stay out of this repository
 
-The `fetch-sources.py` script saves fetched content as `.md` by default. **Rename
-fetched files to `.txt` before committing.** This prevents the `relative-link-guard`
-from scanning web-relative URLs in scraped content (e.g. `/en/products`,
-`install-guide.html`) and generating false positives.
+Articles, transcripts and scraped docs are other people's texts, and this
+repository is public. `.gitignore` keeps `research/**/sources/` out of it; never
+force-add a file there. Keep a copy you want to find again in a private folder.
 
-```bash
-# After fetching
-cd research/<topic>/sources/
-for f in *.md; do mv "$f" "${f%.md}.txt"; done
-```
-
-The `.txt` extension signals clearly that this is raw scraped material, not
-authored markdown. Internal links in scraped content are relative to the source
-website's domain — they are not repository-relative paths.
-
-### Sources are working copies, not edit logs
-
-`sources/` holds material used while writing — cleaned up as needed before
-commit, but not annotated with how it got that way.
-
-Put provenance, scrubbing notes, and editing context in `research/<topic>/README.md`
-or `findings/`. Do not document the preparation process inside the source file
-itself. The drawer holds the working copy; the README and findings hold the
-workshop notes.
+What does get committed: the original address of every source (`manifest.md` or
+the topic's `README.md`), and what you made of it (`findings/`, `assessment.md`),
+quotes included. Provenance and editing context go there too.
 
 ---
 
@@ -85,15 +68,9 @@ to the **original source URL**, not a local copy under `research/sources/`.
 ✗ [GPU Driver Upgrades](../../research/<topic>/sources/<scraped-file>.md)
 ```
 
-**Rationale:** Local copies of external content become stale and are not
-human-readable in the way the original is. Readers following a reference
-expect the canonical source, not a scraper artifact. The local copy served
-its purpose during writing; it doesn't need to survive into the published
-reference.
-
-**Exception:** Transcripts of videos or podcasts that have no stable URL
-(YouTube auto-captions, private recordings) may live in `sources/` and be
-linked from library entries when there is no better canonical form.
+A reader expects the original, not a scraped copy. When a source has no address
+(a private recording, a page that is gone), say so in plain words instead of
+linking a copy.
 
 ---
 
@@ -121,8 +98,6 @@ research directly produces a `docs/` essay. When that happens:
 
 - Link the article from the research directory's README as the output
 - The article is the finding — an `assessment.md` is not required
-- Sources stay in `research/<topic>/sources/` as working material, not as
-  article references (see "Linking" above)
 
 ---
 
@@ -131,6 +106,6 @@ research directly produces a `docs/` essay. When that happens:
 | Stage | What to do |
 |-------|-----------|
 | Starting | Create `research/<topic>/README.md` with purpose and status = "In progress" |
-| During | Put raw fetched content in `sources/`. Keep notes in `findings/`. |
+| During | Put raw fetched content in `sources/` (not committed). Keep notes in `findings/`. |
 | Finishing | Write the output (library entry or docs article). Update README: status = "Complete", output = link. |
-| Cleanup | Remove dead-weight sources (nav-only scrapes, wrong-platform content, exact duplicates). Move operational artifacts to `devops/`. |
+| Cleanup | Move operational artifacts to `devops/`. |

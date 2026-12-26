@@ -3,7 +3,7 @@
 **Sources analyzed:** ref-08, ref-12, ref-20, ref-21, ref-27  
 **Date:** 2026-04-17
 
-*AI disclosure: This verification batch was produced with AI assistance; claims were checked only against the captured source files in `research/openshift-ai-llm-deployment/sources/`.*
+*AI disclosure: This verification batch was produced with AI assistance; claims were checked only against local copies of the sources in the [manifest](../manifest.md).*
 
 ---
 

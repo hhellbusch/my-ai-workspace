@@ -4,8 +4,8 @@
 **Status:** Complete
 **Output:** [library entry](../../library/lauren-tan-all-code-is-slop.md)
 
-| Source | Transcript |
+| Source | Original |
 |---|---|
-| Lauren Tan (poteto), AI Engineer, 2026-11-14 | [sources/all-code-is-slop-except-mine.md](sources/all-code-is-slop-except-mine.md) |
+| Lauren Tan (poteto), AI Engineer, 2026-11-14 | [YouTube](https://www.youtube.com/watch?v=O_zcc6Xl12g) |
 
 Auto-captions garble the product name. The video description says Grok Bot; the captions also say Graph Bot, Grabot, Growth Bot, and Gulp bot. Dune, pstack, TLA+, Lean, and Bombadil are stable.

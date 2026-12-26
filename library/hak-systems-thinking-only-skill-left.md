@@ -18,7 +18,6 @@ review:
 - **Speaker:** Hak (founder, AgentiveStack)
 - **URL:** https://www.youtube.com/watch?v=7zCsfe57tpU
 - **Duration:** 22:08
-- **Transcript:** [cached](../research/ingest-queue/sources/is-this-the-only-skill-left.md)
 
 ---
 

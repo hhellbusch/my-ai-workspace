@@ -7,7 +7,6 @@
 - **URL:** https://www.youtube.com/watch?v=uUForkn00mk
 - **Duration:** 32:16
 - **Published:** 2026
-- **Transcript:** `research/miessler-single-da-thesis/sources/ref-01-transcript.md`
 - **Assessment:** `research/miessler-single-da-thesis/assessment.md`
 
 ## What This Is
