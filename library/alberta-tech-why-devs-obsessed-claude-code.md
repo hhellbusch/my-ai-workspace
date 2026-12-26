@@ -63,7 +63,7 @@ Claude Code was #1 on Terminal Bench when it launched (June 2025 — first avail
 
 ## Sources
 
-- Transcript: `research/ai-tooling/why-devs-are-obsessed-with-claude-code.md`
+- Video: https://www.youtube.com/watch?v=LACyqdAfnaw
 - Related: [Ryan Lopopolo — Harness Engineering](ryan-lopopolo-harness-engineering.md) (the harness is the multiplier)
 - Related: [Simon Scrapes — Claude Code Memory Systems](simon-scrapes-claude-code-memory-systems.md) (dream mode → Level 1 memory)
 - Related: [MemPalace](mempalace.md) (pre-compression hook for the same problem dream mode addresses)
