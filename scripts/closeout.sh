@@ -86,21 +86,6 @@ else
 fi
 unpushed
 
-if [[ -f .gitmodules ]]; then
-  hdr "Submodules"
-  while IFS= read -r sm; do
-    [[ -n "$sm" ]] || continue
-    if ! git -C "$sm" rev-parse --git-dir >/dev/null 2>&1 ||
-       [[ "$(git -C "$sm" rev-parse --show-toplevel 2>/dev/null)" != "$ROOT/$sm" ]]; then
-      echo "-- $sm: not initialised"; continue
-    fi
-    echo "-- $sm"
-    s="$(git -C "$sm" status --porcelain)"
-    if [[ -n "$s" ]]; then echo "  uncommitted:"; sed 's/^/    /' <<<"$s"; else echo "  uncommitted: none"; fi
-    (cd "$sm" && unpushed)
-  done < <(git config -f .gitmodules --get-regexp '^submodule\..*\.path$' | awk '{print $2}')
-fi
-
 # ---------- 3. URLs ----------
 hdr "GitHub URLs"
 RURL="$(git remote get-url "$REMOTE" 2>/dev/null || true)"

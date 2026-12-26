@@ -15,7 +15,7 @@ Inversion / anti-goals for this workspace. Follow the portable core; ground goal
 
 ## Core process
 
-Read and follow **`submodules/zanshin-pi-extension/skills/kaeshi/SKILL.md`** in full.
+Follow the zanshin kit's `kaeshi` skill in full (`zanshin:kaeshi` in Claude Code). If the kit is not installed, read [its SKILL.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/kaeshi/SKILL.md).
 
 ## Workspace grounding
 

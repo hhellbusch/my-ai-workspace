@@ -6,7 +6,7 @@ set -euo pipefail
 # Usage:
 #   ./scripts/new-work-branch.sh <type> <topic> [--from <base-branch>]
 # Example:
-#   ./scripts/new-work-branch.sh docs paude-bootstrap-guide
+#   ./scripts/new-work-branch.sh docs vault-bootstrap-guide
 
 usage() {
   cat <<'EOF'
@@ -17,8 +17,8 @@ Allowed types:
   feature | experiment | docs | fix
 
 Examples:
-  ./scripts/new-work-branch.sh docs paude-bootstrap-guide
-  ./scripts/new-work-branch.sh feature env-check-enhancements --from main
+  ./scripts/new-work-branch.sh docs vault-bootstrap-guide
+  ./scripts/new-work-branch.sh feature link-check-enhancements --from main
 EOF
 }
 

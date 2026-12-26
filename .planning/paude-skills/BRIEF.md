@@ -59,5 +59,5 @@ We have narrative docs (`docs/ai-engineering/paude-getting-started.md`) and a ha
 - [SKILLS-SPEC.md](SKILLS-SPEC.md) — detailed requirements per skill
 - [docs/ai-engineering/paude-getting-started.md](../../docs/ai-engineering/paude-getting-started.md)
 - [rules/git-worktrees.md](../../rules/git-worktrees.md)
-- [rules/submodule-workflow.md](../../rules/submodule-workflow.md)
+- [rules/submodule-workflow.md](https://github.com/hhellbusch/my-ai-workspace/blob/17977a930c4d54e64bf86a44f02e3e7e5a1d13c4/rules/submodule-workflow.md)
 - [.planning/paude-integration/BRIEF.md](../paude-integration/BRIEF.md)

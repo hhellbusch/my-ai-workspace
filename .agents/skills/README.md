@@ -97,9 +97,8 @@ Skill-authoring helpers (`create-agent-skills`, etc.) live in the harness instal
 
 The [Zanshin working discipline kit](https://github.com/hhellbusch/zanshin-pi-extension) is the portable core of reasoning frameworks, adversarial review, and session discipline. It ships as a separate package:
 
-- **Repo:** `submodules/zanshin-pi-extension/`
-- **Kit docs:** `kit/WORKING-STYLE.md`, `kit/STYLE.md`
-- **Skills:** `submodules/zanshin-pi-extension/skills/` (not copied into this workspace)
+- **Kit docs:** [WORKING-STYLE.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/WORKING-STYLE.md), [STYLE.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/STYLE.md)
+- **Skills:** [`skills/`](https://github.com/hhellbusch/zanshin-pi-extension/tree/main/skills) (not copied into this workspace)
 
 ### Available in the kit (not duplicated here)
 
@@ -115,18 +114,17 @@ The [Zanshin working discipline kit](https://github.com/hhellbusch/zanshin-pi-ex
 
 Design interrogation (`/grill-me`) is **not** in the kit — install [Matt Pocock's skills](https://github.com/mattpocock/skills) separately (`claude plugins install mattpocock-skills` or `npx skills add mattpocock/skills`).
 
-To use zanshin-kit skills in this workspace:
+The skills here that extend the kit need it installed, or they read it from GitHub:
 
 ```bash
-# Add to Cursor / Claude Code / Copilot CLI
-/skills add /path/to/zanshin-pi-extension/skills/
+# Claude Code
+claude plugin install zanshin --marketplace hhellbusch/zanshin-pi-extension
+
+# Pi
+pi install git:https://github.com/hhellbusch/zanshin-pi-extension.git
 ```
 
-Or install as a Pi extension:
-
-```bash
-pi install git:git@github.com:hhellbusch/zanshin-pi-extension.git
-```
+For Codex and Cursor, see the kit's [install section](https://github.com/hhellbusch/zanshin-pi-extension#install).
 
 ## Tool-specific skills
 

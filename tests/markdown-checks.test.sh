@@ -136,17 +136,6 @@ elif [[ "$(grep -c '^BROKEN' <<<"$out")" == 4 ]]; then ok "broken links in each 
 else nope "broken links in each form are reported: $out"; fi
 reset
 
-# --- submodules that are not initialised, with an unreachable remote ---
-printf '[submodule "ext"]\n\tpath = submodules/ext\n\turl = /nonexistent/ext.git\n' >.gitmodules
-git update-index --add --cacheinfo "160000,$(git rev-parse HEAD),submodules/ext"
-echo 'See [ext](../../submodules/ext/README.md).' >>docs/track/one.md; git add .gitmodules docs
-mkdir -p submodules/ext
-if out="$(git commit -m sub 2>&1)" && grep -qF 'skipped 1 link(s) into submodules/ext' <<<"$out"; then
-  ok "an uninitialised submodule needs no network, and the skip is shown"
-else nope "uninitialised submodule: $out"; fi
-blocked "--ci does not skip submodule links" "submodules/ext" bash scripts/check-markdown-links.sh --ci
-reset
-
 # --- indexes ---
 page docs/track/new.md; git add .
 blocked "an unindexed docs page is blocked" "docs/track/new.md is not linked from docs/track/README.md" git commit -q -m new

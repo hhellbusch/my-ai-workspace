@@ -11,27 +11,22 @@ allowed-tools: Read Grep Glob Shell SemanticSearch
 # Craft — Invoked (Workspace)
 
 <objective>
-Apply engineering judgment lenses to code, diffs, or designs in this workspace. Follow the portable core process, then Field Notes–only conventions.
+Apply engineering judgment lenses to code, diffs, or designs in this workspace. Follow the portable core process, then the ordering below.
 </objective>
 
 ## Core process
 
-Read and follow **`submodules/zanshin-pi-extension/skills/craft/SKILL.md`** in full.
+Follow the zanshin kit's `craft` skill in full (`zanshin:craft` in Claude Code). If the kit is not installed, read [its SKILL.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/craft/SKILL.md).
 
-Full principle reference: **`submodules/zanshin-pi-extension/kit/ENGINEERING-PRINCIPLES.md`**.
+Full principle reference: [`kit/ENGINEERING-PRINCIPLES.md`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/ENGINEERING-PRINCIPLES.md).
 
-Artifact discipline (JBGE, TAGRI): **`submodules/zanshin-pi-extension/kit/AGILE-ARTIFACT-DISCIPLINE.md`**.
+Artifact discipline (JBGE, TAGRI): [`kit/AGILE-ARTIFACT-DISCIPLINE.md`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/AGILE-ARTIFACT-DISCIPLINE.md).
 
 Basics (kihon): kit loads **`kit/kihon/`** when relevant — or run `/kihon <domain>`. Stance map: **`kit/DESIGN-PHILOSOPHY.md`**.
 
 When reviewing pipelines or Ansible/Helm that have grown control flow or a flag forest, craft lenses **orchestration vs program** and **convention over configuration** (omakase) apply.
 
-## Workspace-only conventions
-
-| Area | Convention |
-|---|---|
-| Submodule edits | Commit inside submodule, update parent SHA — see `rules/submodule-workflow.md` |
-| Extension source | ASCII-safe comments — see `submodules/zanshin-pi-extension/docs/CODING-CONVENTIONS.md` |
+## Which review when
 
 Portable kihon forms live in the kit (`kit/kihon/`), not in `rules/` forks.
 

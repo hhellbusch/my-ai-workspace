@@ -13,7 +13,7 @@ Deliberately bring beginner's mind to the foreground for this workspace. Follow 
 
 ## Core process
 
-Read and follow **`submodules/zanshin-pi-extension/skills/shoshin/SKILL.md`** in full. That file is authoritative for the invoked workflow (collaborative assumption-surfacing, questions before building).
+Follow the zanshin kit's `shoshin` skill in full (`zanshin:shoshin` in Claude Code). If the kit is not installed, read [its SKILL.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/shoshin/SKILL.md). It is authoritative for the invoked workflow (collaborative assumption-surfacing, questions before building).
 
 ## Workspace artifacts
 

@@ -9,6 +9,7 @@ review:
 > **Status:** In progress — being written from first-hand exploration. Sections marked `[pending]` are not yet written.
 > **Source:** Paude v0.20.0a2+ · [github.com/hhellbusch/paude](https://github.com/hhellbusch/paude/tree/feature/wait-and-prompt-file) · Fedora Linux / Podman
 > **Fork of:** [github.com/bbrowning/paude](https://github.com/bbrowning/paude) — adds `paude wait`, `--prompt-file`, Pi agent, and GitHub Copilot agent
+> **Paths:** Written when the paude repo was a submodule here. `submodules/paude`, `scripts/env-check.sh` and the `paude-*` skills are in [the repo as it was then](https://github.com/hhellbusch/my-ai-workspace/tree/17977a930c4d54e64bf86a44f02e3e7e5a1d13c4); today, clone [paude](https://github.com/hhellbusch/paude) on its own.
 
 Paude runs AI coding agents (Claude Code, Gemini CLI, Cursor CLI, Pi, GitHub Copilot, and a browser-based gateway runtime) in isolated, network-filtered containers with git-based sync. You push your code in, assign a task, disconnect, and pull the output back as a branch when the agent is done. The value is parallelism and isolation — the agent runs without you watching, and you review a diff rather than a live session.
 
