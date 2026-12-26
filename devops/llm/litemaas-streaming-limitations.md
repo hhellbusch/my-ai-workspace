@@ -52,7 +52,7 @@ A model that reasons silently and produces bad output gives you less to work wit
 
 - BACKLOG.md: "RHOAI LiteLLM: enable `reasoning_content` in streaming for Qwen3" — technical detail, action item
 - BACKLOG.md: "paude-proxy thinking relay — surface Qwen3 reasoning in Pi UI" — workaround design
-- `submodules/pi-openai-compat/index.ts` — `thinkingFormat: "qwen-chat-template"` (already correct)
+- [pi-openai-compat `index.ts`](https://github.com/hhellbusch/pi-openai-compat/blob/main/index.ts) — `thinkingFormat: "qwen-chat-template"` (already correct)
 - `git-projects/pi-mono/packages/ai/src/providers/openai-completions.ts` lines 258–299 — stream parser that handles `reasoning_content`
 
 ---

@@ -94,11 +94,7 @@ Practical, runnable examples and troubleshooting guides for infrastructure and p
 
 **Read on GitHub or the site** — essays and case studies are written for external readers. Any file link works standalone on GitHub; the [docs site](https://hhellbusch.github.io/my-ai-workspace/) adds search and sidebar navigation across `devops/` and `docs/`.
 
-**Clone with submodules** — this repo vendors the [Zanshin Pi extension](https://github.com/hhellbusch/zanshin-pi-extension) and other submodules under `submodules/` (working discipline lives under `submodules/zanshin-pi-extension/kit/`). After `git clone`, run:
-
-```bash
-git submodule update --init --recursive
-```
+**Related repos stand on their own** — a plain `git clone` of this repo is complete. The tools it writes about are installed or cloned separately: the [zanshin kit](https://github.com/hhellbusch/zanshin-pi-extension) (working discipline, for Claude Code, Codex, Cursor and Pi), [lid-pi-extension](https://github.com/hhellbusch/lid-pi-extension), [pi-openai-compat](https://github.com/hhellbusch/pi-openai-compat) and [pi-anthropic-vertex](https://github.com/hhellbusch/pi-anthropic-vertex).
 
 **Share specific pieces** — individual `docs/` files are the primary sharing unit. Sharing a direct GitHub link to an essay or case study is the intended workflow.
 

@@ -38,14 +38,14 @@ From the chart directory: `helm lint .` and `helm template test-release . -f ci/
 ### Zanshin Kit — Phase 3 scope definition: cross-linking and backlog capture
 - **Product:** meta / tooling
 - **Context:** Deferred train of thought from 2026-04-21. Two behaviors present in Field Notes rules but absent from the kit were flagged for possible inclusion: (1) cross-linking in portable form — when creating a new file, add it to relevant README/index; when renaming, update markdown links; verify external URLs before committing; link named files on first mention; (2) backlog capture — when user defers something, write it to BACKLOG.md immediately; create with standard sections if none exists; commit separately with `backlog:` prefix. Questions to settle before writing: always-on or invoke-only for each? Phase 3 addition (clean record) or revised BRIEF? Document growth is a known risk (Phase 2 ROADMAP). Also pending: assess whether spar output quality in the kit matches the source — separate concern, see adjacent backlog item.
-- **Links:** `submodules/zanshin-pi-extension/kit/WORKING-STYLE.md`, `.planning/zanshin-kit/BRIEF.md`, `.planning/zanshin-kit/ROADMAP.md`
+- **Links:** [WORKING-STYLE.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/WORKING-STYLE.md), `.planning/zanshin-kit/BRIEF.md`, `.planning/zanshin-kit/ROADMAP.md`
 - **Added:** 2026-04-21
 
 
 ## Up Next
 
 ### Review zanshin-pi-extension — simplify and drop what's unused
-- **Product:** submodules/zanshin-pi-extension (+ AGENTS.md, which treats its `kit/` as canonical L0)
+- **Product:** [zanshin-pi-extension](https://github.com/hhellbusch/zanshin-pi-extension) (+ AGENTS.md, which treats its `kit/` as canonical L0)
 - **Context:** Built out long ago; revisiting pi now that a local model works (2026-12-24: Qwen4-35B-A3B on llama.cpp ROCm, pi via `local/qwen4-35b-a3b` — see the local-LLM journal on `experiment/local-llm-qwen4`). Goal: simplify and drop commands, kit docs, and prompt injections that aren't earning their keep.
 - **A concrete criterion:** on the local model every token pi's extensions add to the system prompt is paid on each cold first turn (~1,000 tok/s prefill on ROCm; prefix cache covers later turns). Measure what each zanshin piece injects (`pi` session token counts with and without the package), list which commands were actually used (session history), then cut or merge. Pairs with the "Workspace architecture for local LLM efficiency" item below.
 - **Watch:** AGENTS.md links many `kit/` files as canonical — removals need a matching AGENTS.md pass.
@@ -196,7 +196,7 @@ From the chart directory: `helm lint .` and `helm template test-release . -f ci/
 ### RHOAI LiteLLM: enable `reasoning_content` in streaming for Qwen3
 - **Product:** paude / pi-openai-compat / RHOAI
 - **Context:** Qwen3.6-35B-A3B thinking mode works in non-streaming (full `reasoning_content` returned) but LiteLLM strips it from streaming responses entirely — the model reasons (visible as a delay before first token), but Pi never sees the chain because Pi uses streaming exclusively. Root cause: LiteLLM can't extract `<think>...</think>` tags mid-stream and discards them rather than buffering. Newer LiteLLM versions (post ~1.67) support `stream_options: {"include_reasoning": true}`. Pi's thinking panel **will work** as soon as the RHOAI LiteLLM instance is upgraded and this option is exposed. The pi-openai-compat extension already sends `thinkingFormat: "qwen-chat-template"` correctly — no extension changes needed.
-- **Action:** File a request with the RHOAI/LiteMaaS team to (a) confirm LiteLLM version and (b) enable streaming `reasoning_content` for Qwen3 models. Reference: `submodules/pi-openai-compat/index.ts` (thinkingFormat), `git-projects/pi-mono/packages/ai/src/providers/openai-completions.ts` (stream parser lines 258–299).
+- **Action:** File a request with the RHOAI/LiteMaaS team to (a) confirm LiteLLM version and (b) enable streaming `reasoning_content` for Qwen3 models. Reference: `index.ts` in [pi-openai-compat](https://github.com/hhellbusch/pi-openai-compat) (thinkingFormat), `git-projects/pi-mono/packages/ai/src/providers/openai-completions.ts` (stream parser lines 258–299).
 - **Added:** 2026-05-08
 
 ### Paude push gate — explicit SSH key grant/revoke
@@ -255,7 +255,7 @@ From the chart directory: `helm lint .` and `helm template test-release . -f ci/
 ### Shell strict mode — retrofit existing scripts
 - **Product:** devops / tooling
 - **Context:** `rules/shell-strict-mode.md` was added (2026-04-21) enforcing `#!/usr/bin/env bash` + `set -euo pipefail` on all `.sh`/`.bash` files. 7 existing scripts in `devops/argo/examples/scripts/` do not yet comply (pre-rule). Additional scripts also unchecked. Retrofit is low-risk but needs per-script review — some may be candidate for the intentional-exception pattern. No urgency; new scripts are covered by the rule.
-- **Links:** `submodules/zanshin-pi-extension/kit/kihon/shell.md` (canonical; `rules/shell-strict-mode.md` is a pointer), `devops/argo/examples/scripts/`
+- **Links:** [shell.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/kihon/shell.md) (canonical; `rules/shell-strict-mode.md` is a pointer), `devops/argo/examples/scripts/`
 - **Added:** 2026-04-21
 
 
@@ -453,9 +453,9 @@ From the chart directory: `helm lint .` and `helm template test-release . -f ci/
 ### Case study: curated corpus bias — invisible orientation from what was never included
 - **Product:** docs
 - **Context:** When an AI assistant synthesizes from a pre-selected corpus (e.g. NotebookLM fed Red Hat docs + Lenovo whitepapers), the output is fluent and internally consistent but structurally oriented by what the curator chose to include. The bias isn't in what the model does with the sources — it's in what sources were *never* in the room. The model can't notice an absence. The Jared Burck article is the triggering instance: architecturally accurate (the corpus had good architecture docs), economically optimistic (the corpus had vendor marketing but not the Braincuber counter-argument), maturity-blind (the corpus mixed GA and Tech Preview docs without that distinction). **Distinct from** [case study 9](docs/case-studies/context-stripped-citations.md) (*When the Source Says the Opposite of the Claim*) — that case has the source present but the conclusion stripped; this case has the counter-evidence absent from the start. See also: `research/openshift-ai-llm-deployment/assessment.md` (Finding 2, Finding 3 as exemplars).
-  - **Self-referential concern:** This workspace is also a curated corpus. The library is hand-selected. Research workspaces fetch sources from articles that already have a POV. AI enriches what's present. If the initial selection is advocacy-skewed, enrichment amplifies it invisibly. The [`shoshin` principles](AGENTS.md) (Session Awareness / Shoshin sections) and [`/spar`](submodules/zanshin-pi-extension/skills/spar/SKILL.md) command are partial mitigations — but they operate *within* the corpus, not on its composition. The honest question for any research or essay here: **what did we not include, and why?** The case study should surface that question as a named practice, not just a risk.
+  - **Self-referential concern:** This workspace is also a curated corpus. The library is hand-selected. Research workspaces fetch sources from articles that already have a POV. AI enriches what's present. If the initial selection is advocacy-skewed, enrichment amplifies it invisibly. The [`shoshin` principles](AGENTS.md) (Session Awareness / Shoshin sections) and [`/spar`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/spar/SKILL.md) command are partial mitigations — but they operate *within* the corpus, not on its composition. The honest question for any research or essay here: **what did we not include, and why?** The case study should surface that question as a named practice, not just a risk.
   - **Mitigation angle to document:** Adversarial corpus selection — deliberately sourcing opposing views before synthesis, not after; the "what is the strongest case against this?" prompt *before* drafting; the `/spar` command as post-hoc recovery vs. a pre-inclusion question as prevention.
-- **Links:** `docs/case-studies/context-stripped-citations.md`, `research/openshift-ai-llm-deployment/assessment.md`, `AGENTS.md` (Session Awareness / Shoshin sections), `submodules/zanshin-pi-extension/skills/spar/SKILL.md`
+- **Links:** `docs/case-studies/context-stripped-citations.md`, `research/openshift-ai-llm-deployment/assessment.md`, `AGENTS.md` (Session Awareness / Shoshin sections), [spar skill](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/spar/SKILL.md)
 - **Added:** 2026-04-20
 
 ### Case study: performed honesty — AI self-labels as honest while making unverified claims
@@ -665,18 +665,18 @@ From the chart directory: `helm lint .` and `helm template test-release . -f ci/
 
 ### Skill: Pi extension development workflow
 - **Product:** meta / tooling
-- **Context:** Pi extension development has a critical gap between the workspace (where code lives and changes) and the installed runtime (what Pi actually executes). The pattern that bites: commit changes in the workspace submodule → test in Pi → the footer/session-stats code is "right there" → but Pi loads from `~/.pi/agent/git/github.com/hhellbusch/<name>/`, a separate clone that may be behind. This is not just an openai-compat problem; any extension developer will hit it. Need a documented workflow and preferably a tool that detects staleness automatically.
+- **Context:** Pi extension development has a critical gap between the workspace (where code lives and changes) and the installed runtime (what Pi actually executes). The pattern that bites: commit changes in your clone → test in Pi → the footer/session-stats code is "right there" → but Pi loads from `~/.pi/agent/git/github.com/hhellbusch/<name>/`, a separate clone that may be behind. This is not just an openai-compat problem; any extension developer will hit it. Need a documented workflow and preferably a tool that detects staleness automatically.
 - **Key facts (learned 2026-05-13):**
   - Pi discovers extensions from installed packages via `PackageManager.resolve()` (clones to `~/.pi/agent/git/`)
-  - Workspace submodules are **never** loaded by Pi — they're dev workspace only
+  - A development clone is **never** loaded by Pi
   - An extension loads from its installed clone, not from wherever the latest code sits
   - If the installed clone is behind HEAD, all extension changes are invisible to Pi
   - Fix: `pi update <name>` or `pi update source` pulls latest into the git cache
-- **Ideal solution:** A Pi skill or command that checks `git log` of the workspace submodule against the installed clone and flags staleness on session start. Or better: a `pi install` variant that symlinks to the workspace instead of cloning fresh (useful for development). Alternatively, `pi install --local path` could link an existing directory instead of cloning.
+- **Ideal solution:** A Pi skill or command that checks `git log` of the development clone against the installed clone and flags staleness on session start. Or better: a `pi install` variant that symlinks to the workspace instead of cloning fresh (useful for development). Alternatively, `pi install --local path` could link an existing directory instead of cloning.
 - **Quick manual check for now:**
   ```bash
   git -C ~/.pi/agent/git/github.com/hhellbusch/<name> log --oneline -3
-  git -C submodules/<name> log --oneline -3
+  git -C <your-clone> log --oneline -3
   ```
 - **Links:** `devops/pi/README.md`, `.agents/skills/review/SKILL.md`
 - **Added:** 2026-05-13

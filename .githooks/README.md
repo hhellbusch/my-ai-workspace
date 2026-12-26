@@ -23,7 +23,7 @@ Then it runs:
 1. `python3 scripts/check-review-frontmatter.py --staged` — when markdown or a check script is staged
 2. `bash scripts/check-agents-size.sh --staged` — when `AGENTS.md` is staged; fails at 1,000 words or more
 3. `python3 scripts/check-indexes.py` — on every commit. Every `library/` entry is in `library/README.md`, `catalog.md` and `log.md`; every `research/` directory in `research/README.md`; every `docs/` page in its nearest `README.md`
-4. `bash scripts/check-markdown-links.sh` — on every commit, over all tracked markdown, because moving or deleting any file can break a link elsewhere. It needs no network: links into submodules you have not initialised are skipped with a notice. CI checks those too
+4. `bash scripts/check-markdown-links.sh` — on every commit, over all tracked markdown, because moving or deleting any file can break a link elsewhere. It needs no network
 
 The link, index and frontmatter checks read file contents from the working tree, not the staged version. If you stage part of a change, they can pass or fail on the part you left out; CI checks what was committed.
 
@@ -40,7 +40,7 @@ CI still runs the markdown checks on all pull requests and pushes to `main`, plu
 
 ## closeout.sh
 
-`scripts/closeout.sh` runs the checks, lists uncommitted changes and unpushed commits for the repo and each submodule, and prints GitHub URLs for files changed on the branch. `--push` pushes the current branch (setting an upstream if needed) and refuses on `main`/`master` or a diverged branch. It never commits.
+`scripts/closeout.sh` runs the checks, lists uncommitted changes and unpushed commits, and prints GitHub URLs for files changed on the branch. `--push` pushes the current branch (setting an upstream if needed) and refuses on `main`/`master` or a diverged branch. It never commits.
 
 Tests: `bash tests/publish-gate.test.sh` and `bash tests/markdown-checks.test.sh`.
 

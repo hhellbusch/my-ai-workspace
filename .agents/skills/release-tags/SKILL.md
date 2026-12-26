@@ -111,7 +111,7 @@ If `RELEASES.md` exists, append the new release sections and update the summary 
 
 **Compare links:** Tags in the summary table and release section headings should link to GitHub compare views. Derive the repo URL from `git remote get-url origin` (strip `.git`). Format: `[vYYYY-MM-DD](https://github.com/<org>/<repo>/compare/<prev>...<tag>)`. The first tag has no prior, so leave it unlinked with a note: `v2026-04-20 *(first tag — no prior compare)*`.
 
-For summaries, use the commit messages to infer the theme. Cluster commits by topic (e.g., "vGPU docs", "commit-guard", "submodule bumps", "skills migration") and write a one-line summary per cluster. Group clusters into a coherent theme paragraph.
+For summaries, use the commit messages to infer the theme. Cluster commits by topic (e.g., "vGPU docs", "commit-guard", "skills migration") and write a one-line summary per cluster. Group clusters into a coherent theme paragraph.
 
 #### Step 5: Commit
 
@@ -172,7 +172,7 @@ Format: `vYYYY-MM-DD` (e.g. `v2026-05-19`)
 
 - One tag per active day (not per session — days may span multiple sessions)
 - Days with no commits are skipped
-- Tags point to the **last commit** of the day, not necessarily the last commit before the next day (some days are just submodule bumps with no meaningful work)
+- Tags point to the **last commit** of the day, not necessarily the last commit before the next day
 - Existing tags are never overwritten without explicit confirmation
 
 ## How to Use Tags for Analysis
@@ -197,13 +197,3 @@ for t in $(git tag -l 'v2026-*' | sort); do
   printf "  %-16s %3d commits\n" "$t" "$count"
 done
 ```
-
-## Submodule Releases
-
-This skill tags the **root repo** only. Submodule commits are captured implicitly through the root's submodule pointer bumps. For submodule-level analysis:
-
-```bash
-git submodule foreach "git log --oneline v2026-05-12..v2026-05-13"
-```
-
-Submodule release tags are not managed by this skill (not every submodule has active daily work). If a submodule needs its own tags, create them manually with the same `vYYYY-MM-DD` convention.

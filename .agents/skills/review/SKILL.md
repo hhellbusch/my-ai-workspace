@@ -18,7 +18,7 @@ This command is read-only. It reports findings and asks for confirmation before 
 - Review frontmatter: `rules/review-tracking.md`
 - Automated frontmatter check: `scripts/check-review-frontmatter.py`
 - Publish gate (conflict markers, private denylist, secrets): `scripts/publish-gate.sh --staged`; the commit hook runs it too
-- Closeout (checks, uncommitted/unpushed across submodules, GitHub URLs, optional `--push`): `scripts/closeout.sh`
+- Closeout (checks, uncommitted/unpushed, GitHub URLs, optional `--push`): `scripts/closeout.sh`
 - Current changes: `git status`
 - Staged diff: `git diff --cached --stat`
 - Unstaged diff: `git diff --stat`
@@ -53,7 +53,7 @@ This command is read-only. It reports findings and asks for confirmation before 
    - Markdown files: check for title heading, no obvious structural issues
    - **Artifact discipline (TAGRI + JBGE)** — For new or substantially expanded markdown (not trivial README line edits):
      - **TAGRI:** Name the intended reader and the decision/action the doc enables. Flag if unclear or missing.
-     - **JBGE:** Flag sections that look like template fill, duplicate structure, or verbosity beyond context (skilled audience, high change likelihood → should be lighter). Reference: `submodules/zanshin-pi-extension/kit/AGILE-ARTIFACT-DISCIPLINE.md`
+     - **JBGE:** Flag sections that look like template fill, duplicate structure, or verbosity beyond context (skilled audience, high change likelihood → should be lighter). Reference: [AGILE-ARTIFACT-DISCIPLINE.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/AGILE-ARTIFACT-DISCIPLINE.md)
    - Config files: check for valid syntax if tooling is available
    - Shell scripts (`.sh`, `.bash`): verify strict mode header present — `#!/usr/bin/env bash` + `set -euo pipefail`. Flag missing headers as **"Missing shell strict mode"**. Exception: scripts with a comment explaining why strict mode is intentionally omitted are fine.
    - No secrets, credentials, or sensitive data (flag `.env`, `*secret*`, `*credential*`, `*password*`, `*token*` patterns in content)

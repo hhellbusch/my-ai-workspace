@@ -86,7 +86,7 @@ Quality erosion — conversation starters, not shaming:
 
 | Level | Path |
 |---|---|
-| **2–3** | [craft skill](../../../.agents/skills/craft/SKILL.md) · [ENGINEERING-PRINCIPLES](../../../submodules/zanshin-pi-extension/kit/ENGINEERING-PRINCIPLES.md) |
+| **2–3** | [craft skill](../../../.agents/skills/craft/SKILL.md) · [ENGINEERING-PRINCIPLES](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/ENGINEERING-PRINCIPLES.md) |
 | **3–4** | Root pre-commit · [/review skill](../../../.agents/skills/review/SKILL.md) |
 | **4** | [sparring-and-shoshin.md](../sparring-and-shoshin.md) · [branching rules](../../../rules/branching.md) merge discipline |
 | **5** | Periodic health — informal via craft/JBGE; no formal audit program in-repo |

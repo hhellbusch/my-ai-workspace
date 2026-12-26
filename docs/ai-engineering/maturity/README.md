@@ -37,7 +37,7 @@ All entries are **v2** — axis iteration with deck lineage, example evidence, o
 
 ### Floor vs ladder (zanshin kihon)
 
-**Kihon** (`submodules/zanshin-pi-extension/kit/kihon/`) = fixed forms that stop easy silent failure (shell strict mode, no secrets in git, behavior has a test). **Maturity levels** = assess where a team/service sits and pick the next step up. Kihon is roughly “exit level 0 / hold a thin floor” on overlapping axes — not a substitute for the 0–5 ladder. Do not grow kihon into maturity tables; do not treat axis L3+ as always-on kit forms.
+**Kihon** ([`kit/kihon/`](https://github.com/hhellbusch/zanshin-pi-extension/tree/main/kit/kihon) in the zanshin kit) = fixed forms that stop easy silent failure (shell strict mode, no secrets in git, behavior has a test). **Maturity levels** = assess where a team/service sits and pick the next step up. Kihon is roughly “exit level 0 / hold a thin floor” on overlapping axes — not a substitute for the 0–5 ladder. Do not grow kihon into maturity tables; do not treat axis L3+ as always-on kit forms.
 
 ---
 

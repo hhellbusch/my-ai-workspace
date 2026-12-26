@@ -15,7 +15,7 @@ Cut AI tells from a named draft. Follow the portable core, then this workspace's
 
 ## Core process
 
-Read and follow **`submodules/zanshin-pi-extension/skills/unslop/SKILL.md`** in full.
+Follow the zanshin kit's `unslop` skill in full (`zanshin:unslop` in Claude Code). If the kit is not installed, read [its SKILL.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/unslop/SKILL.md).
 
 Upstream pattern list: [cursor/plugins pstack unslop](https://github.com/cursor/plugins/blob/main/pstack/skills/unslop/SKILL.md).
 

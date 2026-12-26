@@ -32,7 +32,7 @@ Operational reference for adding developer tooling to paude containers. The cent
 
 ## Layer 1 — Base image
 
-**File:** `submodules/paude/containers/paude/Dockerfile`
+**File:** [`containers/paude/Dockerfile`](https://github.com/hhellbusch/paude/blob/develop/containers/paude/Dockerfile) in the paude repo
 
 **Use when:** A tool is needed in virtually every paude session, regardless of the project. `git`, `curl`, `jq`, `python3`, `pre-commit`, and `tmux` are examples — they're infrastructure, not project dependencies.
 
@@ -93,13 +93,13 @@ Use when you need Dev Container Features — OCI artifacts that install complete
 
 Paude downloads features via oras → skopeo → curl (in priority order), generates Dockerfile `RUN` layers from their `install.sh`, and builds a custom image layer on demand. No base image changes needed.
 
-See `submodules/paude/examples/` for working Python, Node, and Go examples.
+See [`examples/`](https://github.com/hhellbusch/paude/tree/develop/examples) in the paude repo for working Python, Node, and Go examples.
 
 ---
 
 ## Layer 3 — Runtime / entrypoint
 
-**File:** `submodules/paude/containers/paude/entrypoint-lib-install.sh`
+**File:** [`containers/paude/entrypoint-lib-install.sh`](https://github.com/hhellbusch/paude/blob/develop/containers/paude/entrypoint-lib-install.sh) in the paude repo
 
 **Use when:** A tool cannot be redistributed in a container image (licensing restriction) or must be installed to the PVC for persistence across container restarts. The primary example is the agent CLI itself (Claude Code, Pi) — installed to `/pvc/.local/bin` at session start so it survives image updates.
 
@@ -184,14 +184,14 @@ paude create --dry-run
 
 ## Related
 
-- **Host skills:** `.agents/skills/paude-launch`, `paude-spec`, `paude-harvest`, `paude-triage` — session lifecycle (see `rules/paude-workflow.md`)
+- **Host skills:** `paude-launch`, `paude-spec`, `paude-harvest`, `paude-triage` — session lifecycle, in [the repo as it was in 2026](https://github.com/hhellbusch/my-ai-workspace/tree/17977a930c4d54e64bf86a44f02e3e7e5a1d13c4/.agents/skills)
 - [`devops/paude/harvest-prep-prompt.md`](harvest-prep-prompt.md) — paste into container agent when task is done
 - [`docs/ai-engineering/paude-getting-started.md`](../../docs/ai-engineering/paude-getting-started.md) — narrative guide
 - [`.planning/paude-skills/SKILLS-SPEC.md`](../../.planning/paude-skills/SKILLS-SPEC.md) — skill requirements
 - [`devops/paude-proxy/README.md`](../paude-proxy/README.md) — proxy architecture, CA certs, PAT scopes
 - [`devops/pi/README.md`](../pi/README.md) — Pi agent configuration, extensions, skills discovery
-- [`submodules/paude/docs/CONFIGURATION.md`](../../submodules/paude/docs/CONFIGURATION.md) — full config reference
-- [`submodules/paude/examples/`](../../submodules/paude/examples/) — Python, Node, Go devcontainer examples
+- [`docs/CONFIGURATION.md`](https://github.com/hhellbusch/paude/blob/develop/docs/CONFIGURATION.md) — full config reference
+- [`examples/`](https://github.com/hhellbusch/paude/tree/develop/examples) — Python, Node, Go devcontainer examples
 
 ---
 

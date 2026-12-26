@@ -15,9 +15,9 @@ Fixed forms for this workspace. Follow the portable core; add Field Notes–only
 
 ## Core process
 
-Read and follow **`submodules/zanshin-pi-extension/skills/kihon/SKILL.md`** in full.
+Follow the zanshin kit's `kihon` skill in full (`zanshin:kihon` in Claude Code). If the kit is not installed, read [its SKILL.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/kihon/SKILL.md).
 
-Catalog: **`submodules/zanshin-pi-extension/kit/kihon/README.md`**.
+Catalog: [`kit/kihon/README.md`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/kihon/README.md).
 
 ## Workspace add-ons
 

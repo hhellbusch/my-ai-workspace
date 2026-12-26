@@ -143,7 +143,7 @@ The solution is to put a TLS-terminating reverse proxy in front of the LLM serve
 **Step 1 — Generate a private CA and server cert:**
 
 ```bash
-./scripts/gen-llm-tls-cert.sh ~/llm-certs 10.0.0.202 llm.lan
+./scripts/gen-llm-tls-cert.sh ~/llm-certs 192.0.2.10 llm.lan
 # Writes ca.crt, server.crt, server.key to ~/llm-certs/
 ```
 
@@ -181,7 +181,7 @@ server {
 **Step 3 — Point `OPENAI_BASE_URL` at the HTTPS port:**
 
 ```bash
-export OPENAI_BASE_URL=https://10.0.0.202:8443/v1
+export OPENAI_BASE_URL=https://192.0.2.10:8443/v1
 export OPENAI_API_KEY=local-placeholder
 ```
 

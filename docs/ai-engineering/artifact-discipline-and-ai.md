@@ -148,7 +148,7 @@ If you want this to persist across sessions (not just prompts), the durable shap
 | **Invoked** | Skills or commands: `/craft` (JBGE / TAGRI lens on drafts and plans), `/shoshin` when framing may be wrong, pre-commit review with TAGRI check |
 | **Reference** | One kit doc linking to Ambler's essays for depth |
 
-In this workspace, the portable reference is [`submodules/zanshin-pi-extension/kit/AGILE-ARTIFACT-DISCIPLINE.md`](../../submodules/zanshin-pi-extension/kit/AGILE-ARTIFACT-DISCIPLINE.md). Ambient rules live in [`AGENTS.md`](../../AGENTS.md) (Artifact Discipline section). Peer introduction to spar/shoshin: [Sparring and Shoshin](sparring-and-shoshin.md).
+The portable reference, in the zanshin kit, is [`kit/AGILE-ARTIFACT-DISCIPLINE.md`](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/kit/AGILE-ARTIFACT-DISCIPLINE.md). Ambient rules live in [`AGENTS.md`](../../AGENTS.md) (Artifact Discipline section). Peer introduction to spar/shoshin: [Sparring and Shoshin](sparring-and-shoshin.md).
 
 ---
 

@@ -5,8 +5,8 @@
 #   ./scripts/gen-llm-tls-cert.sh [OUTPUT_DIR] [SAN...]
 #
 # Examples:
-#   ./scripts/gen-llm-tls-cert.sh                          # defaults: ~/llm-certs, 10.0.0.202
-#   ./scripts/gen-llm-tls-cert.sh ~/certs 10.0.0.202 llm.lan
+#   ./scripts/gen-llm-tls-cert.sh                          # defaults: ~/llm-certs, 192.0.2.10
+#   ./scripts/gen-llm-tls-cert.sh ~/certs 192.0.2.10 llm.lan
 #
 # Outputs (in OUTPUT_DIR):
 #   ca.crt          — CA certificate (inject into paude-proxy via --upstream-ca)
@@ -22,7 +22,7 @@ shift || true
 # Collect SANs from remaining args; default to IP + hostname
 SANS=("$@")
 if [[ ${#SANS[@]} -eq 0 ]]; then
-    SANS=("10.0.0.202" "tellurium.local")
+    SANS=("192.0.2.10" "llm.lan")
 fi
 
 echo "Output directory : ${OUT_DIR}"
@@ -81,7 +81,7 @@ ls -1 "${OUT_DIR}"
 echo ""
 echo "Next steps:"
 echo "  1. Configure nginx/caddy to serve TLS with server.crt + server.key"
-echo "     (see docs/ai-engineering/local-llm-setup.md for a ready-to-use Caddyfile)"
+echo "     (see devops/llm/local-llm-setup.md for a ready-to-use Caddyfile)"
 echo ""
 echo "  2. Update OPENAI_BASE_URL to use https://<host>:8443/v1"
 echo ""

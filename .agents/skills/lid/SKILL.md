@@ -12,10 +12,10 @@ Scale change discipline to scope. When intent and implementation disagree, inten
 </objective>
 
 <context>
-- LID workflow (full): `submodules/lid-pi-extension/kit/LID-WORKFLOW.md`
-- Intent template: `submodules/lid-pi-extension/kit/templates/INTENT.md`
-- Design note template: `submodules/lid-pi-extension/kit/templates/DESIGN-NOTE.md`
-- Acceptance criteria template: `submodules/lid-pi-extension/kit/templates/ACCEPTANCE.md`
+- LID workflow (full): [LID-WORKFLOW.md](https://github.com/hhellbusch/lid-pi-extension/blob/main/kit/LID-WORKFLOW.md)
+- Intent template: [INTENT.md](https://github.com/hhellbusch/lid-pi-extension/blob/main/kit/templates/INTENT.md)
+- Design note template: [DESIGN-NOTE.md](https://github.com/hhellbusch/lid-pi-extension/blob/main/kit/templates/DESIGN-NOTE.md)
+- Acceptance criteria template: [ACCEPTANCE.md](https://github.com/hhellbusch/lid-pi-extension/blob/main/kit/templates/ACCEPTANCE.md)
 - Planning directory: `.planning/`
 - Current date: `date "+%Y-%m-%d"`
 </context>
@@ -46,7 +46,7 @@ Write a one-paragraph Intent Note before touching any files.
 
 **Format:** problem statement, not solution statement.
 
-1. Create (or read existing) `submodules/lid-pi-extension/kit/templates/INTENT.md`
+1. Start from the intent template (link above)
 2. Write intent: problem statement only, no solution statement
 3. Stop and get acknowledgment before proceeding to the change
 4. Store at: `.planning/{topic}/INTENT.md`
@@ -59,7 +59,7 @@ the same command content, but currently .claude/commands/ is a manual
 subset of .cursor/commands/ — missing 18 commands and requiring manual sync.
 ```
 
-Use the template file when available. If it's not present, write a one-paragraph problem statement at the top of a new file.
+Use the template when you can fetch it. Otherwise write a one-paragraph problem statement at the top of a new file.
 
 ---
 
@@ -69,9 +69,9 @@ Walk the full arrow. Stop for review after each step. No changes until Acceptanc
 
 1. **Intent Note** (see **change** level above)
 2. **Design Note** — where does this fit the existing structure? what alternatives were considered? what are the downstream effects?
-   - Use template: `submodules/lid-pi-extension/kit/templates/DESIGN-NOTE.md`
+   - Use the design note template (link above)
 3. **Acceptance Criteria** — a checklist of verifiable outcomes. For non-code work these are manual checks, not automated tests. Each criterion should be something a fresh session could verify by reading the repo.
-   - Use template: `submodules/lid-pi-extension/kit/templates/ACCEPTANCE.md`
+   - Use the acceptance criteria template (link above)
 4. **Change** — execute, reference the Intent Note in commit messages, check off Acceptance Criteria
 
 Spar the intent, not the implementation. Run `/spar` against the Intent Note before proceeding.

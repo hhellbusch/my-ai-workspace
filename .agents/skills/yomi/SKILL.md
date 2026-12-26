@@ -15,7 +15,7 @@ Consequence-chain reading for this workspace. Follow the portable core; ground a
 
 ## Core process
 
-Read and follow **`submodules/zanshin-pi-extension/skills/yomi/SKILL.md`** in full.
+Follow the zanshin kit's `yomi` skill in full (`zanshin:yomi` in Claude Code). If the kit is not installed, read [its SKILL.md](https://github.com/hhellbusch/zanshin-pi-extension/blob/main/skills/yomi/SKILL.md).
 
 ## Workspace grounding
 
