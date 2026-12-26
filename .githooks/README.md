@@ -18,12 +18,12 @@ Every commit runs the **publish gate** first (`scripts/publish-gate.sh --staged`
 2. Private denylist: case-insensitive whole-word match against `~/.config/publish-denylist.txt` (override with `PUBLISH_DENYLIST=/path`). One term per line, `#` comments. The list stays outside the repo, so this check is local-only; CI cannot run it. A hit prints `file:line` and never the term. If the file is missing you get a one-line notice and the check is skipped.
 3. Secrets: `gitleaks` if installed, otherwise built-in patterns (private key blocks, `sk-ant-`, `sk-proj-`, `ghp_`/`github_pat_`, AWS access keys).
 
-Then, when a commit stages `devops/` or `docs/` markdown (or the markdown check scripts), the hook runs:
+Then, when a commit stages markdown (or the markdown check scripts), the hook runs:
 
 1. `python3 scripts/check-review-frontmatter.py --staged`
-2. `bash scripts/check-markdown-links.sh` (full tree — same as CI)
+2. `bash scripts/check-markdown-links.sh` (all tracked markdown — same as CI)
 
-If the commit has no scoped markdown, the hook exits immediately.
+If the commit has no markdown, the hook exits after the publish gate.
 
 ### Bypass
 

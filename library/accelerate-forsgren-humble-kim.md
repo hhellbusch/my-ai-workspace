@@ -6,7 +6,7 @@
 **ISBN:** 978-1942788331
 **Publisher:** IT Revolution Press
 
-**Related:** [DORA research note](../../research/software-systems-maturity/findings/dora-accelerate-and-ai-systems.md) · [Software systems maturity trailhead](../../docs/ai-engineering/software-systems-maturity.md) · [Maturity as navigation — not a benchmark](../../docs/ai-engineering/maturity-as-navigation-not-benchmark.md)
+**Related:** [DORA research note](../research/software-systems-maturity/findings/dora-accelerate-and-ai-systems.md) · [Software systems maturity trailhead](../docs/ai-engineering/software-systems-maturity.md) · [Maturity as navigation — not a benchmark](../docs/ai-engineering/maturity-as-navigation-not-benchmark.md)
 
 ---
 
@@ -59,7 +59,7 @@ Treat as hypotheses to test locally, not guarantees:
 Do not collapse axis levels into a fake DORA score.
 Do not ignore DORA when you have delivery metrics and a bounded scope.
 
-Working crosswalk: [dora-accelerate-and-ai-systems.md](../../research/software-systems-maturity/findings/dora-accelerate-and-ai-systems.md).
+Working crosswalk: [dora-accelerate-and-ai-systems.md](../research/software-systems-maturity/findings/dora-accelerate-and-ai-systems.md).
 
 ---
 

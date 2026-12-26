@@ -23,7 +23,7 @@
 All essays, case studies, and guides in `docs/` follow this structure:
 
 - **Title:** `#` heading, optionally with an em-dash subtitle
-- **Front matter:** YAML `review:` block (required — see [rules/review-tracking.md](../rules/review-tracking.md)) plus blockquote with bold **Audience:** and **Purpose:** lines
+- **Front matter:** YAML `review:` block (required — see [rules/review-tracking.md](rules/review-tracking.md)) plus blockquote with bold **Audience:** and **Purpose:** lines
 - **Section breaks:** Horizontal rules `---` between major thematic blocks
 - **Hierarchy:** `##` for main sections, `###` for subtopics
 - **Table of contents:** Guides longer than ~500 lines may include an `## On this page` section immediately after the front-matter separator. Essays and short guides do not need one.
@@ -37,7 +37,7 @@ All essays, case studies, and guides in `docs/` follow this structure:
 
 Technical reference under `devops/` follows the same metadata rules as `docs/`:
 
-- **`review:` YAML frontmatter** (required on every `.md` file) — default `status: unreviewed` on new content; see [rules/review-tracking.md](../rules/review-tracking.md)
+- **`review:` YAML frontmatter** (required on every `.md` file) — default `status: unreviewed` on new content; see [rules/review-tracking.md](rules/review-tracking.md)
 - **AI disclosure footer** (required) — standard footer linking to `AI-DISCLOSURE.md`; adjust path for file depth
 - **Audience / purpose** — blockquote or bold **Audience:** / **Purpose:** on guides
 

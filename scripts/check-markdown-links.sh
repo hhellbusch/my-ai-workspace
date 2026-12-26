@@ -1,12 +1,15 @@
 #!/usr/bin/env bash
-# Check internal markdown links in devops/ and docs/.
-# Excludes research sources, planning artifacts, and per-guide _meta/ process docs.
+# Check internal markdown links in every tracked markdown file, so a moved or
+# renamed file fails wherever it was linked from.
+# Excludes scraped research sources, planning artifacts, per-guide _meta/ process
+# docs, and docs-site/ (its links resolve only after staging).
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
-if [ -f .gitmodules ] && git submodule status | grep -q '^-'; then
+# Not grep -q: it closes the pipe early, and pipefail then reads as "no match".
+if [ -f .gitmodules ] && git submodule status | grep '^-' >/dev/null; then
   git submodule update --init --recursive --depth 1
 fi
 
@@ -27,17 +30,15 @@ while IFS= read -r file; do
     dir=$(dirname "$file")
     target="${link%%#*}"
     [ -z "$target" ] && continue
-    resolved=$(python3 -c "import os,sys; print(os.path.normpath(os.path.join(sys.argv[1], sys.argv[2])))" "$dir" "$target" 2>/dev/null)
-    if [ ! -e "$resolved" ]; then
+    if [ ! -e "$dir/$target" ]; then
       echo "BROKEN: $file -> $link"
     fi
   done <<< "$links"
 done < <(
-  git ls-files 'devops/' 'docs/' \
-    | grep '\.md$' \
+  git ls-files '*.md' \
     | grep -v '^research/.*/sources/' \
     | grep -v '/_meta/' \
-    | grep -v '^\.planning/'
+    | grep -v -e '^\.planning/' -e '^docs-site/'
 ) | sort -u | tee "$tmp"
 
 if [ -s "$tmp" ]; then
@@ -45,4 +46,4 @@ if [ -s "$tmp" ]; then
   exit 1
 fi
 
-echo "Link check passed (devops/ and docs/, excluding _meta/)."
+echo "Link check passed (all tracked markdown, excluding sources/, _meta/, .planning/, docs-site/)."

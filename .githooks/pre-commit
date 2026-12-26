@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Optional local pre-commit hook — install: bash scripts/install-githooks.sh
 # 1. Publish gate on every commit: conflict markers, private denylist, secrets.
-# 2. Markdown checks, skipped when no devops/docs markdown (or check scripts) are staged.
+# 2. Markdown checks, skipped when no markdown (or check scripts) are staged.
 # Bypass: git commit --no-verify  |  SKIP_PRE_COMMIT=1 git commit  |  SKIP_PUBLISH_GATE=1 git commit
 set -euo pipefail
 
@@ -25,7 +25,7 @@ for path in "${STAGED[@]}"; do
     needs_markdown_checks=1
     break
   fi
-  if [[ "$path" == *.md && ( "$path" == devops/* || "$path" == docs/* ) ]]; then
+  if [[ "$path" == *.md ]]; then
     needs_markdown_checks=1
     break
   fi
@@ -35,7 +35,7 @@ if ((needs_markdown_checks == 0)); then
   exit 0
 fi
 
-echo "pre-commit: markdown checks (devops/ and docs/)..."
+echo "pre-commit: markdown checks..."
 
 python3 scripts/check-review-frontmatter.py --staged
 

@@ -118,7 +118,7 @@ Ref: [Red Hat Developer article (Nov 2025)](https://developers.redhat.com/articl
 
 ### 7. Kafka / streaming — not packaged (in scope; assemble from Strimzi + perf scripts)
 
-Vendor studies use Kafka producer perf tests. No suite ships this as a one-liner. **In scope for this project** — see [findings/kafka-workload-design.md](findings/kafka-workload-design.md):
+Vendor studies use Kafka producer perf tests. No suite ships this as a one-liner. **In scope for this project** — see [findings/kafka-workload-design.md](kafka-workload-design.md):
 
 - Deploy identical Strimzi/AMQ Streams cluster on both substrates
 - Run `kafka-producer-perf-test.sh` via Kubernetes Jobs (image bundled with Strimzi)
