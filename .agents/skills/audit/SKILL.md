@@ -35,15 +35,14 @@ Scan all committed markdown files for internal links. For each link:
 Skip external URLs (http/https) — those are not part of this audit.
 
 **Skip these paths entirely — known false-positive sources:**
-- `research/*/sources/` — scraped web content; relative paths (e.g. `/en/products`, `/@user`) are internal site links from the original HTML, not repo paths
+- `research/*/sources/` — fetched texts, on your disk only. Git ignores them, so the command below does not list them; a page links the original
 - Links inside fenced code blocks (` ``` `) — example skill structures and documentation snippets contain links to hypothetical files that are not meant to resolve
 
 Use a correct extraction pattern that captures only the path inside `()`, not the surrounding link text:
 ```bash
 # Extract link paths only (not link text) — uses PCRE lookbehind
-# Skip research sources dirs and external URLs
+# Skip external URLs
 git ls-files '*.md' \
-  | grep -v "^research/.*/sources/" \
   | grep -v "^\.planning/" \
   | while IFS= read -r file; do
     # Strip fenced code blocks before extracting links

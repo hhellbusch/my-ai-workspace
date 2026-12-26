@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGING = ROOT / "site-staging"
-SKIP_DIR_NAMES = {"_meta", "install", ".git"}
+SKIP_DIR_NAMES = {"install", ".git"}
 
 
 def should_skip(path: Path) -> bool:

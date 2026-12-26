@@ -27,7 +27,7 @@ If the file already has YAML frontmatter (e.g. `description:`), add the `review:
 | **CI (Actions)** | `python3 scripts/check-review-frontmatter.py --ci` | Uses the PR base branch or push commit range |
 | **Full audit** | `python3 scripts/check-review-frontmatter.py --all` | Backfill campaigns; reports all legacy gaps |
 
-**Scope:** `devops/**/*.md` and `docs/**/*.md`, excluding `research/*/sources/`, `*/_meta/`, and machine-generated `SYMPTOM-INDEX.md` / `EXAMPLE-INDEX.md`.
+**Scope:** `devops/**/*.md` and `docs/**/*.md`, excluding the machine-generated `SYMPTOM-INDEX.md` / `EXAMPLE-INDEX.md`.
 
 CI checks **only changed** scoped files so legacy content without frontmatter does not block unrelated PRs. Touching a legacy file in a PR requires adding `review:` metadata in the same change.
 

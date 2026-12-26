@@ -63,7 +63,7 @@ From the transcript file or the video, collect:
 
 1. **Write the entry** — `library/{slug}.md`
    - Frontmatter: `title`, `speaker`, `channel`, `date`, `url`, `wing`, `tags`, and `review: status: unreviewed`
-   - Body: summary, key ideas, quotes worth keeping, link to transcript in `research/`
+   - Body: summary, key ideas, quotes worth keeping, link to the video. The transcript stays on your disk: git ignores it
 
 2. **Register it** — fills in `library/catalog.md`, `library/README.md` (both tables) and `library/log.md` from the frontmatter; safe to rerun:
 
@@ -80,7 +80,7 @@ From the transcript file or the video, collect:
 ## Step 4 — Confirm and hand off
 
 Tell the user:
-- Transcript saved at: `research/{slug}/sources/…`
+- Transcript saved at: `research/{slug}/sources/…` (on your disk only)
 - Library entry created at: `library/{slug}.md`
 - Offer: "If you want citation verification or claims analysis, I can hand off to the full research-and-analyze pipeline."
 

@@ -111,13 +111,6 @@ The script will:
 - Workflow examples
 - Time estimates
 
-### 📝 Want Overview
-**→ [GUIDE-SUMMARY.md](_meta/GUIDE-SUMMARY.md)** (process overview; optional)
-- What's included
-- Coverage details
-- Integration info
-- Quick start scenarios
-
 ---
 
 ## 🎯 Common Scenarios
@@ -274,7 +267,6 @@ api-slowness-web-console/
 ├── QUICK-REFERENCE.md     ← Emergency commands (2-15 min)
 ├── README.md              ← Complete guide (30-60 min)
 ├── INDEX.md               ← Navigation & workflows
-├── GUIDE-SUMMARY.md       ← Overview & features
 └── diagnostic-script.sh   ← Automated diagnostics
 ```
 

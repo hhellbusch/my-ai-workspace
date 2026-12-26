@@ -5,8 +5,8 @@
 #
 # Reads the whole tree, because a moved or deleted file breaks links in files
 # that did not change. Never touches the network.
-# Excludes scraped research sources, planning artifacts, per-guide _meta/ process
-# docs, and docs-site/ (its links resolve only after staging).
+# Excludes planning artifacts and docs-site/ (its links resolve only after
+# staging).
 set -euo pipefail
 
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
@@ -18,7 +18,7 @@ import subprocess
 import sys
 from urllib.parse import unquote
 
-EXCLUDE = re.compile(r"^research/.*/sources/|/_meta/|^\.planning/|^docs-site/")
+EXCLUDE = re.compile(r"^\.planning/|^docs-site/")
 FENCE = re.compile(r"^[ \t>]*(?:(?:[-*+]|\d+[.)])[ \t]+)*(`{3,}(?=[^`]*$)|~{3,})")
 # A code span: the same number of backticks on both sides, within one paragraph.
 CODE = re.compile(r"(?<!`)(`+)(?!`)(?:(?!\n[ \t]*\n).)+?(?<!`)\1(?!`)", re.S)
@@ -73,5 +73,5 @@ if broken:
     print("\n".join(sorted(broken)))
     print(f"Link check failed ({len(broken)} broken links).")
     sys.exit(1)
-print("Link check passed (all tracked markdown, excluding sources/, _meta/, .planning/, docs-site/).")
+print("Link check passed (all tracked markdown, excluding .planning/ and docs-site/).")
 PY

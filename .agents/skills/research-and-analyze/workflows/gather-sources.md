@@ -34,7 +34,7 @@ Read the article or document being analyzed. Extract every cited reference into 
 - What the article claims the reference supports
 - Which section of the article cites it
 
-If the article is a URL, fetch it first and save it as `research/{subject}/sources/original-article.md`.
+If the article is a URL, fetch it first and save it as `research/{subject}/sources/original-article.md`. What is in `sources/` stays on your disk: git ignores it, so link the original in everything you write.
 
 ## Step 2T: Transcript Variant — YouTube Video or Single Source
 
