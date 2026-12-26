@@ -7,7 +7,7 @@ Default posture: new work starts on a branch, lands in `main` only after review.
 ## Branch naming
 
 - `feature/<topic>` — new capabilities, skills, rules, structural changes
-- `experiment/<topic>` — uncertain tries, research spikes
+- `experiment/<topic>` — uncertain tries, Paude output evaluation, research spikes
 - `docs/<topic>` — essay/doc drafting (default for content drafts)
 - `fix/<topic>` — targeted corrections
 
@@ -19,7 +19,7 @@ Use short kebab-case slugs.
 - New or modified rules/skills/automation
 - Planning or structure changes (new directories, moves, renames)
 - Essay/doc drafts until author review is complete
-- Agent work
+- Agent work (Paude harvest branches already follow this naturally)
 
 ## What may go direct to `main`
 
@@ -33,7 +33,7 @@ If uncertain, branch.
 
 **Never force-push to `main`.** Ever.
 
-Force-push rewrites history that other sessions depend on. It breaks the repo as truth anchor — a fresh session fetching from origin will silently discard commits it hasn't seen.
+Force-push rewrites history that other sessions (and paude harvest cycles) depend on. It breaks the repo as truth anchor — a fresh session fetching from origin will silently discard commits it hasn't seen.
 
 Force-push is allowed only on feature/experiment branches you own, and only before those branches are merged to main.
 

@@ -50,9 +50,11 @@ Documented examples from real sessions: tools built, failure modes caught, workf
 
 ## AI Engineering — Portable Session Context
 
-This repo is also a project: building tools and practices that make AI-assisted work portable across sessions and platforms. Two parts:
+This repo is also a project: building tools and practices that make AI-assisted work portable across sessions and platforms. Three layers:
 
-**Pi** — The coding agent. Discovers skills and working discipline from the workspace. OpenAI-compatible — swap the model without changing the workflow.
+**Paude** — Containerized runtime that isolates each agent session from the host. Push accumulated context into a session; harvest the output. The container boundary is what makes cross-session persistence possible.
+
+**Pi** — The coding agent. Runs inside Paude, discovers skills and working discipline from the workspace. OpenAI-compatible — swap the model without changing the workflow.
 
 **Zanshin** — The working discipline. Named after the karate concept of "remaining mind" — what carries over after the technique. A `SKILL.md` file (one line in Cursor, one in Claude Code, one in Pi) that defines the behavioral posture: statelessness defense, context compaction discipline, and the friction-to-truth principle.
 
@@ -84,6 +86,7 @@ Practical, runnable examples and troubleshooting guides for infrastructure and p
 - **[Vault](devops/vault/)** — HashiCorp Vault integration patterns
 - **[Git](devops/git/)** — Learning guide for developers: content-addressable filesystems, object model, reflog, bisect
 - **[Pi Agent Config](devops/pi/)** — How pi discovers skills, extensions, and workspace resources. Startup behavior, troubleshooting.
+- **[Paude Proxy](devops/paude-proxy/)** — Reverse proxy for TLS inspection, certificate management, and API access control
 
 ---
 

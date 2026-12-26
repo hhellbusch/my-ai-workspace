@@ -20,7 +20,7 @@ review:
 | `coreos/`, `kvm/` | Host and first-boot reference (Butane/Ignition, libvirt/KVM) |
 | `mongodb/` | MongoDB operational notes (not a catalog symptom guide until there is a fix) |
 | `learning-path/`, `git/`, `llm/` | Pedagogy and setup — not product runbooks |
-| `pi/` | Workspace agent tooling (this repo's AI workflow) |
+| `pi/`, `paude/`, `paude-proxy/` | Workspace agent tooling (this repo's AI workflow) |
 | `catalog.yaml`, `SYMPTOM-INDEX.md`, `EXAMPLE-INDEX.md` | Generated discovery — troubleshooting guides and OCP examples |
 | `fleet-control-spectrum.md` | Cross-product fleet decision reference (RHACM vs Argo CD axes) |
 | `fleet-management-ideas.md` | Review queue for fleet doc follow-ups (not a roadmap) |
@@ -95,7 +95,7 @@ When adding or substantially updating `devops/` content, name which **maturity a
 | Architecture & change | Fleet notes, app-of-apps structure, GUIDELINES |
 | Source control | `git/git-learning-guide.md` (pedagogy, not fleet policy) |
 | Documentation & knowledge | READMEs, runbooks, cross-links — any durable guide |
-| AI agents & harnesses | `pi/` |
+| AI agents & harnesses | `pi/`, `paude/`, `paude-proxy/` |
 | Testing & verification | Lab scenarios, validation scripts under examples |
 
 This is **navigation**, not certification. Describe what the artifact *demonstrates*, not what the team claims to be. If it fills a gap in the artifact map, add or update a row there and link from the relevant [deep dive](../docs/ai-engineering/maturity/README.md).

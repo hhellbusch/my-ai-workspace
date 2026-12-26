@@ -1,8 +1,7 @@
 # Backlog
 
-> **State:** 2 in progress · 10 up next · 73 ideas
-> Last updated: 2026-12-26
-> Paude is not used here any more. Where an item below names it, read it as one example of an agent container.
+> **State:** 2 in progress · 8 up next · 60 ideas
+> Last updated: 2026-09-10
 
 ## In Progress
 
@@ -187,11 +186,24 @@ From the chart directory: `helm lint .` and `helm template test-release . -f ci/
 
 
 
+### paude-proxy thinking relay — surface Qwen3 reasoning in Pi UI
+- **Product:** paude / paude-proxy
+- **Context:** LiteLLM strips `reasoning_content` from streaming responses (see adjacent backlog item). Workaround: modify paude-proxy (Go, `git-projects/paude-proxy/`) to intercept POST `/v1/chat/completions` when `enable_thinking: true` or `chat_template_kwargs.enable_thinking: true` is in the body, issue a non-streaming request internally, then re-emit synthetic SSE chunks: first `delta.reasoning_content` chunks (which Pi's stream parser at `openai-completions.ts:258–299` already handles), then regular `delta.content` chunks, then `[DONE]`. Pi's thinking panel renders correctly with no extension changes.
+- **Trade-off:** First token arrives only after the full non-streaming response completes — latency penalty equals the model's total thinking + generation time. Gate it behind a flag or only apply when thinking is explicitly enabled to avoid impacting normal requests.
+- **Blocked by:** LiteLLM upstream fix (PR #24010). Once that lands and RHOAI upgrades, this workaround becomes unnecessary. Build only if the upstream fix stalls.
+- **Added:** 2026-05-12
+
 ### RHOAI LiteLLM: enable `reasoning_content` in streaming for Qwen3
 - **Product:** paude / pi-openai-compat / RHOAI
 - **Context:** Qwen3.6-35B-A3B thinking mode works in non-streaming (full `reasoning_content` returned) but LiteLLM strips it from streaming responses entirely — the model reasons (visible as a delay before first token), but Pi never sees the chain because Pi uses streaming exclusively. Root cause: LiteLLM can't extract `<think>...</think>` tags mid-stream and discards them rather than buffering. Newer LiteLLM versions (post ~1.67) support `stream_options: {"include_reasoning": true}`. Pi's thinking panel **will work** as soon as the RHOAI LiteLLM instance is upgraded and this option is exposed. The pi-openai-compat extension already sends `thinkingFormat: "qwen-chat-template"` correctly — no extension changes needed.
 - **Action:** File a request with the RHOAI/LiteMaaS team to (a) confirm LiteLLM version and (b) enable streaming `reasoning_content` for Qwen3 models. Reference: `index.ts` in [pi-openai-compat](https://github.com/hhellbusch/pi-openai-compat) (thinkingFormat), `git-projects/pi-mono/packages/ai/src/providers/openai-completions.ts` (stream parser lines 258–299).
 - **Added:** 2026-05-08
+
+### Paude push gate — explicit SSH key grant/revoke
+- **Product:** meta / paude / security
+- **Idea:** Control when the agent can push to GitHub by gating SSH key access. Two approaches worth evaluating: (1) socat proxy — host forwards `$SSH_AUTH_SOCK` into container via a shared socket file, kills the process to revoke; (2) fine-grained GitHub PAT in a host-controlled file — host writes/deletes the credential, agent can only push when file exists. Combine with branch-based pushes so review happens as a GitHub PR rather than a worktree diff. Wrap in two host scripts: `paude-grant` and `paude-revoke`.
+- **Blocker:** Unclear whether `/pvc/` is accessible from both host and container sides (PVC vs. local volume mount). Verify before building.
+- **Current approach:** PAT with write permissions — simpler, good enough for now.
 
 ### AI-assisted design of experiments
 - **Product:** ai-engineering / research
@@ -235,6 +247,10 @@ From the chart directory: `helm lint .` and `helm template test-release . -f ci/
 - **Links:** https://github.com/juliusbrussee/caveman
 - **Added:** 2026-04-29
 
+
+### ~~Paude domain aliases~~ ✅ done 2026-05-13 (partial)
+- `youtube` and `research` aliases added to `paude/src/paude/domains.py` and declared in workspace `paude.json`.
+- Remaining: `~/.config/paude/defaults.json` personal setup (`git`, `agent`) — separate concern, low urgency.
 
 ### Shell strict mode — retrofit existing scripts
 - **Product:** devops / tooling
@@ -598,7 +614,7 @@ From the chart directory: `helm lint .` and `helm template test-release . -f ci/
   - Model selection for a team platform: what's the minimum viable model for a real engineering team's agentic workload? (This needs a benchmark, not a guess)
   - How does Paude's git-sync model work in an air-gapped or semi-isolated cluster? (git push/pull to internal Gitea?)
   - What does "good enough" look like for the inference backend — token latency, throughput per team?
-- **Relates to:** `Local model as Paude inference backend`, `research/openshift-ai-llm-deployment/`, `devops/argo/examples/helm-component-pattern/`, `Zanshin-kit portability test and YOLO-mode design`
+- **Relates to:** `Local model as Paude inference backend`, `Explore Paude for containerized agent workflows`, `research/openshift-ai-llm-deployment/`, `devops/argo/examples/helm-component-pattern/`, `Zanshin-kit portability test and YOLO-mode design`
 - **Added:** 2026-04-29
 
 ### Local model as Paude inference backend — home and OpenShift AI 
@@ -615,8 +631,22 @@ From the chart directory: `helm lint .` and `helm template test-release . -f ci/
   - Which model is the minimum viable agent? (needs a benchmark: run a defined Paude task against cloud Claude vs. local candidates, compare completion rate and correctness)
   - For OpenShift AI: what does the vLLM serving stack look like? NodeFeatureDiscovery + GPU operator + KServe + ServingRuntime? (This is already partially documented in `research/openshift-ai-llm-deployment/`)
   - For llm-d: what's the current maturity and what workload profiles does it target?
-- **Relates to:** `Local LLM: electricity measurement and case studies`, `research/openshift-ai-llm-deployment/`, `devops/llm/local-llm-setup.md`
+- **Relates to:** `Explore Paude for containerized agent workflows`, `Paude as external executor for meta-prompting pipelines`, `Local LLM: electricity measurement and case studies`, `research/openshift-ai-llm-deployment/`, `devops/llm/local-llm-setup.md`
 - **Added:** 2026-04-29
+
+### Explore Paude for containerized agent workflows
+- **Product:** meta
+- **Context:** [Paude](https://github.com/bbrowning/paude) runs AI coding agents (Claude Code, Cursor CLI, Gemini CLI, Personal Agent Gateway) in secure containers with git-based sync. POC on public cloud models first — local model inference is a separate lower-priority thread (see "Local model as Paude inference backend").
+- **Multi-agent as first-class experiment:** Paude's support for multiple agents (Claude Code, Gemini CLI, Cursor CLI) is the core of the value proposition, not a detail. Key experiment: run the same task spec through Claude Code and Gemini CLI via Paude on the same task. Don't compare quality — compare *behavior*: how did each interpret the spec, where did each deviate, which required more precision to get right? This informs how LID-formatted briefs need to be written for agent-agnostic vs. agent-specific tasks. It also informs the enterprise platform adoption story — teams bring their preferred agent; Paude provides the container, isolation, and git sync.
+- **Deployment progression:**
+  - **Stage 1 — Execution model (Podman POC):** Paude via Podman, local machine. Public cloud APIs (Claude + Gemini). Prove: agents run, multi-agent comparison works, harvest produces usable output.
+  - **Stage 2 — Workflow model:** Human-to-autonomous handoff. An interface layer (tool-agnostic — could be GitLab issues, Jira, a CLI, anything) where human and AI collaborate to build a spec until a gate is met, then Paude takes over and produces a reviewable output. The integration specifics are deferred; the pattern is what matters: *interface → spec gate → autonomous execution → reviewable output → quality signal*.
+  - **Stage 3 — Platform model (SNO):** SNO cluster already exists — no provisioning cost. Switch `--backend=openshift`, point at the cluster. OpenShift monitoring stack gives pod-level metrics out of the box. Observability (pod metrics + OTLP export) is a first-class requirement for this stage, not an afterthought — design it in from the start. OpenShift AI for local model inference is the longer-term add-on once the execution model is proven. Graduation trigger: Stage 1 workflow is validated and persistence/scale is needed, OR observability requirements exceed what Podman + manual polling can provide.
+- **First-hand exploration needed before scoping:** (1) Run one complete Paude cycle on Podman — create, assign, `--yolo`, harvest. (2) Same task through two agents (Claude Code + Gemini CLI), observe behavioral differences. (3) Memsearch — one session, check what was captured.
+- **Links:** https://github.com/bbrowning/paude, `.planning/paude-integration/`, `research/pai-kai-paude/`, `devops/ocp/`
+- **Added:** 2026-04-17 · **Updated:** 2026-04-29
+
+
 
 ### Expand RHACM troubleshooting guides
 - **Product:** rhacm
@@ -625,6 +655,13 @@ From the chart directory: `helm lint .` and `helm template test-release . -f ci/
 - **Added:** 2026-04-21
 
 
+
+### Paude as external executor for meta-prompting pipelines
+- **Product:** meta
+- **Context:** If the Paude evaluation succeeds (see `.planning/paude-integration/`), explore wiring it into the meta-prompting architecture as an alternative execution backend. Integration points: a `/paude` slash command wrapping create -> assign -> harvest; a `--paude` flag in `/run-prompt` to delegate to a container session instead of a Task subagent; a Paude variant for `/run-plan` strategy C (plans without interactive checkpoints); a "containerized executor" pattern in the orchestration references; multi-agent comparison (`--agent claude` vs `--agent gemini`) as a first-class option for adversarial review. Fundamentally different from in-session Task subagents — Paude is fire-and-forget with git sync, not shared-context pipelines.
+- **Links:** https://github.com/bbrowning/paude, `.planning/paude-integration/`, `.cursor/skills/create-subagents/references/orchestration-patterns.md`
+- **Blocked on:** Paude evaluation Phase 5 assessment
+- **Added:** 2026-04-17
 
 ### Skill: Pi extension development workflow
 - **Product:** meta / tooling

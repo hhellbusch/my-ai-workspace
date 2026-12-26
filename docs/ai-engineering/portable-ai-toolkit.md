@@ -6,8 +6,6 @@ review:
 
 # A Portable AI Toolkit — My Agent, Anywhere
 
-> **Note (December 2026):** Paude, the runtime described here, is not used in this workspace any more.
-
 > **Status:** Working draft — direction-reviewed, awaiting author review
 > **Audience:** Engineers using AI assistants for multi-session projects who want to understand the architecture described here
 > **Purpose:** Explains how Paude + Pi + Zanshin form a portable toolkit that travels with you to any workspace, and why that matters
@@ -193,7 +191,7 @@ None of these are impossible without this architecture. They're all harder, more
 - **[The Session Framework](session-framework.md)** — how the collaboration works, layer by layer
 - **[Sparring and Shoshin](sparring-and-shoshin.md)** — two practical behaviors for catching the most common ways AI-assisted work goes wrong
 - **[Zanshin — Portable Session Context](framework-bootstrap.md)** — how to install and use the working discipline kit in any project
-- **[Paude Getting Started](paude-getting-started.md)** — a note from spring 2026 on running agents in containers
+- **[Paude Getting Started](paude-getting-started.md)** — the practical manual for running agents in containers
 
 ---
 

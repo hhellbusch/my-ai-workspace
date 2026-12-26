@@ -152,6 +152,8 @@ LoRa mesh radios (LilyGO T-Echo) — desktop client and station notes.
 Agent and editor workflow for this repository — not infrastructure you deploy to clusters.
 
 - **[Pi](pi/)** — Pi agent discovery, packages, startup behavior
+- **[Paude](paude/)** — Container layering model and `paude.json`
+- **[Paude Proxy](paude-proxy/)** — Reverse proxy, TLS, GitHub PAT scopes
 
 ---
 

@@ -22,6 +22,10 @@ Newer LiteLLM versions (post ~1.67) support `stream_options: {"include_reasoning
 The pi-openai-compat extension already sends `thinkingFormat: "qwen-chat-template"` correctly — no extension changes are needed.
 The fix is a LiteLLM upgrade on the RHOAI/LiteMaaS side.
 
+**Workaround — paude-proxy relay:** Modify `paude-proxy` to intercept streaming requests when `enable_thinking` is set, issue the request non-streaming internally, then re-emit synthetic SSE chunks: first `delta.reasoning_content` chunks, then regular `delta.content`, then `[DONE]`.
+Pi's stream parser handles this without changes.
+See BACKLOG.md "paude-proxy thinking relay" for implementation detail.
+
 ---
 
 ## Meta-system implication
@@ -47,6 +51,7 @@ A model that reasons silently and produces bad output gives you less to work wit
 ## References
 
 - BACKLOG.md: "RHOAI LiteLLM: enable `reasoning_content` in streaming for Qwen3" — technical detail, action item
+- BACKLOG.md: "paude-proxy thinking relay — surface Qwen3 reasoning in Pi UI" — workaround design
 - [pi-openai-compat `index.ts`](https://github.com/hhellbusch/pi-openai-compat/blob/main/index.ts) — `thinkingFormat: "qwen-chat-template"` (already correct)
 - `git-projects/pi-mono/packages/ai/src/providers/openai-completions.ts` lines 258–299 — stream parser that handles `reasoning_content`
 
