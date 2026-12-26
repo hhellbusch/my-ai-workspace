@@ -49,8 +49,6 @@ These are workspace-specific skills — unique to this project.
 | Skill | Purpose |
 |---|---|
 | `/start` | Session orientation — load context, check handoffs, suggest focus |
-| `/whats-next` | Full session handoff — create comprehensive continuation doc |
-| `/checkpoint` | Mid-session state save — lightweight crash recovery snapshot |
 | `/review` | Pre-commit quality gate — verify against repo conventions |
 ### Quality & content governance
 
