@@ -114,6 +114,7 @@ git checkout -q main; reset
 printf 'x\n' >'docs/track/a b.md.txt'
 cat >>docs/track/one.md <<'MD'
 [title](README.md "Title") [single](README.md 'T') [encoded](a%20b.md.txt) [angle](<a b.md.txt>)
+\[escaped\](http\://gone.example) stays text
 Inline code is not a link: `[t](nowhere.md)` and ``[t](`nowhere.md)``. [`code`](README.md) is.
 - ```md
   [t](nowhere.md)
