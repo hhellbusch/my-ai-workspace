@@ -6,7 +6,7 @@ review:
 
 # SNO Dynamic Storage — Strategy and Migration
 
-> **Audience:** Operators running the home-lab SNO cluster (`sno.hell`) on KVM.
+> **Audience:** Operators running a home-lab SNO cluster on KVM.
 > **Purpose:** Record the storage roadmap (LVMS target, HPP fallback), why each option was evaluated, and how to migrate off the bootstrap [Local Storage](local-storage.md) setup.
 
 Companion to the [SNO KVM lab setup guide](README.md).

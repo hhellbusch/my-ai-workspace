@@ -6,7 +6,7 @@ review:
 
 # SNO Lab — Enable Internal Image Registry
 
-> **Audience:** Operators running the home-lab SNO cluster (`sno.hell`) after [storage](dynamic-storage.md) is configured.
+> **Audience:** Operators running a home-lab SNO cluster after [storage](dynamic-storage.md) is configured.
 > **Purpose:** Enable the cluster image registry so DevSpaces (and other workloads) can pull `openshift/cli` and other internal images.
 
 Companion to [dynamic-storage.md](dynamic-storage.md) and the [SNO KVM lab guide](README.md).

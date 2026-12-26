@@ -1,5 +1,5 @@
 # SNO local storage — Local Storage Operator + LocalVolume for vdb (50G virtio disk)
-# Cluster: sno.hell | Node: sno | Device: virtio-pci-0000:07:00.0
+# Cluster and node: sno | Device: virtio-pci-0000:07:00.0
 # See local-storage.md for full procedure and troubleshooting.
 ---
 apiVersion: v1

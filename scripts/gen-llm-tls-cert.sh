@@ -6,7 +6,7 @@
 #
 # Examples:
 #   ./scripts/gen-llm-tls-cert.sh                          # defaults: ~/llm-certs, 192.0.2.10
-#   ./scripts/gen-llm-tls-cert.sh ~/certs 192.0.2.10 llm.lan
+#   ./scripts/gen-llm-tls-cert.sh ~/certs 192.0.2.10 llm.home.arpa
 #
 # Outputs (in OUTPUT_DIR):
 #   ca.crt          — CA certificate (inject into paude-proxy via --upstream-ca)
@@ -22,7 +22,7 @@ shift || true
 # Collect SANs from remaining args; default to IP + hostname
 SANS=("$@")
 if [[ ${#SANS[@]} -eq 0 ]]; then
-    SANS=("192.0.2.10" "llm.lan")
+    SANS=("192.0.2.10" "llm.home.arpa")
 fi
 
 echo "Output directory : ${OUT_DIR}"

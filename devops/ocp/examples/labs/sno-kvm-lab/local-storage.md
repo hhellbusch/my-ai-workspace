@@ -6,7 +6,7 @@ review:
 
 # SNO Local Storage — Reference
 
-> **Audience:** Operators running the home-lab SNO cluster (`sno.hell`) on KVM.
+> **Audience:** Operators running a home-lab SNO cluster on KVM.
 > **Purpose:** Document the **bootstrap** Local Storage setup — how it was configured, verified, and torn down when migrating to dynamic storage.
 
 This is **phase 1** storage only (static, one PV per disk).
@@ -39,7 +39,7 @@ Cluster kubeconfig: `devops/ocp/install/exec/auth/kubeconfig`.
 
 | Item | Value |
 |------|-------|
-| Cluster | `sno` on `sno.hell` (OCP 4.22.0) |
+| Cluster | `sno` (OCP 4.22.0) |
 | Node | Single node `sno` (control-plane + worker) |
 | OS disk | `vda` — 200 GiB virtio (`/sysroot`) |
 | Storage disk | `vdb` — 50 GiB virtio (dedicated, unpartitioned) |
