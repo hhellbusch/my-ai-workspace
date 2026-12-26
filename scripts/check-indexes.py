@@ -74,7 +74,7 @@ def check_docs(files: list[PurePosixPath]) -> list[str]:
     cache: dict[PurePosixPath, set[str]] = {}
     problems = []
     for path in files:
-        if path.parts[0] != "docs" or path.suffix != ".md" or path.as_posix() == "docs/README.md" or "_meta" in path.parts:
+        if path.parts[0] != "docs" or path.suffix != ".md" or path.as_posix() == "docs/README.md":
             continue
         is_readme = path.name == "README.md"
         above = path.parent.parents if is_readme else path.parents

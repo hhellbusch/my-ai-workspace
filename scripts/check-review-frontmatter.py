@@ -28,7 +28,7 @@ EXEMPT_REL_PATHS = {
     "devops/EXAMPLE-INDEX.md",
 }
 
-SKIP_DIR_NAMES = {"_meta", "install", ".git"}
+SKIP_DIR_NAMES = {"install", ".git"}
 
 
 def is_scoped_markdown(path: Path) -> bool:
@@ -41,10 +41,6 @@ def is_scoped_markdown(path: Path) -> bool:
         return False
     parts = path.parts
     if any(part in SKIP_DIR_NAMES for part in parts):
-        return False
-    if "research" in parts and "sources" in parts:
-        return False
-    if rel.startswith(".planning/"):
         return False
     return True
 

@@ -18,12 +18,6 @@ This guide covers:
 
 **Note:** Each cluster's issues are unique. Don't assume problems from one cluster apply to another.
 
-## Active Sessions
-
-For ongoing troubleshooting sessions with detailed notes, see [active-sessions/](active-sessions/) directory.
-
-**Important:** Active sessions are cluster-specific and may not apply to your situation.
-
 ## Severity
 
 **HIGH** - Prevents cluster from reaching quorum or full capacity. A 3-node control plane requires all 3 masters for production use.

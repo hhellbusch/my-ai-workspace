@@ -55,12 +55,7 @@ ocp-troubleshooting/
 └── bare-metal-node-inspection-timeout/        (Bare metal provisioning)
     ├── README.md                              (Complete guide)
     ├── QUICK-REFERENCE.md                     (Fast commands)
-    ├── diagnose-bmh.sh                        (Automated diagnostics)
-    ├── YOUR-ISSUE-SUMMARY.md                  (Common scenario)
-    └── active-sessions/                       (Example session)
-        └── master2-dec3-2025/                 (Real troubleshooting example)
-            ├── SESSION-SUMMARY-master2-inspection.md
-            └── TOMORROW-QUICKSTART.md
+    └── diagnose-bmh.sh                        (Automated diagnostics)
 
 KEY FEATURES
 ------------
@@ -69,7 +64,6 @@ KEY FEATURES
 ✓ Automated diagnostic scripts
 ✓ Step-by-step troubleshooting processes
 ✓ Visual decision trees and flowcharts
-✓ Real-world troubleshooting session examples
 ✓ Quick reference guides for emergencies
 ✓ Prevention and best practices
 
@@ -104,18 +98,6 @@ Both guides include executable diagnostic scripts that:
 Run with:
   ./diagnostic-script.sh (for kube-controller-manager)
   ./diagnose-bmh.sh [node-name] (for bare metal)
-
-REAL-WORLD EXAMPLE
-------------------
-
-The bare-metal-node-inspection-timeout/active-sessions/ directory contains
-a complete real troubleshooting session documenting:
-- Issue: Third master node stuck in inspection
-- Root cause: NVIDIA ConnectX NIC driver error
-- Full diagnostic process
-- Resolution steps
-
-This provides a template for documenting your own troubleshooting sessions.
 
 CONTRIBUTING
 ------------

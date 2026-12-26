@@ -559,7 +559,7 @@ oc debug node/<worker-name>
    - Lighter weight, but less user-friendly
 
 **For your TLS troubleshooting:**
-- **Fix the certificate first** (see [YOUR-ISSUE.md](YOUR-ISSUE.md))
+- **Fix the certificate first** (see [the guide](README.md))
 - **Use BMC console** to watch provisioning and see if TLS error is gone
 - **Once provisioned**, machine will join as node and you can use `oc debug`
 

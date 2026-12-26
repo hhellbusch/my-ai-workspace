@@ -341,8 +341,6 @@ Implement prevention from README
 
 LEARNING (Understanding the System)
     ↓
-GUIDE-SUMMARY.md (overview)
-    ↓
 INDEX.md (navigation)
     ↓
 README.md (complete guide)

@@ -496,7 +496,6 @@ scp core@<worker-ip>:/tmp/*.{log,txt} /tmp/worker-diagnostics/
 
 - **Main troubleshooting guide**: [README.md](README.md)
 - **Quick fixes**: [QUICK-REFERENCE.md](QUICK-REFERENCE.md)
-- **Your specific issue**: [YOUR-ISSUE.md](YOUR-ISSUE.md)
 - **CSR management**: [../csr-management/README.md](../csr-management/README.md)
 - **Network issues**: [../coreos-networking-issues/README.md](../coreos-networking-issues/README.md)
 
