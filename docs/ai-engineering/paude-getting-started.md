@@ -9,7 +9,6 @@ review:
 > **Status:** In progress — being written from first-hand exploration. Sections marked `[pending]` are not yet written.
 > **Source:** Paude v0.20.0a2+ · [github.com/hhellbusch/paude](https://github.com/hhellbusch/paude/tree/feature/wait-and-prompt-file) · Fedora Linux / Podman
 > **Fork of:** [github.com/bbrowning/paude](https://github.com/bbrowning/paude) — adds `paude wait`, `--prompt-file`, Pi agent, and GitHub Copilot agent
-> **Paths:** Written when the paude repo was a submodule here. The paths under `submodules/`, `scripts/env-check.sh` and the `paude-*` skills are in [the repo as it was then](https://github.com/hhellbusch/my-ai-workspace/tree/17977a930c4d54e64bf86a44f02e3e7e5a1d13c4); today, clone [paude](https://github.com/hhellbusch/paude) on its own.
 
 Paude runs AI coding agents (Claude Code, Gemini CLI, Cursor CLI, Pi, GitHub Copilot, and a browser-based gateway runtime) in isolated, network-filtered containers with git-based sync. You push your code in, assign a task, disconnect, and pull the output back as a branch when the agent is done. The value is parallelism and isolation — the agent runs without you watching, and you review a diff rather than a live session.
 
@@ -32,7 +31,7 @@ Agents are installed automatically inside the container — no local agent insta
 
 Pi is the day-to-day agent in this workspace. It runs against Vertex AI (Claude Sonnet by default, switchable to Gemini) using the same ADC auth flow as Claude Code.
 
-**Project context in Pi:** After `--git`, your tree is under `/pvc/workspace/`. Pi loads **`.pi/SYSTEM.md`** as project-local system prompt material for that repo. It does **not** automatically ingest large files such as the full `BACKLOG.md` or `submodules/zanshin-pi-extension/kit/WORKING-STYLE.md` unless you or `.pi/SYSTEM.md` direct a read. Keep `.pi/SYSTEM.md` small. For the split between always-on and on-demand context, see [framework-bootstrap.md](framework-bootstrap.md).
+**Project context in Pi:** After `--git`, your tree is under `/pvc/workspace/`. Pi loads **`.pi/SYSTEM.md`** as project-local system prompt material for that repo. It does **not** automatically ingest large files such as the full `BACKLOG.md` or the zanshin kit's `WORKING-STYLE.md` unless you or `.pi/SYSTEM.md` direct a read. Keep `.pi/SYSTEM.md` small. For the split between always-on and on-demand context, see [framework-bootstrap.md](framework-bootstrap.md).
 
 ## Pi prompt injection model (what is injected)
 
@@ -83,7 +82,8 @@ By default, Paude pulls container images from `quay.io/bbrowning` on first use. 
 If you're developing a fork that is not publishing images yet, use local builds:
 
 ```bash
-cd submodules/paude
+git clone https://github.com/hhellbusch/paude.git
+cd paude
 make build
 
 # from your workspace root
@@ -99,31 +99,23 @@ Notes:
 
 ## New Environment Bootstrap (Fast Path)
 
-When you move to a new machine, run the workspace bootstrap check first:
+On a new machine:
 
-```bash
-./scripts/env-check.sh
-```
-
-This prints missing dependencies and exact next steps (for this workspace): `uv`, `paude`, `gcloud`, submodule state, and ADC readiness.
-
-Recommended order:
-
-1. Initialize extension/tool submodules:
+1. Clone paude:
    ```bash
-   git submodule update --init
+   git clone https://github.com/hhellbusch/paude.git
    ```
 2. Install `uv` (if missing), then install paude from your fork source:
    ```bash
-   uv tool install --editable submodules/paude
+   uv tool install --editable ./paude
    ```
 3. Install/auth Google Cloud CLI for Vertex:
    ```bash
    gcloud auth application-default login
    ```
-4. Re-run bootstrap check and proceed only when the required items are green:
+4. Check that it runs:
    ```bash
-   ./scripts/env-check.sh
+   paude --version
    ```
 
 If you also run Pi directly on the host (outside paude), install Pi separately. For paude sessions, the agent tooling is installed in-container automatically.
