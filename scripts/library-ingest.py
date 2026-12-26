@@ -27,6 +27,7 @@ import os
 import re
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 import yaml
 
@@ -59,7 +60,7 @@ review:
 ## Source
 
 - **Speaker:** {speaker_text}
-- **URL:** {url}
+- **URL:** {url_text}
 {transcript}
 ## About
 
@@ -75,6 +76,27 @@ class IngestError(Exception):
     pass
 
 
+def one_line(value: object) -> str:
+    return " ".join(str(value).split())
+
+
+def md(value: object) -> str:
+    """Text as plain markdown: titles come from the web, so no links, HTML, code or table breaks."""
+    return re.sub(r"([\\`\[\]<>|]|:(?=//))", r"\\\1", one_line(value))
+
+
+def md_url(value: object) -> str:
+    return quote(one_line(value), safe=":/?#@!$&'()*+,;=%~")
+
+
+def yaml_value(value: object) -> str:
+    """Plain when that is safe, else quoted."""
+    text = one_line(value)
+    if re.fullmatch(r"[a-z]+(-[a-z0-9]+)+|\d{4}(-\d\d-\d\d)?|https?://[\w./?=&%~+-]+", text):
+        return text
+    return json.dumps(text, ensure_ascii=False)
+
+
 def transcript_header(path: Path) -> dict:
     """Title, channel, URL and the like from a fetch-transcript.py file."""
     head = path.read_text(encoding="utf-8").split("\n---", 1)[0]
@@ -88,7 +110,11 @@ def transcript_header(path: Path) -> dict:
 
 def frontmatter(path: Path) -> dict:
     match = re.match(r"^---\r?\n(.*?)\r?\n---", path.read_text(encoding="utf-8"), re.DOTALL)
-    data = yaml.safe_load(match.group(1)) if match else None
+    try:
+        data = yaml.safe_load(match.group(1)) if match else None
+    except (yaml.YAMLError, ValueError) as err:
+        reason = getattr(err, "problem", None) or one_line(err)
+        raise IngestError(f"frontmatter of {path.relative_to(ROOT)} is not valid YAML: {reason}") from None
     return data if isinstance(data, dict) else {}
 
 
@@ -101,8 +127,14 @@ def load_meta(args: argparse.Namespace, entry: Path) -> dict:
     for key in ("title", "speaker", "channel", "date", "url", "wing", "tags"):
         if value := getattr(args, key):
             meta[key] = value
-    if isinstance(meta.get("tags"), str):
-        meta["tags"] = [t.strip() for t in meta["tags"].split(",") if t.strip()]
+    tags = meta.get("tags")
+    if tags is not None and not isinstance(tags, list):
+        tags = str(tags).split(",")
+    meta["tags"] = [one_line(t) for t in tags or [] if t is not None and one_line(t)]
+    for key in ("title", "speaker", "channel", "date", "url", "wing"):
+        if isinstance(meta.get(key), (list, dict)):
+            raise IngestError(f"{key} must be text, not a list or mapping")
+        meta[key] = "" if meta.get(key) is None else one_line(meta[key])
     missing = [key for key in REQUIRED if not meta.get(key)]
     if missing:
         where = f"frontmatter of {entry.relative_to(ROOT)}" if entry.is_file() else "flags"
@@ -128,12 +160,10 @@ def section_rows(lines: list[str], heading: str, where: str) -> tuple[int, int]:
     return start, end
 
 
-def add_row(text: str, heading: str, slug: str, cells: list[str], where: str) -> tuple[str, str | None]:
+def add_row(text: str, heading: str, cells: list[str], where: str) -> tuple[str, str]:
     lines = text.split("\n")
-    start, end = section_rows(lines, heading, where)
-    if any(f"({slug}.md)" in line for line in lines[start:end]):
-        return text, None
-    row = "| " + " | ".join(re.sub(r"(?<!\\)\|", r"\\|", c) for c in cells) + " |"
+    _, end = section_rows(lines, heading, where)
+    row = "| " + " | ".join(cells) + " |"
     lines.insert(end, row)
     return "\n".join(lines), row
 
@@ -144,15 +174,16 @@ def ingest(args: argparse.Namespace) -> int:
         raise IngestError(f"slug must be lowercase kebab-case: {slug}")
     entry = LIBRARY / f"{slug}.md"
     meta = load_meta(args, entry)
-    label = f"{meta['speaker']} — {meta['title']}"
+    label = f"{md(meta['speaker'])} — {md(meta['title'])}"
     kind, catalog_section = TYPES[args.type]
-    tags = ", ".join(str(t) for t in meta["tags"])
-    year = re.match(r"\d{4}", str(meta.get("date") or ""))
-    creator = meta["speaker"]
-    if meta.get("channel") and meta["channel"] != creator:
-        creator += f" / {meta['channel']}"
-    link = f"[{label}]({slug}.md)"
-    subtopic = args.subtopic or " / ".join(str(t) for t in meta["tags"][:3])
+    tags = ", ".join(md(t) for t in meta["tags"])
+    year = re.match(r"\d{4}", meta["date"])
+    creator = md(meta["speaker"])
+    if meta["channel"] and meta["channel"] != meta["speaker"]:
+        creator += f" / {md(meta['channel'])}"
+    linked = f"]({slug}.md)"  # how an index that already has the entry mentions it
+    link = f"[{label}{linked}"
+    subtopic = md(args.subtopic or " / ".join(meta["tags"][:3]))
 
     # Build every change first, so an error leaves nothing half-written.
     writes: dict[Path, str] = {}
@@ -161,47 +192,48 @@ def ingest(args: argparse.Namespace) -> int:
     if not entry.is_file():
         transcript = ""
         if args.transcript:
-            transcript = f"- **Transcript:** [cached]({os.path.relpath(args.transcript.resolve(), LIBRARY)})\n"
-        quoted = {k: json.dumps(str(meta.get(k) or ""), ensure_ascii=False) for k in ("title", "speaker", "channel")}
+            path = quote(os.path.relpath(args.transcript.resolve(), LIBRARY))
+            transcript = f"- **Transcript:** [cached]({path})\n"
         writes[entry] = STUB.format(
-            **quoted, date=meta.get("date") or "", url=meta["url"], wing=meta["wing"], tags=tags,
-            label=label, speaker_text=meta["speaker"], transcript=transcript,
+            **{k: yaml_value(meta[k]) for k in ("title", "speaker", "channel", "url", "wing")},
+            date=yaml_value(meta["date"]) if meta["date"] else "",
+            tags=", ".join(yaml_value(t) for t in meta["tags"]),
+            label=label, speaker_text=md(meta["speaker"]), url_text=md_url(meta["url"]), transcript=transcript,
         )
         added.append((f"library/{slug}.md", "stub; replace the TODO lines"))
 
+    # An entry can sit in any catalog table and any wing, so look beyond the target table.
     catalog = LIBRARY / "catalog.md"
-    text, row = add_row(
-        catalog.read_text(encoding="utf-8"), f"## {catalog_section}", slug,
-        [meta["title"], creator, year.group(0) if year else "—", meta["url"], tags, f"[enriched]({slug}.md)"],
-        "library/catalog.md",
-    )
-    if row:
-        writes[catalog] = text
+    text = catalog.read_text(encoding="utf-8")
+    if linked not in text:
+        cells = [md(meta["title"]), creator, year.group(0) if year else "—", md_url(meta["url"]), tags, f"[enriched{linked}"]
+        writes[catalog], row = add_row(text, f"## {catalog_section}", cells, "library/catalog.md")
         added.append(("library/catalog.md", row))
 
     readme = LIBRARY / "README.md"
     text = readme.read_text(encoding="utf-8")
-    for heading, cells in (
-        ("## Enriched Entries", [link, kind, tags, args.added]),
-        (f"### `{str(meta['wing']).split(' / ')[0]}`", [link, subtopic, args.added]),
+    entries, _, wings = text.partition("\n## Wing Index")
+    for present, heading, cells in (
+        (linked in entries, "## Enriched Entries", [link, kind, tags, args.added]),
+        (linked in wings, f"### `{meta['wing'].split(' / ')[0]}`", [link, subtopic, args.added]),
     ):
-        text, row = add_row(text, heading, slug, cells, "library/README.md")
-        if row:
+        if not present:
+            text, row = add_row(text, heading, cells, "library/README.md")
             writes[readme] = text
             added.append(("library/README.md", row))
 
     log = LIBRARY / "log.md"
     text = log.read_text(encoding="utf-8")
-    if f"({slug}.md)" not in text:
-        source = args.source or kind
+    if linked not in text:
+        source = md(args.source or kind)
         if not args.source and (ROOT / "research" / slug / "sources").is_dir():
             source += f" / research/{slug}/sources/"
         block = (
             f"## [{args.added}] ingest | {label}\n- **Entry:** [{slug}.md]({slug}.md)\n"
-            f"- **Wing:** {meta['wing']}\n- **Source:** {source}\n"
+            f"- **Wing:** {md(meta['wing'])}\n- **Source:** {source}\n"
         )
         if args.note:
-            block += f"- **Note:** {args.note}\n"
+            block += f"- **Note:** {md(args.note)}\n"
         writes[log] = text.rstrip("\n") + "\n\n" + block
         added.append(("library/log.md", block.rstrip("\n")))
 
