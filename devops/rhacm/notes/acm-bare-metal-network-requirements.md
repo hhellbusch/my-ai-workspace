@@ -1,7 +1,7 @@
 ---
 review:
   status: unreviewed
-  notes: "AI-generated 2026-07-08, corrected 2026-12-26. Until then this page said that Ironic runs on the cluster being installed; for an install through ACM it runs on the hub. Port directions checked against the source text of the MCE network table (2.10 to 2.16). Not tried on a real install."
+  notes: "AI-generated 2026-07-08, corrected 2026-12-26. Until then this page said that Ironic runs on the cluster being installed; for an install through ACM it runs on the hub. Port directions checked against the source of the network table (ACM 2.10 to 2.16) and of the operators. Not tried on a real install."
 ---
 
 # ACM Bare Metal — Network Ports and Blocked-Port Symptoms
@@ -26,7 +26,7 @@ review:
 
 - [OCP 4.20 — Ensuring required ports are open (IPI bare metal)](https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/html/installing_on_bare_metal/installer-provisioned-infrastructure#ensuring-required-ports-are-open)
 - [OCP 4.20 — Port access for out-of-band management (virtual media)](https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/html/installing_on_bare_metal/installer-provisioned-infrastructure#nw-osp-setup-virt-media_oob-management-port-access)
-- [MCE — Additional networking (Infrastructure Operator)](https://docs.redhat.com/en/documentation/red_hat_advanced_cluster_management_for_kubernetes/2.6/html/multicluster_engine/multicluster_engine_overview#additional-networking-requirements-when-installing-using-the-infrastructure-operator)
+- [ACM 2.16 — Network configuration for multicluster engine, source text](https://github.com/stolostron/rhacm-docs/blob/2.16_stage/clusters/about/mce_networking.adoc): called the *MCE network table* below
 - [ACM 2.16 — Networking (hub ↔ managed cluster)](https://docs.redhat.com/en/documentation/red_hat_advanced_cluster_management_for_kubernetes/2.16/html-single/networking/index)
 
 ---
@@ -37,13 +37,14 @@ review:
 
 ## Install phases (read this first)
 
-Everything a host needs during the install runs between the host, its BMC, and the **hub**.
+What is special to an install through ACM runs between the host, its BMC, and the **hub**. Registries, time and the traffic between the nodes come on top.
 
 ```mermaid
 flowchart LR
     BMC[BMC] -->|6180, 6183 fetch the ISO| HUB[ACM hub: assisted service + Ironic]
     HOST[Host booted from the ISO] -->|443 register, rootfs| HUB
     HOST -->|6385, 6388 report to Ironic| HUB
+    HUB -->|443 Redfish| BMC
     HUB -->|9999 drive the Ironic agent| HOST
     HOST --> DONE[New cluster]
     DONE <-->|6443, 443| HUB
@@ -61,27 +62,30 @@ flowchart LR
 
 ## Phases 1 and 2 — host and BMC ↔ hub
 
-By default ACM uses the *converged flow*: the discovery ISO also carries the Ironic agent, and the host has to register with the Bare Metal Operator **on the hub** ([assisted-service, converged flow](https://github.com/openshift/assisted-service/blob/master/docs/hive-integration/README.md#bare-metal-operator-integration-using-the-converged-flow)). So 9999 and 6385 are in use **before** the installation itself starts.
+By default ACM uses the *converged flow*: the discovery ISO also sets up the Ironic agent, which the host pulls from a registry, and the host has to register with the Bare Metal Operator **on the hub** ([assisted-service, converged flow](https://github.com/openshift/assisted-service/blob/master/docs/hive-integration/README.md#bare-metal-operator-integration-using-the-converged-flow)). So 9999 and 6385 are in use **before** the installation itself starts.
 
 | Port | Protocol | Direction | Purpose | If blocked — likely symptoms |
 |------|----------|-----------|---------|------------------------------|
+| **443** | HTTPS | Hub → BMC | Redfish: attach the ISO, power, boot order | `BareMetalHost` stays in `registering` or reports an error |
 | **6180** | TCP | BMC and boot firmware → hub | Boot image for virtual media over HTTP | The BMC accepts the attach but the host doesn't boot the ISO |
 | **6183** | TCP | BMC → hub | The same over TLS | Same as 6180 |
 | **443** | HTTPS | Host → `assisted-image-service-multicluster-engine.apps.<hub-domain>` | Live rootfs (`coreos.live.rootfs_url`) | Early boot hangs; `curl: (35) Connection reset by peer`; kernel panic `unknown-block(0,0)` |
-| **6385** | TCP | Host → hub | The Ironic agent reports to Ironic | `BareMetalHost` stays in `inspecting` or `provisioning` and no `Agent` appears; drops on **6385** with the hub as destination |
-| **6388** | TCP | Host → hub | The same, straight to the metal3 pod, when there is no provisioning network; in the table since MCE 2.10 (ACM 2.15), and required there when the hub runs in a public cloud | Same as 6385 |
-| **9999** | TCP | Hub → host | Ironic drives the agent on the host | Same state; drops on **9999** with the host as destination |
+| **6385** | TCP (TLS) | Host → hub, API VIP | The Ironic agent reports to Ironic | `BareMetalHost` stays in `inspecting`; drops on **6385** with the hub as destination |
+| **6388** | TCP | Host → hub | The same, straight to the metal3 pod, when there is no provisioning network; in the table since ACM 2.14, and required there when the hub runs in a public cloud | Same as 6385 |
+| **9999** | TCP (TLS) | Hub → host | Ironic drives the agent on the host | `BareMetalHost` stays in `provisioning` and no `Agent` appears; drops on **9999** with the host as destination |
 | **443** | HTTPS | Host → `assisted-service-multicluster-engine.apps.<hub-domain>` | Agent registration, validation, install steps | No `Agent` on the hub, or it stops reporting |
-| **443** | HTTPS | Host → container registries | Image pulls | Validation fails, or the install hangs while pulling |
+| **443** | HTTPS | Host → container registries | Image pulls, first of all the two agents | `BareMetalHost` stays in `inspecting`, no `Agent`, or the install hangs while pulling |
 | **123** | UDP | Host → NTP server | Time | Certificate errors from clock skew |
 
-The symptoms are what follows from the direction of each port. They were not reproduced.
+The symptoms follow from the docs and the source code. They were not reproduced.
 
 **Hub egress (separate rule):** Hub `assisted-image-service` → mirror or `AgentServiceConfig` image source on **443** (or **80** disconnected). Symptom on hub: `InfraEnv` `ImageCreated=False`; ISO never generated.
 
-**Proxy note:** The HTTPS proxy and `trustedCA` concern the **443** rows only. Discovery hosts honor `InfraEnv.spec.proxy`; see [cim-hub-setup.md](./cim-hub-setup.md). The Ironic ports are plain TCP, so a proxy setting can't fix them.
+**Proxy note:** Hosts use `InfraEnv.spec.proxy`, also for the Ironic agent; see [cim-hub-setup.md](./cim-hub-setup.md). Its `noProxy` must cover the hub's API VIP and control-plane IPs. If the hub itself has a proxy, its `noProxy` must cover the hosts. Otherwise the traffic for 6385 and 9999 goes to the proxy, and the firewall shows no drop.
 
-**Converged flow switched off** (`ALLOW_CONVERGED_FLOW=false`): the ISO carries no Ironic agent, so 9999, 6385 and 6388 drop out. The BMC still needs its image.
+**Older hubs:** up to OpenShift 4.16 a hub also gives hosts port **5050** (Ironic Inspector).
+
+**Converged flow switched off** (`ALLOW_CONVERGED_FLOW=false`): the ISO sets up no Ironic agent, so 9999, 6385 and 6388 drop out, and so do inspection and cleaning. The BMC still needs its image.
 
 **Deeper guide:** [agent-install-rootfs-ssl-failure.md](../troubleshooting/agent-install-rootfs-ssl-failure.md)
 
@@ -89,19 +93,23 @@ The symptoms are what follows from the direction of each port. They were not rep
 
 ```
 # Hosts and their BMCs -> hub
-ALLOW TCP <bmc-subnet>, <install-vlan-subnet>  ->  <hub-node-ips>:6180
-ALLOW TCP <bmc-subnet>                         ->  <hub-node-ips>:6183
-ALLOW TCP <install-vlan-subnet>                ->  <hub-node-ips>:6385
-ALLOW TCP <install-vlan-subnet>                ->  <hub-node-ips>:6388
+ALLOW TCP <bmc-subnet>, <install-vlan-subnet>  ->  <hub-control-plane-ips>:6180
+ALLOW TCP <bmc-subnet>                         ->  <hub-control-plane-ips>:6183
+ALLOW TCP <install-vlan-subnet>                ->  <hub-api-vip>, <hub-control-plane-ips>:6385
+ALLOW TCP <install-vlan-subnet>                ->  <hub-control-plane-ips>:6388
 ALLOW TCP <install-vlan-subnet>                ->  <hub-ingress-vip>:443
 
-# Hub -> hosts
-ALLOW TCP <hub-node-ips>                       ->  <install-vlan-subnet>:9999
+# Hub -> hosts and their BMCs
+ALLOW TCP <hub-control-plane-ips>              ->  <install-vlan-subnet>:9999
+ALLOW TCP <hub-control-plane-ips>              ->  <bmc-subnet>:443
 
 # Others
 ALLOW UDP <install-vlan-subnet>                ->  <ntp-server-ip>:123
+ALLOW TCP <install-vlan-subnet>                ->  <registry-or-mirror>:443
 ALLOW TCP <hub-node-subnet>                    ->  <mirror-or-registry-vip>:443
 ```
+
+Hosts get the hub's API VIP for 6385 when the hub runs on bare metal, vSphere or OpenStack without a provisioning network. With a provisioning network it is the provisioning IP, and `externalIPs` in the hub's `Provisioning` resource overrides both.
 
 ### Not the same: an install without a hub
 
@@ -149,12 +157,13 @@ Use this when triaging live — map the symptom back to the phase and port set.
 
 | Symptom | Likely phase | Check ports / path |
 |---------|--------------|-------------------|
-| No `Agent` CR; discovery ISO boots but host never registers | 1 | 443 to `assisted-service` |
+| `BareMetalHost` stays in `inspecting` | 1 | Host → registry:443 for the agent's image, then host → hub:6385 |
+| `BareMetalHost` in `provisioning`, no `Agent` | 1 | Hub → host:9999, then host → registry:443 and `assisted-service`:443 |
 | `curl: (35)` or rootfs URL failure in boot logs | 1 | 443 to `assisted-image-service`; proxy/`trustedCA` |
 | Kernel panic `unknown-block(0,0)` at boot | 1 or boot order | Rootfs 443 **or** booted from empty local disk (not firewall) |
 | `InfraEnv` `ImageCreated=False` | 1 (hub) | Hub → mirror 443 |
-| BMH `inspecting` or `provisioning` stuck; drops on **9999** | 1 or 2 | Hub → host:9999 |
-| Same, drops on **6385** or **6388** | 1 or 2 | Host → hub:6385, 6388 |
+| Drops on **9999** | 1 or 2 | Hub → host:9999 |
+| Drops on **6385** or **6388** | 1 or 2 | Host → hub:6385, 6388 |
 | `metal3-state:6388` 502 in the hub's logs | 1 (hub) | Health of the metal3 pod first, then the firewall |
 | Virtual media attached, host doesn't boot it | 1 | BMC → hub:6180 or 6183 |
 | `ManagedCluster` imported; hub connection check failed | 3 | 6443 + 443 bidirectional; klusterlet proxy bypass |
@@ -174,11 +183,12 @@ The other probes are environment-specific (hub routes, API VIPs) — validate fr
 
 One-page ask (fill placeholders only):
 
-1. **Hosts → hub:** TCP 443 to the assisted-service and assisted-image-service routes; TCP 6385 and 6388 to the hub's nodes.
-2. **Hub → hosts:** TCP 9999.
+1. **Hosts → hub:** TCP 443 to the assisted-service and assisted-image-service routes; TCP 6385 to the API VIP and the control-plane nodes; TCP 6388 to the control-plane nodes.
+2. **Hub → hosts:** TCP 9999. **Hub → BMC:** TCP 443.
 3. **BMC → hub:** TCP 6180 (boot firmware too) and 6183.
-4. **New cluster ↔ hub:** Bidirectional TCP 443 and 6443; klusterlet must not traverse HTTP proxy.
-5. **Hub → mirror:** TCP 443 for ISO/rootfs cache (disconnected: may include 80).
+4. **Hosts → registries and time:** TCP 443, UDP 123.
+5. **New cluster ↔ hub:** Bidirectional TCP 443 and 6443; klusterlet must not traverse HTTP proxy.
+6. **Hub → mirror:** TCP 443 for ISO/rootfs cache (disconnected: may include 80).
 
 ---
 
