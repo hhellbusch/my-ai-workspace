@@ -93,7 +93,6 @@ Bare-metal nodes using NVMe-oF block storage: see [NVMe Host NQN Duplicates](nvm
 
 - **[AAP SSH Connection MTU Issues](aap-ssh-mtu-issues/README.md)** - Complete guide for SSH connection failures from Ansible Automation Platform due to MTU mismatches
   - **[Quick Reference](aap-ssh-mtu-issues/QUICK-REFERENCE.md)** - Fast MTU diagnostics and SSH fixes ⚡
-  - [Examples](aap-ssh-mtu-issues/EXAMPLES.md) - 6 detailed real-world scenarios with resolutions
   - [Index](aap-ssh-mtu-issues/INDEX.md) - Guide navigation by symptom and task
   - Script: `diagnose-mtu.sh` - Automated MTU and path discovery diagnostic tool
 

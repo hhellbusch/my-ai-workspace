@@ -53,6 +53,7 @@ Diagnostic guides organized by symptom.
 | [managed-cluster-lease-not-updated.md](./troubleshooting/managed-cluster-lease-not-updated.md) | Managed clusters showing Unknown — lease not updated by registration agent. |
 | [observability-addon-missing.md](./troubleshooting/observability-addon-missing.md) | Observability `ManagedClusterAddon` missing on hub for some clusters. |
 | [observability-platform-metrics-missing.md](./troubleshooting/observability-platform-metrics-missing.md) | Custom metrics present but platform metrics absent — often Prometheus PVC full on spoke. |
+| [bare-metal-install-which-step.md](./troubleshooting/bare-metal-install-which-step.md) | Bare-metal host boots, then the install stops — which step it is in, and which port belongs to it. |
 | [agent-install-rootfs-ssl-failure.md](./troubleshooting/agent-install-rootfs-ssl-failure.md) | Agent install host fails rootfs download from `assisted-image-service` — SSL connection reset during early boot. |
 
 ### [`examples/`](./examples/)

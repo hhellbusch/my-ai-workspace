@@ -1,7 +1,7 @@
 ---
 review:
   status: unreviewed
-  notes: "2026-10-08 incident model. DNS timings, nsswitch, and dnsmasq config were not measured on the routers. MongoDB ticket text is from the public Jira summaries."
+  notes: "2026-10-08, reworded 2026-12-26. A model built to understand something observed, not a finding. DNS timings, nsswitch, and dnsmasq config were not measured on the routers. MongoDB ticket text is from the public Jira summaries."
 ---
 
 # Router-to-config DNS — cause, symptom, or the loop
@@ -10,9 +10,10 @@ review:
 >
 > **Purpose:** Show why slow local DNS and dropped config-server connections can each produce the other, and which measurement splits them.
 
-Reported shape of the incident: a high volume of connections dropping between the mongos routers and the config servers, with MongoDB logging DNS lookups that take multiple seconds, at over 1000 lookups per minute.
-Those lookups stay on the router host and hit a local DNSMasq.
-They do not show up as DNS leaving the box.
+This note started from watching a sharded cluster: connections between the mongos routers and the config servers kept dropping, while MongoDB logged many DNS lookups that took several seconds each.
+The lookups went to a local DNSMasq and did not show up as DNS leaving the host.
+What follows is an attempt to understand how those two things can belong together.
+It is a way to think and a list of measurements, not a report of what the cause was.
 
 ---
 
@@ -76,7 +77,8 @@ Common shapes, given traffic that never leaves the host: DNSMasq forwards and th
 
 DNSMasq's upstream default is 150 concurrent forwards (`--dns-forward-max`).
 Past that it refuses new ones, and glibc waits out `resolv.conf` (default timeout 5 seconds, two attempts) even though the packet never left.
-Over 1000 lookups a minute at multi-second each cannot be one thread doing them back to back.
+One thread doing two-second lookups back to back gets through about thirty a minute.
+Many more than that means they overlap.
 The overlap is across routers on the host, or across the extra queries one `getaddrinfo` emits (search suffixes, A and AAAA).
 
 ---
@@ -96,8 +98,9 @@ flowchart TD
 ```
 
 MongoDB has already hit the third branch in the field.
-[SERVER-53662](https://jira.mongodb.org/browse/SERVER-53662) tracked the warnings to one sick mongos, with sessions backing up, while the rest of the cluster stayed quiet.
+[SERVER-53662](https://jira.mongodb.org/browse/SERVER-53662) describes the warnings on one mongos while the rest of the cluster stayed quiet, and suspects a slowdown inside that process.
 Putting the names in `/etc/hosts` did not stop the warnings.
+The ticket was closed as "Gone away", so the suspicion was never confirmed.
 [SERVER-89509](https://jira.mongodb.org/browse/SERVER-89509) is the same report on 5.0.22 and was closed as works as designed.
 The closing rationale is not in the public summary, so the hosts-file observation is the part this note relies on: the warning can fire when a normal DNS round trip is not the slow part.
 
@@ -135,7 +138,7 @@ These were not measured on the routers:
 - The `hosts:` line in `nsswitch.conf`.
 - Whether the MongoDB lines are `NetworkInterfaceExceededTimeLimit` on connect, or closes of sockets that were already established.
 - `dns-forward-max` and the running DNSMasq config. 150 is the upstream default, not a measured setting.
-- MongoDB version, so the single-executor note applies only if this fleet is on 6.2 or later.
+- MongoDB version, since the single-executor note applies only from 6.2 on.
 
 ---
 

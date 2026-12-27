@@ -378,6 +378,18 @@ guides:
     tags: [rhacm, search]
     quick_ref: null
 
+  - id: rhacm-bare-metal-install-which-step
+    title: Which Step Is the Install Stuck In
+    path: devops/rhacm/troubleshooting/bare-metal-install-which-step.md
+    product: rhacm
+    category: agent-install
+    symptoms:
+      - "ACM bare metal host boots then install stops"
+      - "firewall drops TCP 9999 6385"
+      - "BareMetalHost stuck inspecting no Agent"
+    tags: [rhacm, agent-install, bare-metal, ironic, firewall]
+    quick_ref: null
+
   - id: rhacm-agent-install-rootfs-ssl-failure
     title: Agent Install Rootfs SSL Failure
     path: devops/rhacm/troubleshooting/agent-install-rootfs-ssl-failure.md

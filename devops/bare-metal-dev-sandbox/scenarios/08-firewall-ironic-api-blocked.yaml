@@ -1,7 +1,7 @@
 ---
 # Scenario: install-phase TCP 6385 (Ironic API on bootstrap) blocked on the data path.
 name: firewall-ironic-api-blocked
-description: Install-phase port 6385 closed — common Gen17 install-path blocker alongside 9999.
+description: Install-phase port 6385 closed.
 
 validation_mode: harness
 expect:

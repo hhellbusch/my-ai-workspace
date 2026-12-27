@@ -17,6 +17,7 @@ Practical diagnostic guides for Red Hat Advanced Cluster Management operational 
 | [observability-addon-missing.md](./observability-addon-missing.md) | `ManagedClusterAddon` and `ManifestWork` for observability absent on hub — metrics not collected for some clusters |
 | [observability-platform-metrics-missing.md](./observability-platform-metrics-missing.md) | Custom metrics flowing to ACM dashboards but platform metrics (cpu, memory, kubelet) absent — Prometheus PVC full on spoke causing TSDB write failures and alert storm |
 | [search-service-503.md](./search-service-503.md) | Search UI returns 503 / "Error occurred while contacting the search service" — `search-postgres` OOMKill and other search component failures |
+| [bare-metal-install-which-step.md](./bare-metal-install-which-step.md) | Bare-metal host boots and then the install stops — find the step before the cause; drops on 9999 / 6385 |
 | [agent-install-rootfs-ssl-failure.md](./agent-install-rootfs-ssl-failure.md) | Agent install host fails early boot pulling rootfs from `assisted-image-service` — `curl: (35) SSL_connect: Connection reset by peer` |
 | [managed-cluster-x509-after-api-cert-change.md](./managed-cluster-x509-after-api-cert-change.md) | `x509: certificate signed by unknown authority` after custom/corporate API certs applied — hub admin kubeconfig stale, klusterlet offline |
 

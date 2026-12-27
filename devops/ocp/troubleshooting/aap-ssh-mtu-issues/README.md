@@ -6,6 +6,8 @@ review:
 
 # Troubleshooting: SSH Connection Issues from AAP on OpenShift
 
+> **Not tested.** An AI wrote this guide on 2026-02-04 from general knowledge, and nobody has recorded running it against a real cluster. An earlier version claimed tested versions and came with "real-world" examples; there was no evidence for either, and both were removed on 2026-12-26. Read the commands before you run them.
+
 ## Overview
 
 When running Ansible Automation Platform (AAP) on OpenShift, SSH connections to target hosts may fail or hang due to Maximum Transmission Unit (MTU) mismatches between the cluster network and external networks. This guide provides systematic diagnostics and resolution steps.
@@ -62,7 +64,6 @@ This guide covers:
 
 - **[QUICK-REFERENCE.md](QUICK-REFERENCE.md)** - One-line diagnostics and quick fixes
 - **[diagnose-mtu.sh](diagnose-mtu.sh)** - Automated diagnostic script
-- **[EXAMPLES.md](EXAMPLES.md)** - Real-world scenarios and solutions
 - **[MTU-NODE-CONFIGURATION.md](MTU-NODE-CONFIGURATION.md)** - Can I configure nodes differently? (No, here's why)
 
 ---
@@ -702,8 +703,6 @@ See [MTU-NODE-CONFIGURATION.md](MTU-NODE-CONFIGURATION.md) for examples.
 
 **What works:** Valid SSH options like `IPQoS=throughput` and `Compression=yes` influence network behavior indirectly.
 
-See [TECHNICAL-ACCURACY-REVIEW.md](TECHNICAL-ACCURACY-REVIEW.md) for details.
-
 ### Q: What's the best way to fix AAP SSH MTU issues?
 
 **A:** In priority order:
@@ -730,8 +729,7 @@ See [TECHNICAL-ACCURACY-REVIEW.md](TECHNICAL-ACCURACY-REVIEW.md) for details.
 
 ---
 
-**Last Updated:** 2026-02-04  
-**Tested Versions:** OpenShift 4.12-4.16, AAP 2.4-2.5
+**Last Updated:** 2026-12-26
 
 ---
 

@@ -9,6 +9,7 @@ review:
 > **AI Disclosure:** This documentation was created with AI assistance (Claude 3.5 Sonnet via Cursor) on 2026-02-04.
 
 One-line commands for quick diagnostics and fixes.
+Not tested on a real cluster; see the note at the top of [README.md](README.md).
 
 ## Quick Diagnostics
 
@@ -260,7 +261,6 @@ See README.md "Understanding SSH's Limited MTU Control" for detailed explanation
 ## Documentation Links
 
 - Full guide: `README.md`
-- Real scenarios: `EXAMPLES.md`
 - Technical explanation: `README.md` → "Understanding SSH's Limited MTU Control"
 - OpenShift MTU docs: https://docs.openshift.com/container-platform/latest/networking/changing-cluster-network-mtu.html
 
