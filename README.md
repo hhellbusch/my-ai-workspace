@@ -109,3 +109,22 @@ Structure and discipline in [AGENTS.md](AGENTS.md). What is being worked on is k
 ## Library
 
 The [`library/`](library/) directory is a personal reading collection — books, talks, articles, and videos with AI-enriched summaries and annotations. Entries are linked from essays and case studies where they're cited. The [catalog](library/catalog.md) is the full index.
+
+---
+
+## License
+
+- **Code, scripts and configuration,** also inside documents: [Apache-2.0](LICENSE).
+- **Texts, slides and pictures:** [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Use and change them as you like. A link back here is credit enough.
+
+Much of this was written with AI ([AI-DISCLOSURE.md](AI-DISCLOSURE.md)). What belongs to others is listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## Dojo kun
+
+Many karate dojos recite five lines at the end of training. They are not part of the license. They are what I ask of anybody who uses this work.
+
+- **Seek perfection of character.** AI amplifies whoever uses it, the bad habits as much as the good ones. Start with yourself.
+- **Be faithful.** Say what is true: what you checked, what you didn't, and what a machine wrote.
+- **Endeavor.** Do the work of understanding. Don't pass on what you haven't understood.
+- **Respect others.** Their time, their privacy, and the people who have to live with what you build.
+- **Refrain from violent behavior.** Don't use this work to harm people.

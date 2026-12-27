@@ -243,7 +243,7 @@ spec:
 
 ---
 
-## Real-World Scenarios
+## Scenarios to think through
 
 ### Scenario 1: "I want AAP nodes to reach DMZ network with MTU 1500"
 
@@ -413,7 +413,6 @@ oc exec -n <namespace> <pod> -- ip link show eth0 | grep mtu
 - [OpenShift: Changing cluster network MTU](https://docs.openshift.com/container-platform/latest/networking/changing-cluster-network-mtu.html)
 - [OVN-Kubernetes Architecture](https://docs.openshift.com/container-platform/latest/networking/ovn_kubernetes_network_provider/about-ovn-kubernetes.html)
 - Main troubleshooting guide: [README.md](README.md)
-- Technical accuracy review: [TECHNICAL-ACCURACY-REVIEW.md](TECHNICAL-ACCURACY-REVIEW.md)
 
 ---
 

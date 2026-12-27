@@ -31,6 +31,7 @@ checks:
       TCP paths required during IPI/virtual-media install phase must be reachable from
       the probe host (typically bastion). Common blockers: 6180/6183 (image server
       from BMC), 9999 (Ironic Python Agent on nodes), 6385 (Ironic API on bootstrap).
+      Through ACM the other end of these ports is the hub, not the bootstrap.
       Full phase/symptom matrix: devops/rhacm/notes/acm-bare-metal-network-requirements.md
     blocking: true
     default_ports:

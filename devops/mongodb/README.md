@@ -6,7 +6,7 @@ review:
 
 # MongoDB
 
-Sharded-cluster notes from operational incidents.
+Notes from trying to understand what a sharded cluster was doing.
 
 - **[Router-to-config DNS](notes/router-config-dns.md)** — Slow local DNSMasq lookups and dropped mongos-to-config-server connections. Which clock is actually slow, and how the two feed each other.
 

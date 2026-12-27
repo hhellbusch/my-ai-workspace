@@ -118,7 +118,7 @@ The deepest product section — install, operations, workloads on OpenShift, and
 Red Hat Advanced Cluster Management patterns for multi-cluster environments.
 
 - **`notes/`** — Hub readiness, search setup, CIM, agent preflight, bare-metal networking, cluster destroy ([index](rhacm/notes/README.md))
-- **`troubleshooting/`** — 6 symptom guides in [SYMPTOM-INDEX](SYMPTOM-INDEX.md) (`product: rhacm`) — MCH upgrade, cluster lease, observability, search 503, agent rootfs SSL ([index](rhacm/troubleshooting/README.md))
+- **`troubleshooting/`** — Symptom guides in [SYMPTOM-INDEX](SYMPTOM-INDEX.md) (`product: rhacm`) — MCH upgrade, cluster lease, observability, search 503, agent rootfs SSL ([index](rhacm/troubleshooting/README.md))
 - **`examples/`** — Secret management patterns, cluster import with Ansible, ArgoCD RBAC integration, GitOps cluster integration, OCM subscription automation
 
 ### [Local LLM Setup](llm/)
