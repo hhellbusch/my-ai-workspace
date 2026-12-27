@@ -115,9 +115,9 @@ The [`library/`](library/) directory is a personal reading collection — books,
 ## License
 
 - **Code, scripts and configuration,** also inside documents: [Apache-2.0](LICENSE).
-- **Texts, slides and pictures:** [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Use and change them as you like, and name the author.
+- **Texts, slides and pictures:** [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Use and change them as you like. A link back here is credit enough.
 
-Copyright Henry Hellbusch, as far as copyright applies: much of this was written with AI ([AI-DISCLOSURE.md](AI-DISCLOSURE.md)). What belongs to others is listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Much of this was written with AI ([AI-DISCLOSURE.md](AI-DISCLOSURE.md)). What belongs to others is listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Dojo kun
 
