@@ -1,7 +1,7 @@
 ---
 review:
   status: unreviewed
-  notes: "AI-generated 2026-12-26 from a troubleshooting log of 2026-07-02. The log stops before the cause was confirmed, so this page is about the method. Port roles and the order of the steps were checked by a second reader against the source of the Red Hat docs, assisted-service and cluster-baremetal-operator, not on a running install."
+  notes: "AI-generated 2026-12-26 from a troubleshooting log of 2026-07-02. The log stops before the cause was confirmed, so this page is about the method. Port roles and the order of the steps were checked by a second AI agent against the source of the Red Hat docs, assisted-service and cluster-baremetal-operator, not on a running install."
 ---
 
 # Which Step Is the Install Stuck In? — Bare Metal Through ACM
@@ -49,7 +49,7 @@ oc get agent -A
 |---|---|---|
 | The BMC accepts the image, the host doesn't boot it | 1 | BMC → hub, 6180 and 6183 |
 | The host stops early in boot with a `rootfs` or `curl` error | 2 | Host → hub, 443; proxy and certificate |
-| The `BareMetalHost` stays in `inspecting` | 3 | Host → registry, 443, for the agent's image; then host → hub, 6385 |
+| The host is up, the `BareMetalHost` stays in `inspecting` (steps 1 and 2 show `inspecting` too: look at the console first) | 3 | Host → registry, 443, for the agent's image; then host → hub, 6385 |
 | The `BareMetalHost` is in `provisioning`, and no `Agent` appears | 3 or 4 | Hub → host, 9999; then host → registry and hub, 443 |
 | An `Agent` exists but doesn't become ready | 4 | Host → hub, 443; the agent's validation messages |
 | The install starts, then hangs | 5 | Host → registry, 443; proxy and pull secret |
@@ -59,7 +59,8 @@ The table follows from the docs and the source code. The symptoms were not repro
 
 **Firewall or proxy?** Drops seen on 9999 or 6385 need a firewall rule.
 No drops doesn't clear the proxy, though: if `noProxy` is too narrow, this traffic goes to the proxy instead.
-The proxy on the `InfraEnv` must leave out the hub's API address, and the hub's own proxy must leave out the hosts.
+`noProxy` on the `InfraEnv` must list the hub's API address and control-plane nodes.
+`noProxy` on the hub must list the hosts and their BMCs.
 
 Every port with its direction: [ACM bare metal: network ports](../notes/acm-bare-metal-network-requirements.md).
 Step 2 in detail: [rootfs download fails](agent-install-rootfs-ssl-failure.md).

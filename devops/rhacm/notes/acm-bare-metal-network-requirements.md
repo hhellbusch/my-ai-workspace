@@ -81,9 +81,9 @@ The symptoms follow from the docs and the source code. They were not reproduced.
 
 **Hub egress (separate rule):** Hub `assisted-image-service` → mirror or `AgentServiceConfig` image source on **443** (or **80** disconnected). Symptom on hub: `InfraEnv` `ImageCreated=False`; ISO never generated.
 
-**Proxy note:** Hosts use `InfraEnv.spec.proxy`, also for the Ironic agent; see [cim-hub-setup.md](./cim-hub-setup.md). Its `noProxy` must cover the hub's API VIP and control-plane IPs. If the hub itself has a proxy, its `noProxy` must cover the hosts. Otherwise the traffic for 6385 and 9999 goes to the proxy, and the firewall shows no drop.
+**Proxy note:** Hosts use `InfraEnv.spec.proxy`, also for the Ironic agent; see [cim-hub-setup.md](./cim-hub-setup.md). Its `noProxy` must cover the hub's API VIP and control-plane IPs. If the hub itself has a proxy, its `noProxy` must cover the hosts and their BMCs. Otherwise the traffic for 6385 and 9999 goes to the proxy, and the firewall shows no drop.
 
-**Older hubs:** up to OpenShift 4.16 a hub also gives hosts port **5050** (Ironic Inspector).
+**Older hubs:** up to OpenShift 4.16, also open host → hub **5050** (Ironic Inspector), to the same addresses as 6385.
 
 **Converged flow switched off** (`ALLOW_CONVERGED_FLOW=false`): the ISO sets up no Ironic agent, so 9999, 6385 and 6388 drop out, and so do inspection and cleaning. The BMC still needs its image.
 
@@ -157,7 +157,7 @@ Use this when triaging live — map the symptom back to the phase and port set.
 
 | Symptom | Likely phase | Check ports / path |
 |---------|--------------|-------------------|
-| `BareMetalHost` stays in `inspecting` | 1 | Host → registry:443 for the agent's image, then host → hub:6385 |
+| Host is up, `BareMetalHost` stays in `inspecting` (also shown while the ISO or rootfs fails) | 1 | Host → registry:443 for the agent's image, then host → hub:6385 |
 | `BareMetalHost` in `provisioning`, no `Agent` | 1 | Hub → host:9999, then host → registry:443 and `assisted-service`:443 |
 | `curl: (35)` or rootfs URL failure in boot logs | 1 | 443 to `assisted-image-service`; proxy/`trustedCA` |
 | Kernel panic `unknown-block(0,0)` at boot | 1 or boot order | Rootfs 443 **or** booted from empty local disk (not firewall) |
@@ -173,7 +173,7 @@ Use this when triaging live — map the symptom back to the phase and port set.
 
 ## Preflight automation
 
-The bare-metal dev sandbox probes 6180, 6183, 9999 and 6385 as check ID `network_firewall_install_ports`. Its descriptions follow the install without a hub; for ACM, probe towards the hub instead. See [HARNESS.md](../../bare-metal-dev-sandbox/HARNESS.md).
+The bare-metal dev sandbox probes 6180, 6183, 9999 and 6385 as check ID `network_firewall_install_ports`. Its descriptions follow the install without a hub; for ACM, probe 6180, 6183 and 6385 on the hub, and 9999 from the hub to the host. See [HARNESS.md](../../bare-metal-dev-sandbox/HARNESS.md).
 
 The other probes are environment-specific (hub routes, API VIPs) — validate from a jump host on the install VLAN with `curl` to hub routes and API health endpoints.
 
