@@ -13,7 +13,7 @@ review:
 
 ---
 
-A feature was being designed: a private workspace layer, a local git repo ignored by the parent, for work that shouldn't be published. The use case was concrete — preparing for a promotion panel across multiple sessions without any of that work appearing in the public repo.
+A feature was being designed: a private workspace layer, a local git repo ignored by the parent, for work that shouldn't be published. The use case was concrete — preparing a document over several sessions without any of that work appearing in the public repo.
 
 The design was straightforward. A `private/` folder. Its own git history. The framework (session orientation, checkpoints, handoffs) would integrate with it.
 
@@ -127,6 +127,6 @@ Both were shoshin moves: questioning the frame rather than optimizing within it.
 
 ---
 
-*This case study documents a session from 2026-04-20. The private workspace layer it describes is live in this workspace; the promotion panel content that will use it has not yet begun.*
+*This case study documents a session from 2026-04-20. The private workspace layer it describes is live in this workspace; the document that will use it has not yet begun.*
 
 *AI-assisted writing and analysis. Final framing and both shoshin interventions by the author.*

@@ -37,7 +37,7 @@ The diagnosis worked top-down through these layers.
 **WirePlumber state file** at `~/.local/state/wireplumber/default-nodes` held the root cause:
 
 ```
-default.configured.audio.sink=bluez_output.B0_38_E2_5A_2D_87.1
+default.configured.audio.sink=bluez_output.00_00_5E_00_53_01.1
 default.configured.audio.sink.0=alsa_output.usb-...Yeti...analog-stereo
 default.configured.audio.sink.1=alsa_output.pci-0000_00_1f.3.iec958-stereo
 default.configured.audio.sink.3=alsa_output.pci-0000_00_1f.3.analog-stereo
